@@ -90,13 +90,15 @@ Costs: with grok-4.7 a screenshot costs about $0.01, so reviewing every page
 in 5 variants for the first time is about $5 (3 variants: `REVIEW_VARIANTS`,
 about $3). The texts are about $1 once. After that, only pages whose
 screenshots changed and text files that changed are reviewed again
-(`state/visual-state.json`); usually $0.10-0.50. The script measures what a
-screenshot costs on the first page, prints the projection, and stops at the
-budget; pages left over are reviewed first on the next run.
+(`state/visual-state.json`); usually $0.10-0.50. There is no limit: every
+changed screenshot and text is reviewed. The script measures what a
+screenshot costs on the first page and prints the projection; with
+`MAX_USD=<n>` it stops at that budget, and pages left over are reviewed first
+on the next run.
 
 | Setting | Effect |
 |---|---|
-| `MAX_USD=1` | budget for Grok this run (default 2; `none`: no limit) |
+| `MAX_USD=1` | a budget for Grok this run (default: no limit) |
 | `AI=0` | sweep and free checks, and Grok's earlier reviews of screenshots that did not change; no key needed, $0 |
 | `SWEEP_ONLY='inbox\|cases'` | only routes matching this expression (quick checks) |
 | `SWEEP_VARIANTS='tablet'` | which variants to sweep, by name or part of one: `tablet` (820 px), `wide` (1920 px), `qhd` (2560 px), `de-`, `all`; default the 8 basic ones (desktop 1440 px, phone 390 px) |

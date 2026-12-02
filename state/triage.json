@@ -3762,6 +3762,160 @@
    "why": "The option is a group label with its count, the same for any count, as German 'Verbunden' and English 'Connected' are.",
    "cause": "wording-fine",
    "at": "2026-11-27"
+  },
+  "49eb5f7d6fc8c96e": {
+   "suggest": "wrong",
+   "why": "'unter Fälle' names the sidebar's 'Fälle' menu item (en 'happens in Cases'), like 'unter Einstellungen'; it is not the noun needing a dative (inbox/locales/de.json lede).",
+   "cause": "grok-misreads-new",
+   "at": "2026-12-02"
+  },
+  "43ed851b46f776e5": {
+   "suggest": "fix",
+   "why": "The case title wraps after 'lateral' at about 750 px while the row is free up to the badge at 964 px and the action at 1280 px; PageHeader.css caps .di-page-head-console .di-page-title at --di-page-title-measure (680px, styles.css) in @data-insights-ai/ui, a design-system change to propose first.",
+   "at": "2026-12-02"
+  },
+  "f9ed9dd731459819": {
+   "suggest": "wrong",
+   "why": "'Sophos behält Ereignisse 24 Stunden' is a complete sentence (accusative of duration); 'lang' is optional, and Grok over-rates it as high.",
+   "cause": "grok-misreads-new",
+   "at": "2026-12-02"
+  },
+  "6ce879620b818eec": {
+   "suggest": "wrong",
+   "why": "'Sophos guarda los eventos 24 horas' is natural Spanish; 'durante' is optional.",
+   "cause": "grok-misreads-new",
+   "at": "2026-12-02"
+  },
+  "3c9dd34713d25ede": {
+   "suggest": "wrong",
+   "why": "German uses 'Collector' throughout (16 times in collection and integrations de.json, 'Sammler' never), so the text is consistent.",
+   "cause": "terms-misread",
+   "at": "2026-12-02"
+  },
+  "09095be447348720": {
+   "suggest": "wrong",
+   "why": "'benigno demostrado' is the product's attestation term (soc/cases es.json ofAttestation, settings es.json lede); Grok's 'demostrado benigno' would break it.",
+   "cause": "grok-misreads-new",
+   "at": "2026-12-02"
+  },
+  "56fe8dc811e1eb4a": {
+   "suggest": "wrong",
+   "why": "'Findings' is the German plural of the glossary term Finding (docs/how-to/develop-the-web-app.md); the plural is correct.",
+   "cause": "glossary-misread",
+   "at": "2026-12-02"
+  },
+  "1fe8ec55bf0ed779": {
+   "suggest": "wrong",
+   "why": "'Findings' is the German plural of the glossary term Finding; the plural is correct.",
+   "cause": "glossary-misread",
+   "at": "2026-12-02"
+  },
+  "94e2b7bccde37d17": {
+   "suggest": "wrong",
+   "why": "'eines Findings' is the German genitive of Finding, correct by the glossary.",
+   "cause": "glossary-misread",
+   "at": "2026-12-02"
+  },
+  "ade42d68e1055586": {
+   "suggest": "wrong",
+   "why": "'eines Workspaces' is the German genitive of Workspace, correct by the glossary.",
+   "cause": "glossary-misread",
+   "at": "2026-12-02"
+  },
+  "c7ee537e4430b248": {
+   "suggest": "wrong",
+   "why": "'dieses Workspaces' is the German genitive of Workspace, correct by the glossary.",
+   "cause": "glossary-misread",
+   "at": "2026-12-02"
+  },
+  "51a68c9f075035b2": {
+   "suggest": "wrong",
+   "why": "'AI-SOC-Laufprotokoll' is the correct German compound of AI SOC; the standalone name stays 'der AI SOC'.",
+   "cause": "compound-hyphens",
+   "at": "2026-12-02"
+  },
+  "94f92bad3fb53d14": {
+   "suggest": "wrong",
+   "why": "'AI-SOC-Laufprotokoll' is the correct German compound of AI SOC.",
+   "cause": "compound-hyphens",
+   "at": "2026-12-02"
+  },
+  "f90eb18c582a43c4": {
+   "suggest": "wrong",
+   "why": "'AI-SOC-Kerne' is the correct German compound; Grok's 'AI SOC Kerne' would be wrong.",
+   "cause": "compound-hyphens",
+   "at": "2026-12-02"
+  },
+  "d90d673110f395df": {
+   "suggest": "wrong",
+   "why": "'AI-SOC-Kerns' is the correct German compound; Grok's 'AI SOC Kerns' would be wrong.",
+   "cause": "compound-hyphens",
+   "at": "2026-12-02"
+  },
+  "b247895b87fb520d": {
+   "suggest": "wrong",
+   "why": "'AI-SOC-Größe' is the correct compound, and Grok's suggestion is the current text itself.",
+   "cause": "compound-hyphens",
+   "at": "2026-12-02"
+  },
+  "10c0fa318324f948": {
+   "suggest": "fix",
+   "why": "The glossary says 'der AI SOC', but collection/locales/de.json detail.status.readUntil.body has 'das AI SOC' (so do survey reasons no_fact_type, field_missing, field_malformed at lines 1136-1138).",
+   "cause": "de-small-grammar",
+   "at": "2026-12-02"
+  },
+  "e37ef17472e905f8": {
+   "suggest": "wrong",
+   "why": "'Usada por' labels one credential's row (la credencial, feminine singular) in the credentials list, so the agreement is right.",
+   "cause": "grok-misreads-new",
+   "at": "2026-12-02"
+  },
+  "ad627b09dceab0c6": {
+   "suggest": "fix",
+   "why": "collection/locales/es.json adoption.lede says 'de este workspace'; the glossary wants 'espacio de trabajo', as the de/es texts elsewhere use.",
+   "cause": "glossary-breach",
+   "at": "2026-12-02"
+  },
+  "6c4e182384bded41": {
+   "suggest": "wrong",
+   "why": "It is a lowercase fragment in a list like en 'syslog header …', and 'cabecera' is the app's Spanish term for header throughout (collection, integrations, settings es.json).",
+   "cause": "lowercase-fragments",
+   "at": "2026-12-02"
+  },
+  "b17bcd08086c6f05": {
+   "suggest": "fine",
+   "why": "'Er wird im Audit-Log festgehalten' (er = der Grund) is natural German; 'protokolliert' says the same.",
+   "cause": "wording-fine",
+   "at": "2026-12-02"
+  },
+  "86b647ba0bd10005": {
+   "suggest": "wrong",
+   "why": "Audit entries use the short form without a leading article ('Versendeten Link … geöffnet'); nothing is missing.",
+   "cause": "audit-style",
+   "at": "2026-12-02"
+  },
+  "e9ae2e1f51638b4a": {
+   "suggest": "wrong",
+   "why": "'Hat die Organisation verlassen' matches its pair session.org_entered 'Hat die Organisation betreten' in audit/locales/de.json.",
+   "cause": "audit-style",
+   "at": "2026-12-02"
+  },
+  "a49ff82c1a8a1173": {
+   "suggest": "fine",
+   "why": "German audit operations render 'View' with 'abrufen' 33 times and 'ansehen' 9 times; this key follows the majority.",
+   "cause": "wording-fine",
+   "at": "2026-12-02"
+  },
+  "12d7b8e2a7002609": {
+   "suggest": "wrong",
+   "why": "'estudio' is the app's Spanish term for survey, used about 30 times in collection, audit and access es.json; 'encuesta' would break that.",
+   "cause": "grok-misreads-new",
+   "at": "2026-12-02"
+  },
+  "ae22c6e6243ce6b7": {
+   "suggest": "wrong",
+   "why": "The 'N' on Grant access is its keyboard shortcut hint (web/src/features/access/CreateButton.tsx passes shortcut=\"n\"), drawn like the '/' hint in the search field beside it, not a count badge or placeholder.",
+   "at": "2026-12-02"
   }
  }
 }

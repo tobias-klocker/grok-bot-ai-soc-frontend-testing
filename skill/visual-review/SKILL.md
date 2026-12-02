@@ -23,11 +23,13 @@ fixing**; this skill is the same for every frontend.
 - **Commit only when the user asks, and push, tag, release or deploy only when
   they say so in that message** (the project's working rules in
   `claude-notes.md`, and the user's own).
-- **Money:** Grok costs real money. Runs with `AI=0` are free. Before any run
-  that may spend more than $3 (`MAX_USD` above 3, or a review of many changed
-  screenshots), tell the user the estimate and wait for a yes. Prices: about
-  $0.04–0.05 per screenshot (grok-4.7); a first review of every page in 5
-  variants about $20; later runs pay only for changed screenshots and text files.
+- **Money:** Grok costs real money, and a review has no limit by default: the
+  user wants every changed screenshot and text reviewed. Runs with `AI=0` are
+  free. Before a run that reviews everything again (`FULL=1`, a new
+  `PAGE_MODEL`, or a cleared `state/`), tell the user the estimate and wait
+  for a yes. Prices: about $0.04–0.05 per screenshot (grok-4.7); a first
+  review of every page in 5 variants about $20; later runs pay only for
+  changed screenshots and text files.
 - **Docker must run** (Docker Desktop). Runs take a lock: one at a time.
 - Do not change the kit's scripts, `project/`, `verdicts.txt` or
   `schedule.conf`, and do not switch the schedule on, unless the user asks.
@@ -43,8 +45,9 @@ fixing**; this skill is the same for every frontend.
 | Command | Does | Cost |
 |---|---|---|
 | `AI=0 .grok-bot/run.sh visual` | new sweep: every page in the basic variants (each language on desktop and phone), screenshots + automatic checks, report | free, 15–25 min |
-| `MAX_USD=<n> .grok-bot/run.sh visual-review` | Grok reviews the last sweep's screenshots and texts; unchanged ones are reused | ≤ n |
-| `MAX_USD=<n> .grok-bot/run.sh visual` | sweep and Grok in one go | ≤ n |
+| `.grok-bot/run.sh visual-review` | Grok reviews the last sweep's screenshots and texts; unchanged ones are reused | what changed |
+| `.grok-bot/run.sh visual` | sweep and Grok in one go | what changed |
+| `MAX_USD=<n> …` | a budget for this run; what is left over waits for the next | ≤ n |
 | `SWEEP_ONLY='<route regex>' …` | only the routes matching a regular expression (see below) | — |
 | `SWEEP_VARIANTS='tablet wide qhd'` / `'all'` | extra sizes (820, 1920, 2560 px); default the basic ones | — |
 | `REVIEW_VARIANTS='en-desktop-light en-phone-light'` | which screenshots Grok reviews now | — |

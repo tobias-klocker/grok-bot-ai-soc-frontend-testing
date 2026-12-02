@@ -113,7 +113,7 @@ function causeSection(all, causes) {
   for (const f of all) if (f.triage?.cause && causes[f.triage.cause]) members.set(f.triage.cause, [...(members.get(f.triage.cause) ?? []), f]);
   if (!members.size) return "";
   const list = [...members.entries()].sort((a, b) => bySeverity(a[1][0], b[1][0]) || b[1].length - a[1].length);
-  return `<h2>By cause (${list.length})</h2>
+  return `<div id="causes"><h2>By cause (${list.length})</h2>
 <p class="muted">Claude's grouping of the open findings: a cause's buttons decide all of its findings at once. Each finding is also listed under its page below.</p>
 ${list
   .map(([id, fs]) => {
@@ -127,7 +127,7 @@ ${list
   <details><summary class="muted">The findings</summary><ul>${fs.map((f) => `<li>${badge(f.severity)} <a href="#f-${esc(f.id)}">${esc(f.route ?? `${f.ns} ${f.key} ${f.language}`)}</a> ${esc(f.problem)}</li>`).join("")}</ul></details>
 </section>`;
   })
-  .join("\n")}`;
+  .join("\n")}</div>`;
 }
 
 function goneSection(gone) {
@@ -258,10 +258,23 @@ const tests = {
   unsure: (el) => el.dataset.suggest === "unsure",
   none: (el) => el.dataset.suggest === "none",
 };
+const shownCount = document.getElementById("shown");
+const showing = (el) => el && !el.classList.contains("gone-by-filter");
+// A page, a cause or the text table stays while it holds a finding the filter shows.
 function apply() {
   const test = tests[filter.value];
-  for (const el of document.querySelectorAll("[data-suggest][id^='f-']")) el.classList.toggle("gone-by-filter", !test(el));
-  for (const c of document.querySelectorAll("section.page")) c.classList.toggle("gone-by-filter", filter.value !== "all" && !c.querySelector("li[id^='f-']:not(.gone-by-filter)"));
+  const all = filter.value === "all";
+  const findings = [...document.querySelectorAll("[data-suggest][id^='f-']")];
+  for (const el of findings) el.classList.toggle("gone-by-filter", !test(el));
+  for (const c of document.querySelectorAll("section.page")) c.classList.toggle("gone-by-filter", !all && !c.querySelector("li[id^='f-']:not(.gone-by-filter)"));
+  for (const c of document.querySelectorAll("section.cause"))
+    c.classList.toggle("gone-by-filter", !all && !c.dataset.members.split(" ").some((id) => showing(document.getElementById("f-" + id))));
+  const causes = document.getElementById("causes");
+  if (causes) causes.classList.toggle("gone-by-filter", !all && !causes.querySelector("section.cause:not(.gone-by-filter)"));
+  for (const t of document.querySelectorAll("div.table"))
+    if (t.querySelector("tr[id^='f-']")) t.classList.toggle("gone-by-filter", !all && !t.querySelector("tr[id^='f-']:not(.gone-by-filter)"));
+  const shown = findings.filter(showing).length;
+  shownCount.textContent = all ? "" : shown + " of " + findings.length + " findings";
 }
 filter.addEventListener("change", apply);
 `;
@@ -298,7 +311,7 @@ ${c.failures.length ? `<div class="card alarm"><strong class="fail" style="font-
 ${c.notes.length ? `<div class="card"><strong>Notes</strong><ul>${c.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>` : ""}
 <p class="muted">Your verdict on each finding: <strong>Fine</strong> (intended: hidden from now on), <strong>Wrong</strong> (Grok misread the screenshot: hidden, and Grok is told), <strong>Fix</strong> (a real defect: kept as known until it is gone). The outlined button is Claude's suggestion; agreeing keeps its reason in <code>verdicts.txt</code>. Served by <code>.grok-bot/run.sh report</code> the buttons save at once; opened as a file they copy lines to paste into <code>.grok-bot/verdicts.txt</code>.</p>
 <p class="muted">"check" findings are measured in the browser and reliable. "Grok" findings are its reading of one screenshot; the text each one quotes was found on that screenshot, but the judgement can still be wrong: look before acting.</p>
-<div class="filter"><label for="filter">Show</label><select id="filter"><option value="all">all findings</option><option value="new">new since the previous run</option><option value="fix">Claude suggests fix</option><option value="hide">Claude suggests fine or wrong</option><option value="unsure">Claude is unsure</option><option value="none">not triaged by Claude</option></select><button id="redraw" hidden>Redraw with the new verdicts</button></div>
+<div class="filter"><label for="filter">Show</label><select id="filter"><option value="all">all findings</option><option value="new">new since the previous run</option><option value="fix">Claude suggests fix</option><option value="hide">Claude suggests fine or wrong</option><option value="unsure">Claude is unsure</option><option value="none">not triaged by Claude</option></select><span id="shown" class="muted"></span><button id="redraw" hidden>Redraw with the new verdicts</button></div>
 ${causeSection(open, c.causes)}
 ${goneSection(c.gone)}
 <h2>Pages with findings (${withFindings.length})</h2>

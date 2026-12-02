@@ -22,7 +22,7 @@ fail() {
   exit 1
 }
 
-BASE=main MAX_USD=3 KEEP_RUNS=8 SWEEP_VARIANTS="" REVIEW_VARIANTS="" BACKUP=1 FROM_GITHUB=1
+BASE=main MAX_USD=none KEEP_RUNS=8 SWEEP_VARIANTS="" REVIEW_VARIANTS="" BACKUP=1 FROM_GITHUB=1
 [ -f "$KIT/schedule.conf" ] && . "$KIT/schedule.conf"
 
 # What GitHub holds, colleagues' commits included: a fetch moves only

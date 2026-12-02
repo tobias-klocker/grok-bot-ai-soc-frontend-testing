@@ -31,8 +31,8 @@ const AI = !REDRAW && process.env.AI !== "0" && Boolean(process.env.XAI_API_KEY)
 // vision evals, Nov 2026).
 const TEXT_MODEL = process.env.TEXT_MODEL || "grok-4.3";
 const PAGE_MODEL = process.env.PAGE_MODEL || process.env.REVIEW_MODEL || "grok-4.7";
-// MAX_USD=none: no limit.
-const MAX_USD = process.env.MAX_USD === "none" ? Infinity : Number(process.env.MAX_USD || 2);
+// No limit unless MAX_USD=<n> sets one for a run: every changed screenshot and text is reviewed.
+const MAX_USD = !process.env.MAX_USD || process.env.MAX_USD === "none" ? Infinity : Number(process.env.MAX_USD);
 const budgetText = Number.isFinite(MAX_USD) ? `${MAX_USD}` : "no limit";
 const BUDGET = AI ? MAX_USD : 0;
 // FULL=1 reviews everything again; FULL=texts only the translations, FULL=pages only the screenshots.
