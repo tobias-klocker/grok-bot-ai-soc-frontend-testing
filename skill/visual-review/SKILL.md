@@ -44,9 +44,9 @@ fixing**; this skill is the same for every frontend.
 
 | Command | Does | Cost |
 |---|---|---|
-| `AI=0 .grok-bot/run.sh visual` | new sweep: every page in the basic variants (each language on desktop and phone), screenshots + automatic checks, report | free, 15–25 min |
-| `.grok-bot/run.sh visual-review` | Grok reviews the last sweep's screenshots and texts; unchanged ones are reused | what changed |
-| `.grok-bot/run.sh visual` | sweep and Grok in one go | what changed |
+| `AI=0 .grok-bot/run.sh visual` | new sweep: every page in the basic variants (each language on desktop and phone), screenshots + automatic checks, report | free, 10–20 min (9 on 14 Dec 2026) |
+| `.grok-bot/run.sh visual-review` | Grok reviews the last sweep's screenshots and texts; unchanged ones are reused | what changed; ~2.5 screenshots a minute |
+| `.grok-bot/run.sh visual` | sweep and Grok in one go | what changed; sweep + review time |
 | `MAX_USD=<n> …` | a budget for this run; what is left over waits for the next | ≤ n |
 | `SWEEP_ONLY='<route regex>' …` | only the routes matching a regular expression (see below) | — |
 | `SWEEP_VARIANTS='tablet wide qhd'` / `'all'` | extra sizes (820, 1920, 2560 px); default the basic ones | — |
@@ -62,9 +62,20 @@ fixing**; this skill is the same for every frontend.
 Several routes in `SWEEP_ONLY`: `SWEEP_ONLY='cases/\$caseId$|settings$|license$'`
 (the routes as `project/pages.ts` lists them, `$` before a parameter escaped).
 
-A sweep takes 15–25 minutes: start it in the background (Bash with
+A sweep takes 10–20 minutes: start it in the background (Bash with
 `run_in_background`) and wait for it to finish; progress is in
-`.grok-bot/runs/<run>/sweep.log`. Code changed since the last sweep needs
+`.grok-bot/runs/<run>/sweep.log`.
+
+Grok's review takes far longer than the sweep when much changed. Measured on
+14 Dec 2026: 2.5 screenshots a minute, texts included (3 requests in
+parallel; 14 text namespaces and 246 screenshots in 97 minutes), at about
+$0.04 a screenshot. 367 changed screenshots after two weeks of commits took
+about 2.5 hours and $14. The cost projection the review prints after its
+first screenshot ran 3 times too low that day. When the user asks how far a
+run is, read the last `Progress:` line of the output (every 10 screenshots:
+done of total, the pace and cost per screenshot measured in this run, and the
+time and money left, with the clock time it ends). Before the first one, use
+2.5 a minute. Never guess it. Code changed since the last sweep needs
 `visual`, not `visual-review` (that reuses the old screenshots).
 
 ## Reading a run

@@ -235,6 +235,37 @@ function findingsOf(answer) {
   }
 }
 
+// Every 10 screenshots: the pace and cost measured so far in this run, and
+// what they make of the rest, so the time left is read, not guessed.
+const PROGRESS_EVERY = 10;
+const duration = (min) => (min < 60 ? `${Math.round(min)} min` : `${Math.floor(min / 60)} h ${String(Math.round(min % 60)).padStart(2, "0")} min`);
+function progress(total) {
+  const start = Date.now();
+  let done = 0;
+  let paid = 0;
+  let answered = 0;
+  return {
+    cost(c) {
+      paid += c;
+      answered++;
+    },
+    done() {
+      done++;
+      if (done % PROGRESS_EVERY && done !== total) return;
+      const minutes = (Date.now() - start) / 60000;
+      const perMinute = done / Math.max(minutes, 1 / 60);
+      const left = total - done;
+      const each = answered ? paid / answered : 0;
+      const end = new Date(Date.now() + (left / perMinute) * 60000).toTimeString().slice(0, 5);
+      console.log(
+        left
+          ? `  Progress: ${done}/${total} screenshots in ${duration(minutes)}, ${perMinute.toFixed(1)} a minute, $${paid.toFixed(2)} ($${each.toFixed(3)} each); ${left} left: about ${duration(left / perMinute)} (until ${end}) and $${(each * left).toFixed(2)}`
+          : `  Progress: all ${total} screenshots in ${duration(minutes)}, ${perMinute.toFixed(1)} a minute, $${paid.toFixed(2)} ($${each.toFixed(3)} each)`,
+      );
+    },
+  };
+}
+
 // Runs jobs a few at a time while the budget allows each one's estimate.
 async function within(jobs, estimate, run) {
   const skipped = [];
@@ -424,7 +455,15 @@ const aiTexts = new Map(); // ns -> { findings, reused, skipped }
   const pageEstimate = () => ((imageTokens + 1100) * priceOf(PAGE_MODEL).in + 1500 * priceOf(PAGE_MODEL).out) / 1e6;
   console.log(`Screenshots: ${pageJobs.length} to review, ${unchanged} unchanged since their last review`);
   let measured = false;
+  const pace = progress(pageJobs.length);
   const runPage = async (j) => {
+    try {
+      await reviewPage(j);
+    } finally {
+      pace.done();
+    }
+  };
+  const reviewPage = async (j) => {
     const prompt = pagePrompt(j.p, j.v);
     const r = await ask(PAGE_MODEL, prompt, [`data:image/png;base64,${j.image.toString("base64")}`], 4000);
     if (!r.ok) {
@@ -445,6 +484,7 @@ const aiTexts = new Map(); // ns -> { findings, reused, skipped }
     state.pages[j.id] = { hash: j.h, findings, at: new Date().toISOString() };
     saveState();
     const kept = findings.filter((f) => f.onPage !== false).length;
+    pace.cost(r.cost);
     console.log(`  ${j.p.path} ${j.v}: ${kept} findings${findings.length > kept ? `, ${findings.length - kept} rejected` : ""} ($${r.cost.toFixed(3)})`);
   };
   const [first, ...rest] = pageJobs;

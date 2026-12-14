@@ -86,9 +86,17 @@ repo root:
    finding in several languages or themes of one device is shown once, naming
    every variant (`visual/group.mjs`).
 
-Costs: with grok-4.7 a screenshot costs about $0.01, so reviewing every page
-in 5 variants for the first time is about $5 (3 variants: `REVIEW_VARIANTS`,
-about $3). The texts are about $1 once. After that, only pages whose
+Costs: with grok-4.7 a screenshot costs about $0.04 (measured on 14 Dec 2026:
+$9.53 for 242), so reviewing every page in 5 variants for the first time is
+about $20. The projection the script prints after the first page ran 3 times
+too low that day.
+
+Time: Grok reviews about 2.5 screenshots a minute (3 requests in parallel;
+on 14 Dec 2026, 14 text namespaces and 246 screenshots took 97 minutes after
+the sweep). A run after two weeks of commits, with 367 changed screenshots,
+takes about 2.5 hours on top of the sweep, triage not counted. Every 10
+screenshots the review prints a `Progress:` line: done of total, the pace and
+cost per screenshot measured so far in this run, and the time and money left. The texts are about $1 once. After that, only pages whose
 screenshots changed and text files that changed are reviewed again
 (`state/visual-state.json`); usually $0.10-0.50. There is no limit: every
 changed screenshot and text is reviewed. The script measures what a
