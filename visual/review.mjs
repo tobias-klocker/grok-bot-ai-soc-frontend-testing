@@ -238,7 +238,10 @@ function findingsOf(answer) {
 // Every 10 screenshots: the pace and cost measured so far in this run, and
 // what they make of the rest, so the time left is read, not guessed.
 const PROGRESS_EVERY = 10;
-const duration = (min) => (min < 60 ? `${Math.round(min)} min` : `${Math.floor(min / 60)} h ${String(Math.round(min % 60)).padStart(2, "0")} min`);
+const duration = (minutes) => {
+  const min = Math.round(minutes);
+  return min < 60 ? `${min} min` : `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, "0")} min`;
+};
 function progress(total) {
   const start = Date.now();
   let done = 0;
@@ -256,10 +259,9 @@ function progress(total) {
       const perMinute = done / Math.max(minutes, 1 / 60);
       const left = total - done;
       const each = answered ? paid / answered : 0;
-      const end = new Date(Date.now() + (left / perMinute) * 60000).toTimeString().slice(0, 5);
       console.log(
         left
-          ? `  Progress: ${done}/${total} screenshots in ${duration(minutes)}, ${perMinute.toFixed(1)} a minute, $${paid.toFixed(2)} ($${each.toFixed(3)} each); ${left} left: about ${duration(left / perMinute)} (until ${end}) and $${(each * left).toFixed(2)}`
+          ? `  Progress: ${done}/${total} screenshots in ${duration(minutes)}, ${perMinute.toFixed(1)} a minute, $${paid.toFixed(2)} ($${each.toFixed(3)} each); ${left} left: about ${duration(left / perMinute)} and $${(each * left).toFixed(2)}`
           : `  Progress: all ${total} screenshots in ${duration(minutes)}, ${perMinute.toFixed(1)} a minute, $${paid.toFixed(2)} ($${each.toFixed(3)} each)`,
       );
     },

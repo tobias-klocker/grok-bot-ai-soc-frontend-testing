@@ -74,7 +74,7 @@ about 2.5 hours and $14. The cost projection the review prints after its
 first screenshot ran 3 times too low that day. When the user asks how far a
 run is, read the last `Progress:` line of the output (every 10 screenshots:
 done of total, the pace and cost per screenshot measured in this run, and the
-time and money left, with the clock time it ends). Before the first one, use
+time and money left). Before the first one, use
 2.5 a minute. Never guess it. Code changed since the last sweep needs
 `visual`, not `visual-review` (that reuses the old screenshots).
 
