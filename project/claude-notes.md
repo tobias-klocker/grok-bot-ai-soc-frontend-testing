@@ -41,7 +41,8 @@ Check each text finding against the locale files and the glossary: formal
 "Workspace", es "espacio de trabajo"); Finding (de "Finding", es "hallazgo");
 Case (de "Fall", es "caso"); collecting a source's data (de "Erfassung", not
 "Sammlung", except TAXII-Sammlung and Microsoft's Datensammlungsregel; the
-verb "sammeln" is fine); roles without gender forms. Grok over-rates
+verb "sammeln" is fine; es "recopilación", not the noun "recogida"; the verb
+"recoger" and "Recogida por" are fine); roles without gender forms. Grok over-rates
 severity and misreads the glossary as banning German plurals and genitives
 (die Findings, des Workspaces are correct), compound hyphens (AI-SOC-Größe is
 correct) and Spanish invariant acronyms (las CPU). Microsoft's own names are
