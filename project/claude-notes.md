@@ -37,7 +37,7 @@ web app. Grok is told `review-notes.md`; this is for Claude's triage and fixes.
 ## Grok's known misreads of the texts
 
 Check each text finding against the locale files and the glossary: formal
-"Sie"/"usted"; the AI SOC (de "der AI SOC", es "el AI SOC"); Workspace (de
+"Sie"/"usted"; the AI SOC (de "das AI SOC", es "el AI SOC"); Workspace (de
 "Workspace", es "espacio de trabajo"); Finding (de "Finding", es "hallazgo");
 Case (de "Fall", es "caso"); roles without gender forms. Grok over-rates
 severity and misreads the glossary as banning German plurals and genitives

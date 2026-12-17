@@ -295,10 +295,10 @@
       "at": "2026-12-14"
     },
     "ai-soc-article": {
-      "title": "'das/die/la AI SOC' against the glossary",
+      "title": "One article for the AI SOC: de 'das', es 'el'",
       "suggest": "fix",
       "fixIn": "web/src de.json: settings 735; collection 527, 1205, 1206, 1210-1212, 1216; soc/cases 795, 923, 929, 1506, 1507, 1629; network 4, 35; audit 203, 204; assets 251, 253, 282, 283, 302, 306, 307, 312; soc 638, 659; errors.de.json 119 ('kein AI SOC' → 'keinen'). es.json: soc 665, 689. Server: integrations/message/locales/de.json 13, 33, 106, 108, 179, 209, 210; reports/builtin/locales/de.json 20, 27",
-      "why": "The glossary says der AI SOC / el AI SOC. In the German web texts 17 lines say 'das AI SOC', 11 'die/keine AI SOC' and 1 'kein' for 'keinen'; 9 server lines say 'das', 2 Spanish lines 'la AI SOC'. 'Die AI SOCs' is the plural and right. Pronouns in the same sentence change too (assets 302 'sie nennt').",
+      "why": "Decided on 17 Dec 2026: German is 'das AI SOC' (glossary changed, all German texts follow); a finding that asks for 'der/den AI SOC' is wrong. As found before that: the glossary said der AI SOC / el AI SOC. In the German web texts 17 lines say 'das AI SOC', 11 'die/keine AI SOC' and 1 'kein' for 'keinen'; 9 server lines say 'das', 2 Spanish lines 'la AI SOC'. 'Die AI SOCs' is the plural and right. Pronouns in the same sentence change too (assets 302 'sie nennt').",
       "at": "2026-12-17"
     },
     "partner-term": {
