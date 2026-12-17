@@ -14,6 +14,11 @@ web app. Grok is told `review-notes.md`; this is for Claude's triage and fixes.
 
 - The app: `web/src/…`; its routes for the sweep: `web/e2e/routes.ts`, signed
   in through `web/e2e/app.ts` (`project/pages.ts` uses both).
+- Finding pages: besides the first finding of the list, the sweep opens one
+  finding per family of the AI SOC's rules (`familyKinds` in
+  `project/pages.ts`, from `web/src/mocks/seed/findingFamilies.ts`). Their
+  route ends in the kind, `…/findings/$findingId~beacon`; a defect on several
+  of them is one cause. All of them alone: `SWEEP_ONLY='~'`.
 - Texts: `web/src/**/locales/{en,de,es}.json` and
   `web/src/shared/i18n/locales/errors.{en,de,es}.json`; the server keeps copies
   of some (`internal/iam/audit/httpapi/actionnames/*.json`,

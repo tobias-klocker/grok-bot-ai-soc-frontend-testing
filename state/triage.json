@@ -117,16 +117,16 @@
     "term-inconsistent": {
       "title": "One concept, several words",
       "suggest": "fix",
-      "fixIn": "locales, a193b07e9",
-      "why": "Seed record: 'Ausgangsdatensatz', 'Auslösender Datensatz', 'Startdatensatz'; seat: 'Kontositz' and 'Arbeitsplatz' (es 'asiento', 'puesto'); also Produktadministration/-administrator (7×/7×), Dienstzugang/Dienstkonto, Rücknahme/Zurückziehen, Standards/Vorgaben, es periodo/período (20×/18×) and portal de cuenta/cuentas. Grok's reasons are often wrong, the inconsistencies are real.",
-      "at": "2026-11-25"
+      "fixIn": "web/src: access de.json productAdmins (4 texts), soc/cases de.json 2044, 2045 (abgelehnt/Ablehnungen against Sperren), soc es.json finding.roles (Funciones against Roles), errors.es.json 'sitio' against 'sede', and 18 'periodo(s)' against 38 'período(s)' in the es texts",
+      "why": "One concept, two words in the same language: Produkt-Admin/Produktadmin…, abgelehnt/gesperrt, Funciones/Roles, sitio/sede, periodo/período. Grok's reasons are often wrong, the inconsistencies are real.",
+      "at": "2026-12-17"
     },
     "glossary-breach": {
       "title": "Finding and Workspace translated against the glossary",
       "suggest": "fix",
-      "fixIn": "locales, a193b07e9",
-      "why": "'Funde', 'Befund' and 'Arbeitsbereich' where the glossary says Finding and Workspace.",
-      "at": "2026-11-25"
+      "fixIn": "web/src de.json: soc 569, soc/cases 924, 1548, 1575, 1576, 1629, 1656, 1657, network 30, 131, errors.de.json 168 (Befund); audit 638 (Art des Fundes); settings 719, 723, 739 (Arbeitsbereichs). es.json: collection 844 (este workspace)",
+      "why": "'Befund' (11 lines), 'Fund' and 'Arbeitsbereich' where the German glossary says Finding and Workspace; 'workspace' where the Spanish one says espacio de trabajo. The collection texts' Log-Analytics-Arbeitsbereich is Microsoft's term and right.",
+      "at": "2026-12-17"
     },
     "reihenfolge": {
       "title": "'in Reihenfolge' is not idiomatic",
@@ -185,16 +185,16 @@
     "de-small-grammar": {
       "title": "Small German grammar slips",
       "suggest": "fix",
-      "fixIn": "locales; done in c7aa703b6",
+      "fixIn": "web/src de.json: soc/cases evidence.generic.recipient, audit 633 (fields.targetId), soc cases.lede, and the genitive without -s ('des/dieses/eines Workspace') in soc/cases 650, 670, socreport 44, workspaces 501, audit 1181, 1182, errors.de.json 15, 119, 266",
       "why": "Each is a real slip a German reader notices; low weight.",
-      "at": "2026-11-25"
+      "at": "2026-12-17"
     },
     "es-small-wording": {
       "title": "Small Spanish wording slips",
       "suggest": "fix",
-      "fixIn": "locales; done in c7aa703b6",
+      "fixIn": "web/src: audit es.json (11 texts with 'Se añadió/cambió/eliminó'), collection es.json clock.offDayValue, workspaces es.json overview.mtta",
       "why": "Each is a real slip a Spanish reader notices; low weight.",
-      "at": "2026-11-25"
+      "at": "2026-12-16"
     },
     "grok-misreads-new": {
       "title": "Grok: correct texts called wrong",
@@ -295,11 +295,11 @@
       "at": "2026-12-14"
     },
     "ai-soc-article": {
-      "title": "'die/la AI SOC' against the glossary",
+      "title": "'das/die/la AI SOC' against the glossary",
       "suggest": "fix",
-      "fixIn": "web/src/features/soc/locales/de.json and es.json: summary.strip.reasoning, summary.checks.meta",
-      "why": "The glossary says der AI SOC / el AI SOC, as every other text does; summary.strip.reasoning and summary.checks.meta make it feminine: de \"Einschätzung der AI SOC\", \"Die AI SOC bestätigt\" (soc de.json:619, :640), es \"de la AI SOC\", \"La AI SOC confirma\" (soc es.json:646, :670).",
-      "at": "2026-12-14T15:29:32.283Z"
+      "fixIn": "web/src de.json: settings 735; collection 527, 1205, 1206, 1210-1212, 1216; soc/cases 795, 923, 929, 1506, 1507, 1629; network 4, 35; audit 203, 204; assets 251, 253, 282, 283, 302, 306, 307, 312; soc 638, 659; errors.de.json 119 ('kein AI SOC' → 'keinen'). es.json: soc 665, 689. Server: integrations/message/locales/de.json 13, 33, 106, 108, 179, 209, 210; reports/builtin/locales/de.json 20, 27",
+      "why": "The glossary says der AI SOC / el AI SOC. In the German web texts 17 lines say 'das AI SOC', 11 'die/keine AI SOC' and 1 'kein' for 'keinen'; 9 server lines say 'das', 2 Spanish lines 'la AI SOC'. 'Die AI SOCs' is the plural and right. Pronouns in the same sentence change too (assets 302 'sie nennt').",
+      "at": "2026-12-17"
     },
     "partner-term": {
       "title": "Grok: 'partner' must be translated in Spanish",
@@ -307,6 +307,20 @@
       "fixIn": "",
       "why": "Partner is the product's term (claude-notes.md); 'clientes' are a partner's customers, another concept.",
       "at": "2026-12-14"
+    },
+    "socreport-phone-overflow": {
+      "title": "SOC report slides cut off at both edges on phones",
+      "suggest": "fix",
+      "fixIn": "web/src/features/soc/socreport/socreport.css: .socreport-deck centres its fixed 1280 × 720 .socreport-slide with align-items: center (use 'safe center' or margin-inline: auto so the overflow is scrollable, or scale the slides to the view on narrow screens)",
+      "why": "On en/de/es phone the 1280 px slides are centred in a 390 px view, so the cover, tiles, chart and notes start mid-word at the left edge (en-phone-light: 'OC analysis', 'm 18 sources') and that part cannot be scrolled to.",
+      "at": "2026-12-16"
+    },
+    "locale-mojibake": {
+      "title": "Mis-encoded umlaut and accent in the audit texts",
+      "suggest": "fix",
+      "fixIn": "web/src/features/audit/locales/de.json fields.offsets → 'Abstände der Absender (Sekunden)'; es.json fields.more → 'Más remitentes'",
+      "why": "The locale files really contain 'AbstÃ¤nde' (audit de.json:736) and 'MÃ¡s' (audit es.json:739): UTF-8 read as Latin-1; no other 'Ã' in web/src.",
+      "at": "2026-12-16"
     }
   },
   "findings": {
@@ -863,22 +877,19 @@
       "at": "2026-11-24"
     },
     "de750f79768166e0": {
-      "suggest": "unsure",
-      "why": "The run page's preview frame loads /downloads/reports/sample; the mock seems to answer with the app itself (its scripts blocked by the sandbox, sometimes a 404). Likely a mock gap, not the app: check in pnpm dev:mock.",
-      "cause": "report-preview-mock",
-      "at": "2026-11-24"
+      "suggest": "fine",
+      "why": "The test browser puts its fixed clock into every frame; the report's frame allows no scripts (ReportFrame.tsx sandbox=\"\") and refuses it. The sample has no script of its own, and the report shows in the screenshot.",
+      "at": "2026-12-17"
     },
     "f9de2d74ea26ebec": {
       "suggest": "unsure",
-      "why": "The run page's preview frame loads /downloads/reports/sample; the mock seems to answer with the app itself (its scripts blocked by the sandbox, sometimes a 404). Likely a mock gap, not the app: check in pnpm dev:mock.",
-      "cause": "report-preview-mock",
-      "at": "2026-11-24"
+      "why": "A 404 that comes and goes: a repeat of the sweep's report pages on 17 Dec, logging every answer, had none. The page itself is complete in the screenshot.",
+      "at": "2026-12-17"
     },
     "5ca1b64a26a6b0c9": {
-      "suggest": "unsure",
-      "why": "The run page's preview frame loads /downloads/reports/sample; the mock seems to answer with the app itself (its scripts blocked by the sandbox, sometimes a 404). Likely a mock gap, not the app: check in pnpm dev:mock.",
-      "cause": "report-preview-mock",
-      "at": "2026-11-24"
+      "suggest": "fine",
+      "why": "The test browser puts its fixed clock into every frame; the report's frame allows no scripts (ReportFrame.tsx sandbox=\"\") and refuses it. The sample has no script of its own, and the report shows in the screenshot.",
+      "at": "2026-12-17"
     },
     "39c3c0580b17af36": {
       "suggest": "fine",
@@ -2831,9 +2842,8 @@
     },
     "49b0b7e0e364aedb": {
       "suggest": "unsure",
-      "why": "The run page frames /downloads/reports/sample; the static mock build answers it with the app or a 404. Neither the dev mock nor the preview build answers 404 on the schedule or run pages alone: in the sweep they follow a run page, whose frame request lands on them (2 of 8 variants, 25 Nov).",
-      "cause": "report-preview-mock",
-      "at": "2026-11-25"
+      "why": "A 404 that comes and goes: a repeat of the sweep's report pages on 17 Dec, logging every answer, had none. The page itself is complete in the screenshot.",
+      "at": "2026-12-17"
     },
     "43bf6e4ed3837404": {
       "suggest": "fix",
@@ -2843,15 +2853,13 @@
     },
     "7a6310af893d2f47": {
       "suggest": "unsure",
-      "why": "The run page frames /downloads/reports/sample; the static mock build answers it with the app or a 404. Neither the dev mock nor the preview build answers 404 on the schedule or run pages alone: in the sweep they follow a run page, whose frame request lands on them (2 of 8 variants, 25 Nov).",
-      "cause": "report-preview-mock",
-      "at": "2026-11-25"
+      "why": "A 404 that comes and goes: a repeat of the sweep's report pages on 17 Dec, logging every answer, had none. The page itself is complete in the screenshot.",
+      "at": "2026-12-17"
     },
     "531903af2bae4fc8": {
       "suggest": "unsure",
-      "why": "The run page frames /downloads/reports/sample; the static mock build answers it with the app or a 404. Neither the dev mock nor the preview build answers 404 on the schedule or run pages alone: in the sweep they follow a run page, whose frame request lands on them (2 of 8 variants, 25 Nov).",
-      "cause": "report-preview-mock",
-      "at": "2026-11-25"
+      "why": "A 404 that comes and goes: a repeat of the sweep's report pages on 17 Dec, logging every answer, had none. The page itself is complete in the screenshot.",
+      "at": "2026-12-17"
     },
     "e7bafbb0916c3767": {
       "suggest": "fix",
@@ -4769,9 +4777,9 @@
       "at": "2026-12-14"
     },
     "45719ac8b580fb95": {
-      "suggest": "unsure",
-      "why": "A request on the workspace settings page answers 404 in all 8 variants; the sweep does not record its URL and the page before it is workspace access, not a report run. The network tab in pnpm dev:mock would show which request it is.",
-      "at": "2026-12-14"
+      "suggest": "fine",
+      "why": "Both 404s are the API's contract: no reset yet (core.reset_none) and no base pass yet (core.base_pass_none), see openapi.yaml; seen by logging the answers of the page.",
+      "at": "2026-12-17"
     },
     "6c1ea3ff51bf5c8d": {
       "suggest": "unsure",
@@ -4782,6 +4790,956 @@
       "suggest": "unsure",
       "why": "'benigno demostrado' reads as a noun phrase; whether 'demostrado benigno' reads better for 'proven benign' needs a Spanish reader.",
       "at": "2026-12-14"
+    },
+    "02ce1a7e8eb9d48b": {
+      "suggest": "unsure",
+      "why": "'A credential that accesses still sign in with cannot be deleted' (collection en.json credentials summary) is grammatical but hard to parse; the user decides whether to rephrase, e.g. 'A credential that accesses still sign in with' → 'A credential still used by an access'.",
+      "at": "2026-12-16"
+    },
+    "8d76b80089ad1c60": {
+      "suggest": "unsure",
+      "why": "'A credential that accesses still sign in with cannot be deleted' (collection en.json credentials summary) is grammatical but hard to parse; the user decides whether to rephrase, e.g. 'A credential that accesses still sign in with' → 'A credential still used by an access'.",
+      "at": "2026-12-16"
+    },
+    "9a1a85821f558b63": {
+      "suggest": "fine",
+      "why": "The screenshot shows the recipient description wrapping in the value column of the card's fact list on a phone, as elsewhere.",
+      "cause": "phone-value-column",
+      "at": "2026-12-16"
+    },
+    "9478fbf15e9759da": {
+      "suggest": "fine",
+      "why": "The screenshot shows the recipient description wrapping in the value column of the card's fact list on a phone, as elsewhere.",
+      "cause": "phone-value-column",
+      "at": "2026-12-16"
+    },
+    "a0c14d2314ce218e": {
+      "suggest": "fine",
+      "why": "'12 desde la lectura anterior' wraps in the value column on a phone; '1 desde…' is just shorter.",
+      "cause": "phone-value-column",
+      "at": "2026-12-16"
+    },
+    "601431effe29679b": {
+      "suggest": "fine",
+      "why": "The mock's runs are generated in English (web/src/mocks/reports/titles.ts gives the title in the run's language), so 'License usage' is the run's title.",
+      "cause": "report-run-language",
+      "at": "2026-12-16"
+    },
+    "0b867c8c0a876cfa": {
+      "suggest": "fine",
+      "why": "The run was generated in English; its title comes from the run (web/src/mocks/reports/titles.ts), not from the interface texts.",
+      "cause": "report-run-language",
+      "at": "2026-12-16"
+    },
+    "0cad99c622322bfa": {
+      "suggest": "fine",
+      "why": "The partner's license_usage run in web/src/mocks/partner/seed.ts is an English run, so its title stays English.",
+      "cause": "report-run-language",
+      "at": "2026-12-16"
+    },
+    "0cdee2dd9749ec39": {
+      "suggest": "fix",
+      "why": "The finding's subtitle reads '1 records' (en-desktop-dark).",
+      "cause": "records-count-plural",
+      "at": "2026-12-16"
+    },
+    "74eb00a0c8c08905": {
+      "suggest": "fix",
+      "why": "The cover reads 'OC analysis' and 'ODUCTION', cut off at the left edge.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "4d1221b611ab5020": {
+      "suggest": "fix",
+      "why": "The cover reads 'OC analysis' and 'ODUCTION', cut off at the left edge.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "0683bd79fca051aa": {
+      "suggest": "fix",
+      "why": "'m 18 sources' and the tiles are cut off at the left edge.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "b1ddc0f7023f0d44": {
+      "suggest": "fix",
+      "why": "'m 18 sources' and the tiles are cut off at the left edge.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "c2a6c901f8de0665": {
+      "suggest": "fix",
+      "why": "The German cover is cut off at the left edge the same way.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "9a674e1f2ed1dc66": {
+      "suggest": "fix",
+      "why": "The chart's legend and last bar run past the right edge: the same fixed-width slide.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "bd96785fe3b3980c": {
+      "suggest": "fix",
+      "why": "The chart's legend and last bar run past the right edge: the same fixed-width slide.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "9efe913529a7a087": {
+      "suggest": "fix",
+      "why": "The note under the chart runs past both edges.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "ab3cc1a485dd2c2e": {
+      "suggest": "fix",
+      "why": "The German data slide runs past both edges.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "012f9a8ae18a2d2c": {
+      "suggest": "fix",
+      "why": "The Spanish cover's date line starts mid-word at the left edge.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "cd85e1ec964a79a7": {
+      "suggest": "fix",
+      "why": "The Spanish tiles are cut off at the left edge.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "4966489622af6066": {
+      "suggest": "fix",
+      "why": "The Spanish notes start mid-word at the left edge.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-16"
+    },
+    "5263e9e8aab69e87": {
+      "suggest": "wrong",
+      "why": "In es-phone-light every option's description, Slack's and Teams' included, is left-aligned under its title; none is centred.",
+      "at": "2026-12-16"
+    },
+    "3a93d7ff60bb4355": {
+      "suggest": "wrong",
+      "why": "'Begründung' is the app's German term for a judgement.",
+      "cause": "judgement-term",
+      "at": "2026-12-16"
+    },
+    "e568de771a4d039b": {
+      "suggest": "wrong",
+      "why": "'begründen' follows the app's term 'Begründung' for a judgement.",
+      "cause": "judgement-term",
+      "at": "2026-12-16"
+    },
+    "904c045059eefe28": {
+      "suggest": "wrong",
+      "why": "'Begründung' is the app's German term for a judgement.",
+      "cause": "judgement-term",
+      "at": "2026-12-16"
+    },
+    "f4fc9e6711b8c8b1": {
+      "suggest": "wrong",
+      "why": "'begründen' follows the app's term 'Begründung' for a judgement.",
+      "cause": "judgement-term",
+      "at": "2026-12-16"
+    },
+    "cbbe920569980c2d": {
+      "suggest": "wrong",
+      "why": "'begründet' follows the app's term 'Begründung' for a judgement.",
+      "cause": "judgement-term",
+      "at": "2026-12-16"
+    },
+    "8f4993aa5f169ccd": {
+      "suggest": "wrong",
+      "why": "'begründet' follows the app's term 'Begründung' for a judgement.",
+      "cause": "judgement-term",
+      "at": "2026-12-16"
+    },
+    "1a1d69b6c4b4d448": {
+      "suggest": "wrong",
+      "why": "Times that lie behind the files' write time are earlier, and 'liegen … Minuten vor dem Zeitpunkt' says exactly that.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "a2bf5eaea9639919": {
+      "suggest": "fix",
+      "why": "Grok's reason is wrong (the hint has no 'Arbeitsbereich'), but it reads 'Das AI SOC zählt', and the glossary has 'der AI SOC'.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-16"
+    },
+    "30043a8a370e1737": {
+      "suggest": "fix",
+      "why": "'startet den AI SOC des Arbeitsbereichs neu' means the app's workspace, which is 'Workspace' in German (settings de.json has 'Arbeitsbereich' in three hints).",
+      "cause": "glossary-breach",
+      "at": "2026-12-16"
+    },
+    "3c050af97df1832c": {
+      "suggest": "wrong",
+      "why": "'die Findings' is the glossary's German plural.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "d9efae9adeb4a40e": {
+      "suggest": "wrong",
+      "why": "'Findings' is the glossary's German plural.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "93b9d68bfa74a028": {
+      "suggest": "wrong",
+      "why": "'Findings' is the glossary's German plural.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "a7a2ed7ee81304f0": {
+      "suggest": "wrong",
+      "why": "The text has no 'Findings' at all: 'Ändern oder entfernen Sie die Filter oben…'.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "f252f25cd6fe859c": {
+      "suggest": "wrong",
+      "why": "'Findings' is the glossary's German plural.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "64529e1db34c2922": {
+      "suggest": "wrong",
+      "why": "'Jedes Finding' is the glossary's term, in the singular.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "3e4be43bf6ae005e": {
+      "suggest": "wrong",
+      "why": "'dieses Findings' is the correct genitive.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "9a852f5a418ef9e7": {
+      "suggest": "wrong",
+      "why": "'dieses Workspaces' is the correct genitive.",
+      "cause": "glossary-misread",
+      "at": "2026-12-16"
+    },
+    "ff51109aa5dded49": {
+      "suggest": "wrong",
+      "why": "In connection_other {{device}} is a plural subject ('{{count}} Geräte', devicesSubject_other in cases de.json), so 'haben' is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "080d280644a89944": {
+      "suggest": "wrong",
+      "why": "In the _other form {{device}} is a plural subject ('{{count}} Geräte'), so 'haben' is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "ea3350af444b6876": {
+      "suggest": "wrong",
+      "why": "In the _other form {{device}} is plural ('{{count}} dispositivos'), so 'se conectaron' is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "bdf1bd5bfd739002": {
+      "suggest": "wrong",
+      "why": "In the _other form {{device}} is plural, so 'no lograron' is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "fb3c5a010ea504b7": {
+      "suggest": "fix",
+      "why": "In 'Mail von {{from}} an {{to}} zugestellt' the sender is singular ('unbekanntem Absender'), but the recipient is plural ('unbekannte Empfänger'); it should be the accusative singular 'unbekannten Empfänger' (not Grok's dative).",
+      "cause": "de-small-grammar",
+      "at": "2026-12-16"
+    },
+    "ac6a774af662863f": {
+      "suggest": "wrong",
+      "why": "'la admite' and 'iníciela' refer to 'esta importación' (feminine), not to 'tamaño', which matches the English 'holds it' / 'start it'.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "d780c5a69248f013": {
+      "suggest": "fine",
+      "why": "The Spanish audit actions use both active and 'Se …' forms ('Finalizó…', 'Se completó…'); same meaning.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "703af99888d2063f": {
+      "suggest": "wrong",
+      "why": "'des AI SOC von Workspace {{workspace}}' (before a name) is correct German; no genitive is missing.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "7070106335578d91": {
+      "suggest": "wrong",
+      "why": "'von Workspace {{workspace}}' (before a name) is correct German.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "bfb3ff6263abec97": {
+      "suggest": "wrong",
+      "why": "'von Workspace {{workspace}}' (before a name) is correct German.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "fbd9f116bd1ef54a": {
+      "suggest": "wrong",
+      "why": "'von Workspace {{workspace}}' (before a name) is correct German.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "3066107f68dc8541": {
+      "suggest": "fix",
+      "why": "audit de.json core.ai_soc_on reads 'Das AI SOC …; es beginnt', but the glossary has 'der AI SOC'.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-16"
+    },
+    "40afbbb20d43b718": {
+      "suggest": "fix",
+      "why": "audit de.json core.ai_soc_off reads 'Das AI SOC wurde ausgeschaltet', but the glossary has 'der AI SOC'.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-16"
+    },
+    "7d8f530e29d1afb7": {
+      "suggest": "fix",
+      "why": "audit de.json:736 really contains 'AbstÃ¤nde'.",
+      "cause": "locale-mojibake",
+      "at": "2026-12-16"
+    },
+    "e704710fb2baa165": {
+      "suggest": "fix",
+      "why": "audit es.json:739 really contains 'MÃ¡s'.",
+      "cause": "locale-mojibake",
+      "at": "2026-12-16"
+    },
+    "6da966bdc6f8a13e": {
+      "suggest": "fine",
+      "why": "The German operation names use 'abrufen' for 'View' most often (getWorkspace, getCase, getSettings…), and 'ansehen' too; 'Lizenz abrufen' follows the majority.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "b00e4a9a64b20d0f": {
+      "suggest": "fine",
+      "why": "The Spanish operation names use both 'Ver' (15 times) and 'Consultar' for 'View'; same meaning.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "4bf93e9e32931a68": {
+      "suggest": "wrong",
+      "why": "Grok's suggestion is the same text without the comma, and a comma before 'und' between two main clauses is allowed.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "7da6e617f8007d5b": {
+      "suggest": "wrong",
+      "why": "Grok's suggestion is the same text without the comma, and a comma before 'und' between two main clauses is allowed.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "07c5f1e5860b20e8": {
+      "suggest": "wrong",
+      "why": "The outcome labels a single template (feminine 'plantilla': the lede reads 'Asignada: un evento de una clase'), so the feminine singular is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "f51bb941c78d09eb": {
+      "suggest": "wrong",
+      "why": "The outcome labels a single template ('plantilla'), so 'Conocida, no necesaria' agrees.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "20e7c31cbc1a7f94": {
+      "suggest": "wrong",
+      "why": "The outcome labels a single template ('plantilla'), so 'Mixta' agrees.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "4cbf99e77ccabdb5": {
+      "suggest": "wrong",
+      "why": "'Base Event' is the OCSF class name, kept in all three languages (the lede says 'Base Event: leída, pero ninguna clase encaja').",
+      "cause": "protocol-terms",
+      "at": "2026-12-16"
+    },
+    "a6508425fc5919e2": {
+      "suggest": "wrong",
+      "why": "Partner is the product's term.",
+      "cause": "partner-term",
+      "at": "2026-12-16"
+    },
+    "92d83ceff8ea3565": {
+      "suggest": "wrong",
+      "why": "Partner is the product's term.",
+      "cause": "partner-term",
+      "at": "2026-12-16"
+    },
+    "b149c90d85eb5aa8": {
+      "suggest": "wrong",
+      "why": "Partner is the product's term.",
+      "cause": "partner-term",
+      "at": "2026-12-16"
+    },
+    "39c6440c356d51d2": {
+      "suggest": "fix",
+      "why": "Grok's 'des Workspaces' point is wrong, but network de.json unavailable.body reads 'Das AI SOC', against the glossary's 'der AI SOC' (the lede on line 4 does too).",
+      "cause": "ai-soc-article",
+      "at": "2026-12-16"
+    },
+    "0181a4aac27db404": {
+      "suggest": "wrong",
+      "why": "This is the _one form: 'von 1 Schlüssel' is the correct dative singular; Grok's 'Schlüsseln' is the plural.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "3cce2968603deba9": {
+      "suggest": "fine",
+      "why": "An option label without an article ('mit zweitem Faktor') is normal German.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "9277e15110cf9b45": {
+      "suggest": "fine",
+      "why": "An option label without an article ('con segundo factor') is normal Spanish.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "698fa8e48037b10c": {
+      "suggest": "fine",
+      "why": "'Schreiben Sie eine Domain als contoso.com oder für ihre Subdomains als *.contoso.com' is correct and says what the English says.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "085411b6b6f38bb9": {
+      "suggest": "fine",
+      "why": "Here the text names the person who placed it, not a role, and paired forms for people are intended.",
+      "cause": "gender-style",
+      "at": "2026-12-16"
+    },
+    "7d31b6cf34151eaf": {
+      "suggest": "wrong",
+      "why": "'Für das andere konnte der AI SOC nicht gelesen werden' is correct German; Grok's suggestion is the same with the words reordered.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "a8651ebbe433dc16": {
+      "suggest": "unsure",
+      "why": "The tag 'Klasse' labels the case's report group ('Bestätigte Vorfälle', 'Zu bestätigen', DetailSlide.tsx:69), where Spanish has 'Grupo'; whether 'Gruppe' reads better is the user's call.",
+      "at": "2026-12-16"
+    },
+    "ac77bf70f3e04e26": {
+      "suggest": "fix",
+      "why": "German has 'Zeit bis zur Übernahme', but 'Tiempo hasta la toma' gives 'toma' no object, which Spanish readers will not take as taking a case on; 'Tiempo hasta hacerse cargo' would be clearer.",
+      "cause": "es-small-wording",
+      "at": "2026-12-16"
+    },
+    "18e267bb67a07554": {
+      "suggest": "fine",
+      "why": "'Importación sin firma tras una verificada' says the same thing in an audit name's short style.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "e8c5f2287bcf5328": {
+      "suggest": "wrong",
+      "why": "'AI-SOC-Größen' is the correct German compound.",
+      "cause": "compound-hyphens",
+      "at": "2026-12-16"
+    },
+    "61e51be33af2521f": {
+      "suggest": "wrong",
+      "why": "'AI-SOC-Daten' is the correct German compound; Grok's 'AI SOC-Daten' is not.",
+      "cause": "compound-hyphens",
+      "at": "2026-12-16"
+    },
+    "6264209b40f074c7": {
+      "suggest": "wrong",
+      "why": "scope.none stands for workspaces ('espacios de trabajo', masculine) and credential.none for 'credencial' (feminine), so 'ninguno' and 'ninguna' are both right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "fabcd66c60775ff5": {
+      "suggest": "fine",
+      "why": "The Spanish keeps the English's terse style and says the same.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "50da478d67eb1334": {
+      "suggest": "wrong",
+      "why": "'Batches' is an intended technical term on the operator page.",
+      "cause": "terms-misread",
+      "at": "2026-12-16"
+    },
+    "75cfca198e112633": {
+      "suggest": "wrong",
+      "why": "'Cuts' is an intended technical term on the operator page.",
+      "cause": "terms-misread",
+      "at": "2026-12-16"
+    },
+    "2768555beef903f2": {
+      "suggest": "wrong",
+      "why": "'Links auf https-Adressen' is idiomatic German (verlinken auf).",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "d879cb938417ac23": {
+      "suggest": "wrong",
+      "why": "'prioridad {{value}}' is a fragment inside a sentence; the English is lowercase too.",
+      "cause": "lowercase-fragments",
+      "at": "2026-12-16"
+    },
+    "a3a97bc51368fae9": {
+      "suggest": "wrong",
+      "why": "'impacto {{value}}' is a fragment inside a sentence; the English is lowercase too.",
+      "cause": "lowercase-fragments",
+      "at": "2026-12-16"
+    },
+    "3e3729d08a11ace5": {
+      "suggest": "wrong",
+      "why": "'Shown' marks a term the evidence holds (German 'Belegt'), so 'Demostrado' is the meaning; 'Mostrado' would be just 'displayed'.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "f5b72a9fefb30b75": {
+      "suggest": "fix",
+      "why": "Both spellings are correct, but the es locale files have 'período' 37 times and 'periodo' 15 times; pick one (socreport es.json uses 'periodo').",
+      "cause": "term-inconsistent",
+      "at": "2026-12-16"
+    },
+    "a20cfeb6968ac18d": {
+      "suggest": "fine",
+      "why": "'{{count}} fuente más recopila con normalidad' is natural Spanish.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "c42f5a013bbf1dc9": {
+      "suggest": "wrong",
+      "why": "'erfassen normal' is correct German; Grok's 'normalerweise' (usually) changes the meaning.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "c036bd79b11e67bc": {
+      "suggest": "wrong",
+      "why": "In German a capital letter after a colon is right when a full sentence follows ('Eine erneute Sendung ist fehlgeschlagen…').",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "d07774e70871e8fc": {
+      "suggest": "fine",
+      "why": "'está medido para' matches the English 'is measured to hold'.",
+      "cause": "wording-fine",
+      "at": "2026-12-16"
+    },
+    "6ae2186cb02b6253": {
+      "suggest": "wrong",
+      "why": "'may not' means 'is not allowed to' (German 'darf nicht', and the operator then grants read access), not a possibility; 'no puede' fits.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "b0f615b639480cd6": {
+      "suggest": "wrong",
+      "why": "'sie' refers to the confirmation (die Bestätigung) the lapsed reasons are about, so the feminine pronoun is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-16"
+    },
+    "5f8879874a0e0f5a": {
+      "suggest": "fine",
+      "why": "The whole hostname is wider than the 358 px the phone leaves at headline size ('212.corp.example.com' alone takes about 295 px), so it breaks at its hyphen.",
+      "cause": "word-breaks",
+      "at": "2026-12-17"
+    },
+    "9bd569c0483eced0": {
+      "suggest": "wrong",
+      "why": "The line reads '406 Findings, dazu 1 zurückgezogenes': the noun Finding (neuter) stands right before it, so the ellipsis and its ending are correct German.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "aa45d9195cfa9ef9": {
+      "suggest": "fix",
+      "why": "The screenshot shows the tiles cut at the left screen edge ('de operaciones' starts at x = -90), like the cover and the title of the same fixed-width slides.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-17"
+    },
+    "ede4d2c28b6ddcab": {
+      "suggest": "fix",
+      "why": "The note under the chart starts mid-word at the left edge ('egistros. Los hallazgos…', box at x = -306): the same centred fixed-width slide.",
+      "cause": "socreport-phone-overflow",
+      "at": "2026-12-17"
+    },
+    "6333690871efe257": {
+      "suggest": "wrong",
+      "why": "The chip 'Danube Health AG' is whole: its right edge is at about 1415 px of 1440, in line with the table and the 'New report' button.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "70d0c0a8a4e8842a": {
+      "suggest": "fix",
+      "why": "assets de.json:302 says 'Die AI SOC' and later 'sie nennt'; the glossary says 'der AI SOC'. Grok's other point is wrong: 'jedes Workspaces' is a correct genitive.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-17"
+    },
+    "8e689f7316b5a78d": {
+      "suggest": "fix",
+      "why": "assets de.json:306 says 'Keine AI SOC'; with the glossary's 'der AI SOC' it is 'Kein AI SOC'.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-17"
+    },
+    "eddaf033ad3b46a4": {
+      "suggest": "fix",
+      "why": "assets de.json:307 says 'Die AI SOC'; the glossary says 'der AI SOC'. 'dieses Workspaces' is correct and stays.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-17"
+    },
+    "50d20648cd9d4dc1": {
+      "suggest": "fix",
+      "why": "assets de.json:312 says 'Die AI SOC'; the glossary says 'der AI SOC' (lines 251, 253, 282 and 283 of the file have the same slip).",
+      "cause": "ai-soc-article",
+      "at": "2026-12-17"
+    },
+    "cddb0af88711783e": {
+      "suggest": "fix",
+      "why": "soc/cases de.json:923 says 'das AI SOC'; the glossary says 'der AI SOC'. The text does not contain 'Befund', as Grok claims.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-17"
+    },
+    "e4c3ee8ab8e19413": {
+      "suggest": "fix",
+      "why": "soc/cases de.json:929 says 'das AI SOC' against the glossary's 'der AI SOC'; the doubled 'seit … seit' can be smoothed in the same edit.",
+      "cause": "ai-soc-article",
+      "at": "2026-12-17"
+    },
+    "eab607002005f9de": {
+      "suggest": "fix",
+      "why": "soc/cases de.json:924 says 'Kennzahlen des Befunds'; the glossary keeps 'Finding' in German (lines 1548, 1575, 1576, 1629, 1656 and 1657 also say Befund).",
+      "cause": "glossary-breach",
+      "at": "2026-12-17"
+    },
+    "99b35eca79ef85fc": {
+      "suggest": "fix",
+      "why": "soc de.json:569 says 'Rollen im Befund'; the glossary keeps 'Finding' in German.",
+      "cause": "glossary-breach",
+      "at": "2026-12-17"
+    },
+    "c80b4c5a1a9980e7": {
+      "suggest": "fix",
+      "why": "soc/cases de.json:2044 says 'abgelehnt' for a blocked connection, while the same finding's kind says 'Nach Sperren zugelassen' (line 487) and other connections are 'blockiert' (line 524); low weight.",
+      "cause": "term-inconsistent",
+      "at": "2026-12-17"
+    },
+    "b24e7bce86f3801a": {
+      "suggest": "fix",
+      "why": "soc/cases de.json:2045 says 'nach den Ablehnungen', while the same finding's kind says 'Nach Sperren zugelassen' (line 487) and the English says 'blocks' in both; low weight.",
+      "cause": "term-inconsistent",
+      "at": "2026-12-17"
+    },
+    "2bd4d8f378243af1": {
+      "suggest": "fix",
+      "why": "soc es.json:595 says 'Funciones', while the same file says 'Rol' or 'Roles' everywhere else for this (lines 321, 349-351, 446, 609, 625).",
+      "cause": "term-inconsistent",
+      "at": "2026-12-17"
+    },
+    "f78a97a6c7bf6b1e": {
+      "suggest": "fix",
+      "why": "socreport de.json:44 says 'dieses Workspace'; the German texts write this genitive with -s on 66 lines and without on 9. The rest of the sentence is fine.",
+      "cause": "de-small-grammar",
+      "at": "2026-12-17"
+    },
+    "9e9e86fb764b04c2": {
+      "suggest": "wrong",
+      "why": "The subject is the plural 'Arten von Cloud-Aufrufen' and {{account}} is the dative ('dem Konto wurden … Arten verweigert'), so 'wurden' is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "de0e5903f61d8c7d": {
+      "suggest": "wrong",
+      "why": "The subject is the plural 'Arten von Cloud-Aufrufen' and {{account}} is the dative, so 'wurden' is right.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "df10bbdf31c739af": {
+      "suggest": "wrong",
+      "why": "'usó' is third person with 'esta cuenta' as its subject; the text does not address the reader.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "94039193d9a3662a": {
+      "suggest": "wrong",
+      "why": "'sobald' governs both clauses and the second has its own verb, 'meldet', at the end.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "6717c00a0b686201": {
+      "suggest": "wrong",
+      "why": "'en cuanto' governs both clauses and the second has its own verb, 'notifica'.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "005a19a636042980": {
+      "suggest": "wrong",
+      "why": "'{{subject}} wurde {{what}} in {{scope}} entzogen' is ordinary German (dative first) and says who lost what.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "a62f8e89457cea57": {
+      "suggest": "wrong",
+      "why": "The English also names the files only for the start ('Started a survey of the files of a source') and then says 'Stopped a survey of a source'; the German follows it.",
+      "cause": "audit-style",
+      "at": "2026-12-17"
+    },
+    "015f1ad495fd33d6": {
+      "suggest": "wrong",
+      "why": "The English also names the files only for the start and then says 'Resumed a survey of a source'; the German follows it.",
+      "cause": "audit-style",
+      "at": "2026-12-17"
+    },
+    "e3f4942b732f4345": {
+      "suggest": "wrong",
+      "why": "The audit texts use {{subject}} for the one an action concerns ('{{subject}} wurde {{what}} … entzogen'), not for the actor, so 'Betroffen' fits.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "0de96dfe2fa74223": {
+      "suggest": "wrong",
+      "why": "'falla' is third person with 'El túnel VPN' as its subject; the text does not address the reader.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "95ca833a5b6c6239": {
+      "suggest": "wrong",
+      "why": "'falla' is third person with 'El túnel VPN' as its subject; the text does not address the reader.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "2f4f2b1386e40a9b": {
+      "suggest": "wrong",
+      "why": "'lleva' is third person with 'cada consulta' as its subject; the text does not address the reader.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "ede05c73264101f0": {
+      "suggest": "wrong",
+      "why": "'intenta' and 'puede' are third person with 'Un par desconocido' as their subject; the text does not address the reader.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "e3f2dc2ba1a3f4ae": {
+      "suggest": "wrong",
+      "why": "'¿Es el equipo nuevo…?' is a third-person question about the computer; the text does not address the reader.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "8ddb2581e0c08d31": {
+      "suggest": "wrong",
+      "why": "What was locked out is the account ('la cuenta'), so the feminine 'Bloqueada' agrees; the file also says 'Cuenta bloqueada'.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "abe5488052378a3b": {
+      "suggest": "wrong",
+      "why": "What was locked out is the account ('la cuenta'), so the feminine 'Bloqueada' agrees; the file also says 'Cuenta bloqueada'.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "1a160ae8465b899f": {
+      "suggest": "wrong",
+      "why": "'aprenderla' refers to 'esta red': the AI SOC learns the network, as the German learning text (soc/cases de.json:1506) also says.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "db69ced24c7441b1": {
+      "suggest": "wrong",
+      "why": "The finding is about guessing one account's password, so 'Cuenta atacada' is right; 'Cuenta adivinada' would say the account itself was guessed.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "b10d2af6f3accc16": {
+      "suggest": "wrong",
+      "why": "'Asset' is the German interface's own term (Assets, Asset-Tags, Asset-Ansichten); 'Anlagen' would read as plants or attachments.",
+      "cause": "terms-misread",
+      "at": "2026-12-17"
+    },
+    "bb2c84436791bb45": {
+      "suggest": "wrong",
+      "why": "'Asset' is the German interface's own term, and Grok's 'Kein Anlage' is ungrammatical.",
+      "cause": "terms-misread",
+      "at": "2026-12-17"
+    },
+    "aa34d67e1ca054ba": {
+      "suggest": "wrong",
+      "why": "'Asset' is the German interface's own term; 'Anlagen' would read as plants or attachments.",
+      "cause": "terms-misread",
+      "at": "2026-12-17"
+    },
+    "5ea0d777237797ca": {
+      "suggest": "wrong",
+      "why": "audit de.json writes 'Supporttechniker' in all its texts (lines 42, 44, 522, 649) and never 'Support-Techniker'.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "1fa3d3d37043a686": {
+      "suggest": "wrong",
+      "why": "The English 'Collection failing' is an ongoing state, so the present tense is right; 'ist fehlgeschlagen' would say it failed once.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "7df44e77cb22a07d": {
+      "suggest": "wrong",
+      "why": "The English 'Export failing' is an ongoing state, so the present tense is right; 'ist fehlgeschlagen' would say it failed once.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "7047a40df4f13baa": {
+      "suggest": "wrong",
+      "why": "The English 'Collection failing' is an ongoing state, which 'La recogida falla' says.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "a917edd742306102": {
+      "suggest": "wrong",
+      "why": "The English 'Export failing' is an ongoing state, which 'La exportación falla' says.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "1a4649b115de27c6": {
+      "suggest": "wrong",
+      "why": "It labels the terms that were shown to hold, beside 'Offen' and 'Widerlegt' (DetailSlide.tsx:13), so 'Belegt' is right and 'Gezeigt' would mean displayed.",
+      "cause": "grok-misreads-new",
+      "at": "2026-12-17"
+    },
+    "0f7f50514f478cc7": {
+      "suggest": "fine",
+      "why": "'Las {{count}} entradas' with the definite article already means all of them; 'Todas las' would only add emphasis.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "8b5a2f57a8565245": {
+      "suggest": "fine",
+      "why": "'ansehen' and 'abrufen' mean the same here, and 'ansehen' is used for a dozen get operations (finding, connector, access, credentials).",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "8c36451da3670c24": {
+      "suggest": "fine",
+      "why": "'ansehen' and 'abrufen' mean the same here, and 'ansehen' is used for a dozen get operations (finding, connector, access, credentials).",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "b795c09b134347aa": {
+      "suggest": "fine",
+      "why": "'ansehen' matches the English 'View' and is used for a dozen get operations, the workspace overview among them.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "da08f76eaf61d587": {
+      "suggest": "fine",
+      "why": "'ansehen' matches the English 'View' and is used for a dozen get operations, the SOC report among them.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "15344d2b93e073ae": {
+      "suggest": "fine",
+      "why": "'Ver' matches the English 'View' and is used for more than a dozen operations (finding, connector, access, credential).",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "f183bed8b81ed6b2": {
+      "suggest": "fine",
+      "why": "'Ver' matches the English 'View' and is used for more than a dozen operations (finding, connector, access, credential).",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "c6135982cf337053": {
+      "suggest": "fine",
+      "why": "It is a name in the list of services (time sync, name resolution, Syslog), and 'Directorio' is as short as the English 'Directory'.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "7bc10299c2b15865": {
+      "suggest": "fine",
+      "why": "'bei der Anmeldung als … Konten gescheitert' is correct and matches the sibling text admin_guessing ('als {{account}} gescheitert').",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "3b39456c54e0436f": {
+      "suggest": "fine",
+      "why": "'Gerät der Anmeldung' is a short label for the device signed in to, like 'Host der Anmeldung' and 'Adresse der Anmeldung' beside it.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "cfcda03b2612c0e0": {
+      "suggest": "fine",
+      "why": "'Dispositivo del inicio de sesión' is a short label for the device signed in to; Grok's 'con el que' would mean the device used to sign in.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "3e6c7b7bc31f99c1": {
+      "suggest": "fine",
+      "why": "It heads the reasons that are the customer's own activity, beside the group for the detection; 'Algo nuestro' says that, and 'Nuestro propio hacer' is less natural.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "8e10a3de54da96af": {
+      "suggest": "fine",
+      "why": "'verkleinern' is a usual German word for zooming out and pairs with 'Vergrößern' (soc de.json:302-303).",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "7328e50d37b3d352": {
+      "suggest": "fine",
+      "why": "'Verkleinern' is a usual German word for zooming out and pairs with 'Vergrößern' (soc de.json:302-303).",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "c80a29cc4a20bacc": {
+      "suggest": "fine",
+      "why": "'1 Tag Daten' is a correct German measure phrase, and short for a slide title.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "3faa1d9a82e4c235": {
+      "suggest": "fine",
+      "why": "'7 Tage Daten' is a correct German measure phrase, and short for a slide title.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "21f2d3873374d909": {
+      "suggest": "fine",
+      "why": "'von Ihnen war' is understood as 'was your doing'; 'von Ihnen stammt' is a little smoother but says the same.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "95b6c079ff209eab": {
+      "suggest": "fine",
+      "why": "'Art des Endes' is stiff but says how it ended, as the English does; Grok's 'Endgrund' is not a usual word.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "3c912a65ca986bba": {
+      "suggest": "fine",
+      "why": "'subido' carries the English 'Uploaded', which Grok's shorter version drops.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "a6a6fc064e8a0a2a": {
+      "suggest": "fine",
+      "why": "The finding's headline spells it out ('hat … zum ersten Mal … ausgeführt'); Grok's 'für ein Konto' is no clearer.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "46aaab37d62a1313": {
+      "suggest": "fine",
+      "why": "'Information' is a usual German name for this log level and clear beside Niedrig, Mittel and Hoch.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "56fdb6da323ef429": {
+      "suggest": "fine",
+      "why": "'Die 1 Technik der Taktik' is a count under a filter option, built like the English 'The tactic's 1 technique'; correct, if a little stiff.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
+    },
+    "51a5cc61e4e2e4fa": {
+      "suggest": "fine",
+      "why": "'La 1 técnica de la táctica' is a count under a filter option, built like the English; correct, if a little stiff.",
+      "cause": "wording-fine",
+      "at": "2026-12-17"
     }
   }
 }

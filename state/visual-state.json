@@ -222,9 +222,9 @@
    "at": "2026-12-16T10:13:03.006Z"
   },
   "/o/$orgId/inbox es-phone-light": {
-   "hash": "d7c6e2e3449e42ec",
+   "hash": "bdf061c83ed62013",
    "findings": [],
-   "at": "2026-12-14T13:39:30.756Z"
+   "at": "2026-12-17T08:57:30.311Z"
   },
   "/o/$orgId/inbox de-phone-light": {
    "hash": "335a5244cfe1d573",
@@ -232,14 +232,14 @@
    "at": "2026-12-16T10:12:00.147Z"
   },
   "/o/$orgId/w/$workspaceId/cases en-desktop-light": {
-   "hash": "49749beada6fec88",
+   "hash": "ed8221e91f866aad",
    "findings": [],
-   "at": "2026-12-16T10:42:23.574Z"
+   "at": "2026-12-17T09:00:41.961Z"
   },
   "/o/$orgId/w/$workspaceId/cases en-desktop-dark": {
-   "hash": "b63a5e287820d2f5",
+   "hash": "262c4b59a1291e13",
    "findings": [],
-   "at": "2026-12-16T10:41:29.881Z"
+   "at": "2026-12-17T09:00:30.951Z"
   },
   "/o/$orgId/w/$workspaceId/cases en-phone-light": {
    "hash": "ad5bd85c6fba30fe",
@@ -272,9 +272,19 @@
    "at": "2026-12-16T10:43:27.109Z"
   },
   "/o/$orgId/w/$workspaceId/cases/$caseId en-desktop-dark": {
-   "hash": "c65a51921e01668c",
-   "findings": [],
-   "at": "2026-12-16T10:45:19.457Z"
+   "hash": "b3ea730a3a38c194",
+   "findings": [
+    {
+     "severity": "medium",
+     "problem": "The page headline wraps onto two lines even though free horizontal space remains beside it; the full title would fit on one line before the status badge and the row actions.",
+     "where": "Page title at the top of the main content area",
+     "quote": "Suspicious sign-in and lateral movement from ws-fin-014",
+     "variant": "en-desktop-dark",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-17T09:02:54.713Z"
   },
   "/o/$orgId/w/$workspaceId/cases/$caseId en-phone-light": {
    "hash": "9312242f54baa1b0",
@@ -282,9 +292,9 @@
    "at": "2026-12-16T10:44:14.734Z"
   },
   "/p/$partnerId/cases en-desktop-light": {
-   "hash": "12ac535934fe8922",
+   "hash": "4c519ae6968812d2",
    "findings": [],
-   "at": "2026-12-14T15:09:58.161Z"
+   "at": "2026-12-17T09:22:48.257Z"
   },
   "/o/$orgId/w/$workspaceId/cases/$caseId de-phone-light": {
    "hash": "db721c3a5eb09617",
@@ -302,9 +312,9 @@
    "at": "2026-12-16T10:43:22.724Z"
   },
   "/p/$partnerId/cases en-desktop-dark": {
-   "hash": "218bb674b50d4bbd",
+   "hash": "83fa7451bf457099",
    "findings": [],
-   "at": "2026-12-14T15:10:18.460Z"
+   "at": "2026-12-16T11:17:16.919Z"
   },
   "/o/$orgId/w/$workspaceId/cases/$caseId es-phone-light": {
    "hash": "6556ab799b840f10",
@@ -317,9 +327,9 @@
    "at": "2026-12-14T15:10:38.250Z"
   },
   "/p/$partnerId/inbox en-desktop-light": {
-   "hash": "f764143703c7b48f",
+   "hash": "51375ab6a6c3406c",
    "findings": [],
-   "at": "2026-12-14T15:12:01.293Z"
+   "at": "2026-12-16T11:19:14.668Z"
   },
   "/p/$partnerId/cases de-phone-light": {
    "hash": "befbbdcbdeb2fddb",
@@ -327,9 +337,9 @@
    "at": "2026-12-14T15:09:05.980Z"
   },
   "/p/$partnerId/inbox en-phone-light": {
-   "hash": "8513d104e6db4a9b",
+   "hash": "9202c3e4b9b6bdd9",
    "findings": [],
-   "at": "2026-12-14T15:11:46.200Z"
+   "at": "2026-12-16T11:20:46.382Z"
   },
   "/p/$partnerId/cases es-phone-light": {
    "hash": "f07c55ce3f32a5d6",
@@ -337,19 +347,19 @@
    "at": "2026-12-14T15:10:52.196Z"
   },
   "/p/$partnerId/inbox en-desktop-dark": {
-   "hash": "1ad4af59079676cc",
+   "hash": "2b216e7022158458",
    "findings": [],
-   "at": "2026-12-14T15:12:06.290Z"
+   "at": "2026-12-17T09:24:08.503Z"
   },
   "/p/$partnerId/inbox es-phone-light": {
-   "hash": "5dac2b2247e5a047",
+   "hash": "18cbdb94fbfee195",
    "findings": [],
-   "at": "2026-12-14T15:12:37.548Z"
+   "at": "2026-12-16T11:20:28.963Z"
   },
   "/p/$partnerId/inbox de-phone-light": {
    "hash": "6914f9566de5cae8",
    "findings": [],
-   "at": "2026-12-14T15:10:52.599Z"
+   "at": "2026-12-17T09:24:49.594Z"
   },
   "/o/$orgId/license en-desktop-light": {
    "hash": "b6d66fc8139b747b",
@@ -421,9 +431,9 @@
    "at": "2026-12-14T14:03:13.338Z"
   },
   "/o/$orgId/w/$workspaceId/settings en-desktop-light": {
-   "hash": "8d9c54dfbe642d60",
+   "hash": "ca8b8a92a80e7bc1",
    "findings": [],
-   "at": "2026-12-14T15:05:55.287Z"
+   "at": "2026-12-16T11:16:39.748Z"
   },
   "/o/$orgId/w/$workspaceId/settings en-phone-light": {
    "hash": "3e9b54242efd503b",
@@ -431,9 +441,9 @@
    "at": "2026-12-14T15:06:12.063Z"
   },
   "/o/$orgId/w/$workspaceId/settings en-desktop-dark": {
-   "hash": "e224d874e7ed0762",
+   "hash": "d1f50561b5c37162",
    "findings": [],
-   "at": "2026-12-14T15:05:55.605Z"
+   "at": "2026-12-16T11:16:32.787Z"
   },
   "/o/$orgId/w/$workspaceId/settings es-phone-light": {
    "hash": "1e5bd2528dffd492",
@@ -456,9 +466,9 @@
    "at": "2026-12-16T09:56:50.538Z"
   },
   "/ en-desktop-light": {
-   "hash": "df9c9a6445f79e52",
+   "hash": "eb80d8f665a64357",
    "findings": [],
-   "at": "2026-12-16T09:57:43.934Z"
+   "at": "2026-12-17T08:44:21.537Z"
   },
   "/ en-phone-light": {
    "hash": "9582f7cdf62935a1",
@@ -574,24 +584,24 @@
    "at": "2026-12-14T15:20:14.677Z"
   },
   "/operator/cores de-phone-light": {
-   "hash": "de41b29061b7e1f6",
+   "hash": "e3a2e0e8ec6f4056",
    "findings": [],
-   "at": "2026-12-14T15:19:54.578Z"
+   "at": "2026-12-16T11:28:47.438Z"
   },
   "/operator/cores en-phone-light": {
-   "hash": "c96b0932ff63d6d4",
+   "hash": "90f05cc0b69f36c4",
    "findings": [],
-   "at": "2026-12-14T15:20:38.260Z"
+   "at": "2026-12-16T11:29:24.634Z"
   },
   "/operator/cores en-desktop-dark": {
-   "hash": "40c32457bb9be05e",
+   "hash": "d0a378b5e5d9b748",
    "findings": [],
-   "at": "2026-12-14T15:19:45.089Z"
+   "at": "2026-12-16T11:28:59.835Z"
   },
   "/operator/cores en-desktop-light": {
-   "hash": "406e09a3728d3f4a",
+   "hash": "3f4d057858ec7e59",
    "findings": [],
-   "at": "2026-12-14T15:20:43.231Z"
+   "at": "2026-12-16T11:29:03.498Z"
   },
   "/operator/withdrawals de-phone-light": {
    "hash": "a56d4b6a3c79906d",
@@ -604,9 +614,19 @@
    "at": "2026-11-25T12:01:12.629Z"
   },
   "/operator/cores es-phone-light": {
-   "hash": "375f9ae43330ccef",
-   "findings": [],
-   "at": "2026-12-14T15:21:36.318Z"
+   "hash": "d083e29a5e2db1e6",
+   "findings": [
+    {
+     "severity": "low",
+     "problem": "The secondary line is squeezed into a narrow right-hand column and wraps so that “anterior” sits alone on the next line, while empty space remains to its left. The same line fits on one line in the card above.",
+     "where": "Production card, under Commit medio and Advance medio",
+     "quote": "12 desde la lectura anterior",
+     "variant": "es-phone-light",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-16T11:30:33.496Z"
   },
   "/operator/withdrawals en-phone-light": {
    "hash": "283f606c4ab7476a",
@@ -734,9 +754,9 @@
    "at": "2026-11-12T14:45:03.743Z"
   },
   "/o/$orgId/workspaces en-desktop-dark": {
-   "hash": "d131f665aada6561",
+   "hash": "6230cf46e0800636",
    "findings": [],
-   "at": "2026-12-16T09:57:39.008Z"
+   "at": "2026-12-17T08:45:12.521Z"
   },
   "/o/$orgId/workspaces de-phone-light": {
    "hash": "12968931c41fdbff",
@@ -744,9 +764,9 @@
    "at": "2026-12-14T13:15:18.091Z"
   },
   "/o/$orgId/workspaces en-desktop-light": {
-   "hash": "df9c9a6445f79e52",
+   "hash": "eb80d8f665a64357",
    "findings": [],
-   "at": "2026-12-16T09:57:33.496Z"
+   "at": "2026-12-17T08:44:56.357Z"
   },
   "/o/$orgId/workspaces en-phone-light": {
    "hash": "9582f7cdf62935a1",
@@ -759,59 +779,59 @@
    "at": "2026-12-14T13:16:23.719Z"
   },
   "/o/$orgId/access en-desktop-dark": {
-   "hash": "1e29fd3b15911eea",
+   "hash": "47eb2da460d5c2d3",
    "findings": [],
-   "at": "2026-12-16T09:58:25.509Z"
+   "at": "2026-12-17T08:45:29.065Z"
   },
   "/o/$orgId/access en-desktop-light": {
-   "hash": "7ac71bc9ee0c6b61",
+   "hash": "5d774ffa3e172cdb",
    "findings": [],
-   "at": "2026-12-16T09:58:42.322Z"
+   "at": "2026-12-17T08:46:17.730Z"
   },
   "/o/$orgId/access en-phone-light": {
-   "hash": "ab13006f52ca2868",
+   "hash": "15ec6b7508458e06",
    "findings": [],
-   "at": "2026-12-16T09:59:58.486Z"
+   "at": "2026-12-17T08:46:17.231Z"
   },
   "/o/$orgId/access de-phone-light": {
-   "hash": "7f73a5c23bff9d8b",
-   "findings": [],
-   "at": "2026-12-16T09:58:40.558Z"
-  },
-  "/o/$orgId/access es-phone-light": {
-   "hash": "89592a429388e9ce",
+   "hash": "7a9e8f30d2ec9ad0",
    "findings": [
     {
-     "severity": "medium",
-     "problem": "Role label is in English on a Spanish page; the other role labels are translated into Spanish.",
-     "where": "Sam Analyst row, second role badge",
-     "quote": "Incident responder",
-     "variant": "es-phone-light",
+     "severity": "low",
+     "problem": "The role badge is wrapped onto its own line under the email, leaving empty space beside the name, while the same badge sits on the right of the name in other rows.",
+     "where": "Morgan Lead row in the Vergaben list",
+     "quote": "Morgan Lead",
+     "variant": "de-phone-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-16T10:00:30.684Z"
+   "at": "2026-12-17T08:47:13.529Z"
+  },
+  "/o/$orgId/access es-phone-light": {
+   "hash": "9f81804f09351a18",
+   "findings": [],
+   "at": "2026-12-17T08:47:43.473Z"
   },
   "/o/$orgId/access/grants en-desktop-dark": {
-   "hash": "1e29fd3b15911eea",
+   "hash": "7cad8199ce4c4819",
    "findings": [],
-   "at": "2026-12-16T10:00:52.229Z"
+   "at": "2026-12-17T08:48:11.049Z"
   },
   "/o/$orgId/access/grants en-desktop-light": {
-   "hash": "978e376b4d5065c1",
+   "hash": "5d774ffa3e172cdb",
    "findings": [],
-   "at": "2026-12-16T10:00:59.497Z"
+   "at": "2026-12-17T08:47:34.031Z"
   },
   "/o/$orgId/access/grants en-phone-light": {
-   "hash": "ab13006f52ca2868",
+   "hash": "15ec6b7508458e06",
    "findings": [],
-   "at": "2026-12-16T10:01:50.350Z"
+   "at": "2026-12-17T08:48:37.464Z"
   },
   "/o/$orgId/access/grants de-phone-light": {
-   "hash": "7f73a5c23bff9d8b",
+   "hash": "7a9e8f30d2ec9ad0",
    "findings": [],
-   "at": "2026-12-16T09:59:28.660Z"
+   "at": "2026-12-17T08:47:12.535Z"
   },
   "/o/$orgId/access/roles en-desktop-dark": {
    "hash": "d7aee362c6ca791c",
@@ -829,9 +849,9 @@
    "at": "2026-12-16T10:02:53.360Z"
   },
   "/o/$orgId/access/grants es-phone-light": {
-   "hash": "89592a429388e9ce",
+   "hash": "9f81804f09351a18",
    "findings": [],
-   "at": "2026-12-16T10:02:05.716Z"
+   "at": "2026-12-17T08:49:06.829Z"
   },
   "/o/$orgId/access/roles en-phone-light": {
    "hash": "78fa31a566e57e83",
@@ -894,9 +914,9 @@
    "at": "2026-12-16T10:04:44.958Z"
   },
   "/o/$orgId/access/administrators de-phone-light": {
-   "hash": "02ab444758ac4541",
+   "hash": "dd1f61043bfb778e",
    "findings": [],
-   "at": "2026-12-16T10:04:14.226Z"
+   "at": "2026-12-17T08:48:52.749Z"
   },
   "/o/$orgId/access/api-keys es-phone-light": {
    "hash": "a10dc81051e7c0a3",
@@ -924,9 +944,9 @@
    "at": "2026-12-14T13:25:57.604Z"
   },
   "/o/$orgId/access/administrators es-phone-light": {
-   "hash": "110e434dc3e5e4ab",
+   "hash": "127ffa4463993c49",
    "findings": [],
-   "at": "2026-12-14T13:25:53.705Z"
+   "at": "2026-12-17T08:49:17.758Z"
   },
   "/o/$orgId/access/support en-phone-light": {
    "hash": "434bed8a81ab860a",
@@ -944,123 +964,114 @@
    "at": "2026-12-16T10:05:20.068Z"
   },
   "/o/$orgId/access/service-accounts/$accountId en-desktop-dark": {
-   "hash": "dd1e861a341db9d6",
+   "hash": "b3df2af8ef97ba31",
    "findings": [],
-   "at": "2026-12-16T10:05:45.339Z"
+   "at": "2026-12-17T08:50:00.250Z"
   },
   "/o/$orgId/access/service-accounts/$accountId de-phone-light": {
-   "hash": "a6ab6da8e9252b9b",
-   "findings": [
-    {
-     "severity": "low",
-     "problem": "The helper text is squeezed into a narrow column and wraps into three short lines, while the space beside it under the Bearbeiten button stays empty.",
-     "where": "Allgemein card, description under the heading",
-     "quote": "Name und Beschreibung erscheinen überall, wo das Dienstkonto angezeigt wird.",
-     "variant": "de-phone-light",
-     "source": "grok",
-     "onPage": true
-    }
-   ],
-   "at": "2026-12-16T10:06:37.688Z"
+   "hash": "9c4028d214a4b102",
+   "findings": [],
+   "at": "2026-12-17T08:49:29.824Z"
   },
   "/o/$orgId/access/service-accounts/$accountId en-desktop-light": {
-   "hash": "5638106ed45acedb",
+   "hash": "be955637ac175888",
    "findings": [],
-   "at": "2026-12-16T10:06:02.564Z"
+   "at": "2026-12-17T08:50:16.861Z"
   },
   "/o/$orgId/access/service-accounts/$accountId en-phone-light": {
-   "hash": "326d2f4f45065397",
+   "hash": "2d62c92f776f0b98",
    "findings": [],
-   "at": "2026-12-16T10:06:22.886Z"
+   "at": "2026-12-17T08:50:30.314Z"
   },
   "/o/$orgId/access/service-accounts/$accountId es-phone-light": {
-   "hash": "3bae0859be0133d3",
+   "hash": "653d99aa63884606",
    "findings": [],
-   "at": "2026-12-16T10:06:38.706Z"
+   "at": "2026-12-17T08:50:50.580Z"
   },
   "/o/$orgId/assets en-desktop-dark": {
-   "hash": "0c6e487d1ce2f207",
+   "hash": "a33479d3cf9b7c1c",
    "findings": [],
-   "at": "2026-12-16T10:07:41.257Z"
+   "at": "2026-12-17T08:52:29.387Z"
   },
   "/o/$orgId/assets de-phone-light": {
-   "hash": "a323e89b98f1775d",
+   "hash": "5310e75a645a7c08",
    "findings": [
     {
      "severity": "medium",
-     "problem": "Page title is English on a German page. \"Assets\" is not a product term that stays English.",
-     "where": "Page headline under the small uppercase line",
+     "problem": "Page headline is English on a German page. 'Assets' is not one of the product terms that stay English.",
+     "where": "Page title (h1), under the small uppercase line",
      "quote": "Assets",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": true
-    },
-    {
-     "severity": "low",
-     "problem": "Field label is English on a German page. \"Tags\" is not a product term that stays English.",
-     "where": "Label column in the asset cards",
-     "quote": "Tags",
-     "variant": "de-phone-light",
-     "source": "grok",
-     "onPage": true
     }
    ],
-   "at": "2026-12-16T10:08:02.411Z"
+   "at": "2026-12-17T08:52:16.902Z"
   },
   "/o/$orgId/assets en-desktop-light": {
-   "hash": "377c0ef598ece733",
+   "hash": "f87fce5cdcb56eb8",
    "findings": [],
-   "at": "2026-12-16T10:08:06.954Z"
+   "at": "2026-12-17T08:52:13.700Z"
   },
   "/o/$orgId/assets en-phone-light": {
-   "hash": "d149d3891498758b",
+   "hash": "a55ddd09b3f494bd",
    "findings": [],
-   "at": "2026-12-16T10:09:00.008Z"
+   "at": "2026-12-17T08:53:50.723Z"
   },
   "/o/$orgId/assets es-phone-light": {
-   "hash": "43d7d802d3da1456",
+   "hash": "ae6d5bec3108a4a3",
    "findings": [],
-   "at": "2026-12-16T10:09:08.716Z"
+   "at": "2026-12-17T08:53:27.045Z"
   },
   "/o/$orgId/assets/$assetId en-desktop-dark": {
-   "hash": "17c347a8ae93364a",
+   "hash": "e9f2209fa73da468",
    "findings": [],
-   "at": "2026-12-16T10:08:54.302Z"
+   "at": "2026-12-17T08:54:15.645Z"
   },
   "/o/$orgId/assets/$assetId de-phone-light": {
-   "hash": "3d20b42f3604c01b",
+   "hash": "4f78b162b9377c5e",
    "findings": [
     {
      "severity": "low",
-     "problem": "Field label is English on a German page, while the surrounding property labels (Gerätename, Geräteart, Modell, Betriebssystem, Hersteller) are German. It is not one of the product terms kept in English.",
-     "where": "Identität card, property row between Modell and Betriebssystem",
+     "problem": "Interface label is English on a German page; the surrounding field labels are German and this term is not one the glossary keeps in English.",
+     "where": "Identität details list, label row between Modell and Betriebssystem",
      "quote": "Onboarding",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-14T13:31:58.212Z"
+   "at": "2026-12-17T08:53:51.243Z"
   },
   "/o/$orgId/assets/$assetId en-desktop-light": {
-   "hash": "8a7bcf8bf4be0ac3",
+   "hash": "2aee3de94f180664",
    "findings": [],
-   "at": "2026-12-16T10:09:49.021Z"
+   "at": "2026-12-17T08:55:02.873Z"
   },
   "/o/$orgId/assets/$assetId en-phone-light": {
-   "hash": "8ec404d27f841c1c",
-   "findings": [],
-   "at": "2026-12-16T10:09:38.930Z"
+   "hash": "9c61c7d6657aee02",
+   "findings": [
+    {
+     "severity": "medium",
+     "problem": "The page headline breaks onto a second line after \"srv-vie-\" while most of the first line stays empty, so the title wraps with wasted space beside it instead of using the free width.",
+     "where": "Page headline (h1) at the top",
+     "quote": "srv-vie-212.corp.example.com",
+     "variant": "en-phone-light",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-17T08:56:07.107Z"
   },
   "/o/$orgId/audit en-desktop-dark": {
-   "hash": "17ac237f7aeb89ff",
+   "hash": "267ffc27aebbdd59",
    "findings": [],
-   "at": "2026-12-16T10:10:43.681Z"
+   "at": "2026-12-17T08:56:30.213Z"
   },
   "/o/$orgId/assets/$assetId es-phone-light": {
-   "hash": "7f7f42f9b93148da",
+   "hash": "7156f384c0d8ab9e",
    "findings": [],
-   "at": "2026-12-16T10:10:52.892Z"
+   "at": "2026-12-17T08:55:20.764Z"
   },
   "/o/$orgId/audit de-phone-light": {
    "hash": "8ac97765a1626475",
@@ -1068,9 +1079,9 @@
    "at": "2026-12-14T13:34:03.225Z"
   },
   "/o/$orgId/audit en-desktop-light": {
-   "hash": "b7165d60196e30bd",
+   "hash": "af4cf183847a4b65",
    "findings": [],
-   "at": "2026-12-16T10:10:46.454Z"
+   "at": "2026-12-17T08:56:47.323Z"
   },
   "/o/$orgId/audit en-phone-light": {
    "hash": "80d52fa564b652a8",
@@ -1093,46 +1104,46 @@
    "at": "2026-12-14T13:37:13.345Z"
   },
   "/o/$orgId/api-reference de-phone-light": {
-   "hash": "5fc10c4ad2dc4003",
+   "hash": "27bafe581d0864b0",
    "findings": [
     {
      "severity": "medium",
-     "problem": "Endpoint paths are clipped at the right edge of the card, so the part after {orgId} cannot be read and the rows cannot be told apart. No ellipsis or edge shade.",
-     "where": "Operationen card, middle of the page",
-     "quote": "/organizations/{orgId}/",
+     "problem": "Longer endpoint paths are clipped at the right edge of the card and neither wrap nor show a scroll affordance, so the path cannot be read (it ends mid-word).",
+     "where": "Operationen list under the session heading",
+     "quote": "GET /organizations/{orgId}/meml",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": false
     },
     {
      "severity": "medium",
-     "problem": "The example command is clipped mid-token at the right edge of the code card, with no edge shade, so the request URL and cookie value cannot be read in full.",
-     "where": "Code sample under the Current user heading",
-     "quote": "curl http://localhost:6590/api/v1",
+     "problem": "The Shell curl example is hard-clipped at the right edge mid-word, with no edge shade or scroll indication, so the URL and cookie value cannot be read in full.",
+     "where": "Code block under GET /session",
+     "quote": "curl http://localhost:6590/api/v1/sessio",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": false
     }
    ],
-   "at": "2026-12-16T10:14:03.404Z"
+   "at": "2026-12-17T08:57:42.472Z"
   },
   "/o/$orgId/api-reference en-desktop-dark": {
-   "hash": "75d482b36dbaa1d1",
+   "hash": "0eea7c50b04ebbb3",
    "findings": [],
-   "at": "2026-12-16T10:14:19.679Z"
+   "at": "2026-12-17T08:57:35.469Z"
   },
   "/o/$orgId/api-reference en-desktop-light": {
-   "hash": "61d5770981ef3fcf",
+   "hash": "e878fa390ae656e8",
    "findings": [],
-   "at": "2026-12-16T10:14:57.362Z"
+   "at": "2026-12-17T08:58:31.090Z"
   },
   "/o/$orgId/api-reference es-phone-light": {
-   "hash": "8f1b8237442cacf0",
+   "hash": "0fb79b4a55f11ac8",
    "findings": [
     {
      "severity": "medium",
-     "problem": "Operation paths are cut off at the right edge of the card, mid-word, with no ellipsis or fade, so the endpoints cannot be read.",
-     "where": "Operaciones list in the session section",
+     "problem": "Endpoint paths are hard-clipped at the right edge of the card (incomplete words, no ellipsis, wrap, or scroll shade), so the operations cannot be read.",
+     "where": "Operaciones list",
      "quote": "/organizations/{orgId}/meml",
      "variant": "es-phone-light",
      "source": "grok",
@@ -1140,30 +1151,48 @@
     },
     {
      "severity": "medium",
-     "problem": "The Shell Curl sample is cut off at the right edge of the code block, so the URL and cookie value cannot be read in full.",
-     "where": "Code sample under Current user, organizations and permissions",
+     "problem": "The example is cut off mid-token inside the code block, so the URL and cookie value cannot be read.",
+     "where": "GET /session code sample",
      "quote": "curl http://localhost:6590/api/v1/sessio",
      "variant": "es-phone-light",
      "source": "grok",
      "onPage": false
     }
    ],
-   "at": "2026-12-16T10:16:29.635Z"
+   "at": "2026-12-17T08:59:03.198Z"
   },
   "/o/$orgId/api-reference en-phone-light": {
-   "hash": "c3ab304f5c837fb4",
+   "hash": "ead5ec370bec214c",
    "findings": [
     {
      "severity": "medium",
-     "problem": "Endpoint paths are clipped at the right edge of the Operations card and end mid-word, so the full paths cannot be read.",
-     "where": "Operations list in the session section",
+     "problem": "Endpoint paths are clipped at the right edge of the card, ending mid-word, with no ellipsis, fade, or other sign that the path continues, so the full paths cannot be read.",
+     "where": "Operations card under the session heading",
      "quote": "GET /organizations/{orgId}/meml",
+     "variant": "en-phone-light",
+     "source": "grok",
+     "onPage": false
+    },
+    {
+     "severity": "medium",
+     "problem": "The example request is cut off at the right edge of the code block, mid-token, so the command cannot be read in full.",
+     "where": "Shell Curl sample under Current user, organizations and permissions",
+     "quote": "curl http://localhost:6590/api/v1/sessio",
+     "variant": "en-phone-light",
+     "source": "grok",
+     "onPage": false
+    },
+    {
+     "severity": "low",
+     "problem": "A long value in the response schema is clipped at the right edge, cutting the timestamp off before its closing quote.",
+     "where": "200 response schema block",
+     "quote": "2026-11-02T08:30:00.",
      "variant": "en-phone-light",
      "source": "grok",
      "onPage": false
     }
    ],
-   "at": "2026-12-16T10:16:01.867Z"
+   "at": "2026-12-17T08:59:55.894Z"
   },
   "/o/$orgId/sites en-desktop-dark": {
    "hash": "9bf27a85b6d9a773",
@@ -1421,9 +1450,9 @@
    "at": "2026-12-16T10:29:54.886Z"
   },
   "/o/$orgId/preferences/api-keys en-desktop-dark": {
-   "hash": "a3a57ba6f6a84bb9",
+   "hash": "757605c5da512544",
    "findings": [],
-   "at": "2026-12-16T10:30:04.870Z"
+   "at": "2026-12-17T08:59:49.067Z"
   },
   "/o/$orgId/preferences/api-keys de-phone-light": {
    "hash": "6763d73ee446c824",
@@ -1666,9 +1695,9 @@
    "at": "2026-12-16T10:37:49.232Z"
   },
   "/o/$orgId/reports/schedules/$definitionId en-phone-light": {
-   "hash": "3e7176abf90687bd",
+   "hash": "f246a1aaa456e253",
    "findings": [],
-   "at": "2026-12-14T14:17:34.229Z"
+   "at": "2026-12-17T08:59:34.350Z"
   },
   "/o/$orgId/reports/schedules/$definitionId en-desktop-light": {
    "hash": "ef44364e6652f5cb",
@@ -1711,9 +1740,9 @@
    "at": "2026-12-16T10:40:09.884Z"
   },
   "/o/$orgId/reports/runs/$runId en-phone-light": {
-   "hash": "388934645af676a3",
+   "hash": "e743fda198315d29",
    "findings": [],
-   "at": "2026-12-16T10:39:43.673Z"
+   "at": "2026-12-17T08:59:45.967Z"
   },
   "/o/$orgId/w/$workspaceId de-phone-light": {
    "hash": "4d045682c07972b9",
@@ -1785,118 +1814,99 @@
    "at": "2026-12-16T10:40:50.501Z"
   },
   "/o/$orgId/w/$workspaceId/findings en-desktop-dark": {
-   "hash": "d1da2a96431a7e2c",
+   "hash": "45cadb03f12f0ffc",
    "findings": [],
-   "at": "2026-12-16T10:45:35.893Z"
+   "at": "2026-12-17T09:02:17.055Z"
   },
   "/o/$orgId/w/$workspaceId/findings de-phone-light": {
-   "hash": "129f810f4affe488",
+   "hash": "86aabfb508dc536e",
    "findings": [
     {
-     "severity": "medium",
-     "problem": "Column headers are stacked in a narrow left column inside a full-width box, with the rest of the row empty, so the header area looks broken rather than like a usable sort bar.",
-     "where": "Beige block directly above the findings list, under “385 Findings”",
-     "quote": "Letzter Zeitpunkt",
+     "severity": "low",
+     "problem": "The summary line ends with the inflected adjective \"zurückgezogenes\" and no noun follows it, so the German is grammatically incomplete.",
+     "where": "Summary line above the findings list, to the right of the count",
+     "quote": "dazu 1 zurückgezogenes",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-16T10:45:02.846Z"
+   "at": "2026-12-17T09:03:10.905Z"
   },
   "/o/$orgId/w/$workspaceId/findings en-phone-light": {
-   "hash": "2de186a823556cc1",
+   "hash": "99ce199b317fcbbc",
    "findings": [
     {
      "severity": "medium",
-     "problem": "Column sort headers are stacked in a narrow left column inside a full-width box, leaving most of the row empty beside them.",
-     "where": "Header block directly above the findings list",
+     "problem": "Column sort heads are stacked in a narrow left column inside a full-width box, leaving a large empty area beside them.",
+     "where": "Sort header box above the findings list",
      "quote": "Last happened",
      "variant": "en-phone-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-16T10:46:16.003Z"
+   "at": "2026-12-17T09:04:09.182Z"
   },
   "/o/$orgId/w/$workspaceId/findings en-desktop-light": {
-   "hash": "af9dba8fbfad84a1",
+   "hash": "226e02ad03fee3da",
    "findings": [],
-   "at": "2026-12-16T10:46:19.510Z"
+   "at": "2026-12-17T09:03:47.113Z"
   },
   "/o/$orgId/w/$workspaceId/findings es-phone-light": {
-   "hash": "680368fb7a1e29cb",
+   "hash": "b128a016d02b836d",
    "findings": [
     {
      "severity": "medium",
-     "problem": "Column sort headers are stacked in a narrow left column inside a full-width box, leaving the space beside them empty so the header looks broken and unbalanced.",
-     "where": "Beige header box above the findings list, under “385 hallazgos”",
+     "problem": "Sortable column headers are stacked in a narrow left column inside a full-width box, with the rest of the box empty. The block looks broken and unbalanced next to the full-width finding cards below.",
+     "where": "Beige box above the findings list",
      "quote": "Hallazgo",
      "variant": "es-phone-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-16T10:46:42.462Z"
+   "at": "2026-12-17T09:04:41.915Z"
   },
   "/o/$orgId/w/$workspaceId/findings/$findingId en-desktop-dark": {
-   "hash": "cdbf330c548b117d",
+   "hash": "5063fdc647366f99",
    "findings": [
     {
      "severity": "medium",
-     "problem": "The page headline wraps onto two lines while the space to its right is empty. On desktop the h1 should stay on one line when space is free; the action buttons sit on the row below, so they are not forcing the wrap.",
-     "where": "Page headline (h1) at the top of the main content",
+     "problem": "The page headline wraps onto a second line while a wide area to its right stays empty, so it does not stand on one line on desktop.",
+     "where": "Main content header, page title",
      "quote": "Low-severity detection by the security product · 10.20.0.53",
-     "variant": "en-desktop-dark",
-     "source": "grok",
-     "onPage": true
-    },
-    {
-     "severity": "low",
-     "problem": "Singular count paired with a plural noun: the subtitle reads \"1 records\" instead of \"1 record\".",
-     "where": "Subtitle directly beneath the page headline",
-     "quote": "1 records",
      "variant": "en-desktop-dark",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-16T10:47:24.128Z"
+   "at": "2026-12-17T09:05:27.258Z"
   },
   "/o/$orgId/w/$workspaceId/findings/$findingId en-desktop-light": {
-   "hash": "9de4ce97205c879a",
+   "hash": "64919a8479fbee36",
    "findings": [
     {
      "severity": "medium",
-     "problem": "The page headline wraps onto two lines while a large amount of horizontal space to its right is empty, so the h1 does not stand on one line on desktop.",
-     "where": "Page title at the top of the main content",
+     "problem": "The page headline wraps onto two lines while a large amount of horizontal space to its right stays empty, so it does not stand on one line on desktop.",
+     "where": "Main content, page headline",
      "quote": "Low-severity detection by the security product · 10.20.0.53",
      "variant": "en-desktop-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-16T10:47:45.824Z"
+   "at": "2026-12-17T09:05:57.054Z"
   },
   "/o/$orgId/w/$workspaceId/findings/$findingId en-phone-light": {
-   "hash": "f70c772a37c61b14",
+   "hash": "ba89732f7af4fd78",
    "findings": [],
-   "at": "2026-12-16T10:49:08.326Z"
+   "at": "2026-12-17T09:06:09.945Z"
   },
   "/o/$orgId/w/$workspaceId/findings/$findingId de-phone-light": {
-   "hash": "5f5db32009e65910",
-   "findings": [
-    {
-     "severity": "low",
-     "problem": "A count of 1 is paired with the plural noun \"Datensätze\" instead of the singular \"Datensatz\".",
-     "where": "Summary paragraph directly under the page headline",
-     "quote": "1 Datensätze",
-     "variant": "de-phone-light",
-     "source": "grok",
-     "onPage": true
-    }
-   ],
-   "at": "2026-12-16T10:47:41.490Z"
+   "hash": "e1f38ee1bd472b10",
+   "findings": [],
+   "at": "2026-12-17T09:04:49.720Z"
   },
   "/o/$orgId/w/$workspaceId/threat-actors de-phone-light": {
    "hash": "bc52654d57cecde8",
@@ -1909,28 +1919,9 @@
    "at": "2026-12-16T10:48:13.553Z"
   },
   "/o/$orgId/w/$workspaceId/findings/$findingId es-phone-light": {
-   "hash": "ca8fba113ac8b9dc",
-   "findings": [
-    {
-     "severity": "low",
-     "problem": "Singular count is paired with a plural noun ('1 registros'); the same page correctly uses the singular in '1 episodio' and '1 entrada'.",
-     "where": "Subtitle directly under the page heading",
-     "quote": "1 registros",
-     "variant": "es-phone-light",
-     "source": "grok",
-     "onPage": true
-    },
-    {
-     "severity": "low",
-     "problem": "Role value is left in English while the other role values in the same list are translated to Spanish ('Origen', 'Destino').",
-     "where": "Card 'Quién y qué está implicado', Roles of the first entry",
-     "quote": "Detection",
-     "variant": "es-phone-light",
-     "source": "grok",
-     "onPage": true
-    }
-   ],
-   "at": "2026-12-16T10:48:58.101Z"
+   "hash": "9f48fa544cbb45e0",
+   "findings": [],
+   "at": "2026-12-17T09:06:16.330Z"
   },
   "/o/$orgId/w/$workspaceId/threat-actors en-desktop-light": {
    "hash": "00f5414fed28ce68",
@@ -1948,9 +1939,9 @@
    "at": "2026-12-14T14:31:49.961Z"
   },
   "/o/$orgId/w/$workspaceId/sources en-desktop-dark": {
-   "hash": "34a876827634c516",
+   "hash": "36370903e48ef2b2",
    "findings": [],
-   "at": "2026-12-16T10:51:21.501Z"
+   "at": "2026-12-17T09:10:16.578Z"
   },
   "/o/$orgId/w/$workspaceId/sources en-desktop-light": {
    "hash": "ecacab1aa4d71ff8",
@@ -2212,231 +2203,203 @@
    "at": "2026-12-16T11:01:20.512Z"
   },
   "/o/$orgId/w/$workspaceId/assets de-phone-light": {
-   "hash": "b6049e886964afe2",
+   "hash": "e6ebf85dbc43553e",
+   "findings": [],
+   "at": "2026-12-17T09:13:13.008Z"
+  },
+  "/o/$orgId/w/$workspaceId/assets en-desktop-light": {
+   "hash": "81ab02827a0319c0",
+   "findings": [],
+   "at": "2026-12-17T09:13:00.493Z"
+  },
+  "/o/$orgId/w/$workspaceId/assets en-phone-light": {
+   "hash": "3fdb7b04206509b2",
+   "findings": [],
+   "at": "2026-12-17T09:13:32.662Z"
+  },
+  "/o/$orgId/w/$workspaceId/assets en-desktop-dark": {
+   "hash": "83147744af36445e",
+   "findings": [],
+   "at": "2026-12-17T09:11:55.006Z"
+  },
+  "/o/$orgId/w/$workspaceId/assets es-phone-light": {
+   "hash": "7c4de7246f3a2d6a",
+   "findings": [],
+   "at": "2026-12-17T09:14:57.900Z"
+  },
+  "/o/$orgId/w/$workspaceId/assets/$assetId en-desktop-dark": {
+   "hash": "06e6b56969cbdc89",
+   "findings": [],
+   "at": "2026-12-17T09:14:33.374Z"
+  },
+  "/o/$orgId/w/$workspaceId/assets/$assetId en-desktop-light": {
+   "hash": "2aee3de94f180664",
+   "findings": [],
+   "at": "2026-12-17T09:15:53.852Z"
+  },
+  "/o/$orgId/w/$workspaceId/assets/$assetId de-phone-light": {
+   "hash": "4f78b162b9377c5e",
    "findings": [
     {
-     "severity": "low",
-     "problem": "Page title is English on a German interface and is not one of the product terms that stay English.",
-     "where": "Page headline",
-     "quote": "Assets",
+     "severity": "medium",
+     "problem": "Interface label is English on a German page. The other field labels in this list are German, and this word is not one of the product terms kept in English.",
+     "where": "Identität card, device details row",
+     "quote": "Onboarding",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": true
     },
     {
      "severity": "low",
-     "problem": "Property label is English on a German interface and is not one of the product terms that stay English.",
-     "where": "Left column of the asset rows",
-     "quote": "Tags",
-     "variant": "de-phone-light",
-     "source": "grok",
-     "onPage": true
-    }
-   ],
-   "at": "2026-12-16T11:01:16.637Z"
-  },
-  "/o/$orgId/w/$workspaceId/assets en-desktop-light": {
-   "hash": "66206ec3356049ad",
-   "findings": [],
-   "at": "2026-12-16T11:00:22.043Z"
-  },
-  "/o/$orgId/w/$workspaceId/assets en-phone-light": {
-   "hash": "e970eeff487e18fd",
-   "findings": [],
-   "at": "2026-12-16T11:01:09.852Z"
-  },
-  "/o/$orgId/w/$workspaceId/assets en-desktop-dark": {
-   "hash": "08f5167393115dc1",
-   "findings": [],
-   "at": "2026-12-16T10:59:42.527Z"
-  },
-  "/o/$orgId/w/$workspaceId/assets es-phone-light": {
-   "hash": "eda7ce6bbb04319b",
-   "findings": [],
-   "at": "2026-12-16T11:02:18.960Z"
-  },
-  "/o/$orgId/w/$workspaceId/assets/$assetId en-desktop-dark": {
-   "hash": "17c347a8ae93364a",
-   "findings": [],
-   "at": "2026-12-16T11:02:10.684Z"
-  },
-  "/o/$orgId/w/$workspaceId/assets/$assetId en-desktop-light": {
-   "hash": "1847e87dc49ecdc6",
-   "findings": [],
-   "at": "2026-12-16T11:01:58.249Z"
-  },
-  "/o/$orgId/w/$workspaceId/assets/$assetId de-phone-light": {
-   "hash": "9643490b4f8564ed",
-   "findings": [
-    {
-     "severity": "low",
-     "problem": "The label is hyphenated mid-word, leaving the fragment “sion” alone on the next line while the value stays on the first line and the space beside that fragment is empty.",
-     "where": "Identität card, row whose value is 10.0.20348",
+     "problem": "Label is squeezed into a narrow column and breaks mid-word (Betriebssystemver- / sion) while the short value leaves empty space beside it.",
+     "where": "Identität card, OS version row",
      "quote": "Betriebssystemversion",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-14T14:54:58.703Z"
+   "at": "2026-12-17T09:16:17.291Z"
   },
   "/o/$orgId/w/$workspaceId/assets/$assetId es-phone-light": {
-   "hash": "1a5d9d84efdc1016",
+   "hash": "7156f384c0d8ab9e",
    "findings": [],
-   "at": "2026-12-14T14:57:24.751Z"
+   "at": "2026-12-17T09:18:21.896Z"
   },
   "/o/$orgId/w/$workspaceId/reports en-desktop-dark": {
-   "hash": "04a2b7de1deb47f5",
+   "hash": "d7b3db3e4a5fa94b",
    "findings": [],
-   "at": "2026-12-14T14:55:50.247Z"
+   "at": "2026-12-16T11:02:40.975Z"
   },
   "/o/$orgId/w/$workspaceId/reports de-phone-light": {
-   "hash": "7652f0d9c7df22fe",
+   "hash": "a8b444459959577d",
    "findings": [],
-   "at": "2026-12-14T14:55:30.459Z"
+   "at": "2026-12-16T11:03:12.964Z"
   },
   "/o/$orgId/w/$workspaceId/assets/$assetId en-phone-light": {
-   "hash": "392d2b1811cecb62",
+   "hash": "9c61c7d6657aee02",
    "findings": [],
-   "at": "2026-12-14T14:55:17.572Z"
+   "at": "2026-12-17T09:15:57.369Z"
   },
   "/o/$orgId/w/$workspaceId/reports en-desktop-light": {
-   "hash": "88c411861ff94769",
+   "hash": "c2a1e34b1d55ddc5",
    "findings": [],
-   "at": "2026-12-14T14:56:03.151Z"
+   "at": "2026-12-16T11:03:03.003Z"
   },
   "/o/$orgId/w/$workspaceId/reports es-phone-light": {
-   "hash": "f856228e9d03e3c2",
+   "hash": "ab20904e19d4f6ae",
    "findings": [],
-   "at": "2026-12-14T14:57:26.775Z"
+   "at": "2026-12-16T11:04:23.857Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules de-phone-light": {
-   "hash": "08cba936cc72a216",
+   "hash": "34f3a997b1609ada",
    "findings": [],
-   "at": "2026-12-14T14:57:17.085Z"
+   "at": "2026-12-16T11:03:51.855Z"
   },
   "/o/$orgId/w/$workspaceId/reports en-phone-light": {
-   "hash": "f7510d0c76424f22",
+   "hash": "a3cf0aa804232c44",
    "findings": [],
-   "at": "2026-12-14T14:56:47.199Z"
+   "at": "2026-12-16T11:04:03.624Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules en-desktop-dark": {
-   "hash": "3818b1f1d4196116",
+   "hash": "07e89b8f3b509a66",
    "findings": [],
-   "at": "2026-12-14T14:58:00.080Z"
+   "at": "2026-12-16T11:04:35.881Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules en-desktop-light": {
-   "hash": "9e463783959ba82c",
+   "hash": "b961c678dac39c9e",
    "findings": [],
-   "at": "2026-12-14T14:58:34.941Z"
+   "at": "2026-12-16T11:05:06.005Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules en-phone-light": {
-   "hash": "418d276d92842721",
+   "hash": "c726521834f3d097",
    "findings": [],
-   "at": "2026-12-14T14:58:36.249Z"
+   "at": "2026-12-16T11:04:54.935Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules/new en-desktop-dark": {
-   "hash": "a8c61fcffb455d97",
+   "hash": "d5515ef7dfb3f7f7",
    "findings": [],
-   "at": "2026-12-14T14:59:04.094Z"
+   "at": "2026-12-16T11:08:52.357Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules es-phone-light": {
-   "hash": "a2715623c445b03d",
+   "hash": "e5ea225216226c69",
    "findings": [],
-   "at": "2026-12-14T14:58:30.579Z"
+   "at": "2026-12-16T11:05:38.360Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules/new de-phone-light": {
-   "hash": "b4ea42f6db01a767",
+   "hash": "57a25f345c74c60c",
    "findings": [],
-   "at": "2026-12-14T14:59:11.110Z"
+   "at": "2026-12-16T11:09:15.673Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules/new en-phone-light": {
-   "hash": "9843878d8af91729",
+   "hash": "62ee7634e8fc2a54",
    "findings": [],
-   "at": "2026-12-14T14:59:31.132Z"
+   "at": "2026-12-16T11:09:44.610Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules/new es-phone-light": {
-   "hash": "1d6f1978046b419c",
+   "hash": "43e313813d1d122b",
    "findings": [],
-   "at": "2026-12-14T14:59:29.813Z"
+   "at": "2026-12-16T11:10:08.396Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules/new en-desktop-light": {
-   "hash": "27d112667520d5c3",
+   "hash": "16c5df3d780a2bf5",
    "findings": [],
-   "at": "2026-12-14T14:59:03.245Z"
+   "at": "2026-12-16T11:09:29.677Z"
   },
   "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId de-phone-light": {
-   "hash": "67bdb36f8d765b99",
+   "hash": "9e57ffdb606b1772",
+   "findings": [],
+   "at": "2026-12-16T11:10:24.477Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId en-desktop-light": {
+   "hash": "bea97a5939590454",
+   "findings": [],
+   "at": "2026-12-16T11:11:31.567Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId en-desktop-dark": {
+   "hash": "cee4727c3d1b8aaa",
+   "findings": [],
+   "at": "2026-12-16T11:11:04.072Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId en-phone-light": {
+   "hash": "f246a1aaa456e253",
+   "findings": [],
+   "at": "2026-12-17T09:19:28.689Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId es-phone-light": {
+   "hash": "090c2e30721aebe7",
+   "findings": [],
+   "at": "2026-12-16T11:12:19.275Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/runs/$runId en-desktop-dark": {
+   "hash": "01a1eddaece8b387",
+   "findings": [],
+   "at": "2026-12-16T11:13:19.824Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/runs/$runId en-desktop-light": {
+   "hash": "69a97e8832678907",
    "findings": [
     {
      "severity": "medium",
-     "problem": "The introductory text is squeezed into a narrow column and wraps onto four short lines, while the area to its right below the Bearbeiten button stays empty.",
-     "where": "Inhalt card, description under the heading",
-     "quote": "Fälle, Schweregrade und Entwicklungen des Zeitraums auf wenigen Seiten für die Geschäftsleitung.",
-     "variant": "de-phone-light",
+     "problem": "The 'Cases opened per day' bar chart shows y-axis ticks (1, 2) and several bars, but has no x-axis labels, so the bars cannot be matched to days.",
+     "where": "Report preview, At a glance section, Cases opened per day chart",
+     "quote": "Cases opened per day",
+     "variant": "en-desktop-light",
      "source": "grok",
-     "onPage": true
-    },
-    {
-     "severity": "low",
-     "problem": "The introductory text sits in a narrow column next to the Bearbeiten button, so it wraps early and leaves empty space to its right.",
-     "where": "Zeitplan card, description under the heading",
-     "quote": "Wann der Bericht erstellt wird und welchen Zeitraum er umfasst.",
-     "variant": "de-phone-light",
-     "source": "grok",
-     "onPage": true
-    },
-    {
-     "severity": "low",
-     "problem": "The introductory text sits in a narrow column next to the Bearbeiten button, so it wraps early and leaves empty space to its right.",
-     "where": "Versand card, description under the heading",
-     "quote": "Wer den Bericht per E-Mail erhält, sobald er fertig ist.",
-     "variant": "de-phone-light",
-     "source": "grok",
-     "onPage": true
+     "onPage": false
     }
    ],
-   "at": "2026-12-14T15:01:25.133Z"
-  },
-  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId en-desktop-light": {
-   "hash": "1bfb88354eada5e0",
-   "findings": [],
-   "at": "2026-12-14T15:00:15.184Z"
-  },
-  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId en-desktop-dark": {
-   "hash": "dbd1eb90f919a40b",
-   "findings": [],
-   "at": "2026-12-14T15:00:30.430Z"
-  },
-  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId en-phone-light": {
-   "hash": "109c3e56aa9039de",
-   "findings": [],
-   "at": "2026-12-14T15:01:11.965Z"
-  },
-  "/o/$orgId/w/$workspaceId/reports/schedules/$definitionId es-phone-light": {
-   "hash": "39ebcb4ffedc34d4",
-   "findings": [],
-   "at": "2026-12-14T15:00:53.613Z"
-  },
-  "/o/$orgId/w/$workspaceId/reports/runs/$runId en-desktop-dark": {
-   "hash": "06aea6c3bfcab9df",
-   "findings": [],
-   "at": "2026-12-14T15:02:28.930Z"
-  },
-  "/o/$orgId/w/$workspaceId/reports/runs/$runId en-desktop-light": {
-   "hash": "b623cc7d9d6f3b9d",
-   "findings": [],
-   "at": "2026-12-14T15:03:57.636Z"
+   "at": "2026-12-16T11:14:24.967Z"
   },
   "/o/$orgId/w/$workspaceId/reports/runs/$runId en-phone-light": {
-   "hash": "eeb0748003576ef6",
+   "hash": "e743fda198315d29",
    "findings": [],
-   "at": "2026-12-14T15:03:26.817Z"
+   "at": "2026-12-17T09:19:43.512Z"
   },
   "/o/$orgId/w/$workspaceId/access de-phone-light": {
-   "hash": "9f901bc687c0ff95",
+   "hash": "c0896a0fddfdc6d1",
    "findings": [],
-   "at": "2026-12-14T15:03:29.536Z"
+   "at": "2026-12-16T11:14:00.663Z"
   },
   "/o/$orgId/w/$workspaceId/reports/runs/$runId de-phone-light": {
    "hash": "1b9439415e311092",
@@ -2444,29 +2407,29 @@
    "at": "2026-12-14T15:01:51.964Z"
   },
   "/o/$orgId/w/$workspaceId/reports/runs/$runId es-phone-light": {
-   "hash": "24d1025f6ae94bd3",
+   "hash": "ee40cdfcf08c4c78",
    "findings": [],
-   "at": "2026-12-14T15:02:45.018Z"
+   "at": "2026-12-16T11:13:58.936Z"
   },
   "/o/$orgId/w/$workspaceId/access en-desktop-light": {
-   "hash": "7cfcbb72e6657b7c",
+   "hash": "397d7e281b2ac3bb",
    "findings": [],
-   "at": "2026-12-14T15:04:15.223Z"
+   "at": "2026-12-17T09:22:04.986Z"
   },
   "/o/$orgId/w/$workspaceId/access en-desktop-dark": {
-   "hash": "21ca2482aba48f5c",
+   "hash": "d7ef05fe09d13840",
    "findings": [],
-   "at": "2026-12-14T15:04:34.082Z"
+   "at": "2026-12-17T09:20:51.657Z"
   },
   "/o/$orgId/w/$workspaceId/access en-phone-light": {
-   "hash": "af438e98cbabd7e6",
+   "hash": "f52ef933c9c9411d",
    "findings": [],
-   "at": "2026-12-14T15:04:41.519Z"
+   "at": "2026-12-17T09:22:36.706Z"
   },
   "/o/$orgId/w/$workspaceId/access es-phone-light": {
    "hash": "dea8d0cf62cf93a5",
    "findings": [],
-   "at": "2026-12-14T15:04:58.047Z"
+   "at": "2026-12-17T09:22:16.532Z"
   },
   "/p/$partnerId de-phone-light": {
    "hash": "8bec25d7edf7a789",
@@ -2474,14 +2437,14 @@
    "at": "2026-12-14T15:07:53.050Z"
   },
   "/p/$partnerId en-desktop-dark": {
-   "hash": "d0a9557ac8d051de",
+   "hash": "fd91f02ccdbb9b1a",
    "findings": [],
-   "at": "2026-12-14T15:08:07.338Z"
+   "at": "2026-12-16T11:16:54.594Z"
   },
   "/p/$partnerId en-desktop-light": {
-   "hash": "13cc74185d8252d2",
+   "hash": "422c0716c6f497d5",
    "findings": [],
-   "at": "2026-12-14T15:08:12.064Z"
+   "at": "2026-12-16T11:17:53.248Z"
   },
   "/p/$partnerId en-phone-light": {
    "hash": "ea2a06866beabd13",
@@ -2504,114 +2467,134 @@
    "at": "2026-12-14T15:10:02.022Z"
   },
   "/p/$partnerId/channels de-phone-light": {
-   "hash": "1206c0918111f613",
+   "hash": "aba301d82747d88b",
    "findings": [],
-   "at": "2026-12-14T15:13:00.129Z"
+   "at": "2026-12-16T11:20:38.399Z"
   },
   "/p/$partnerId/channels en-desktop-dark": {
-   "hash": "143fa2331aa1d8a2",
+   "hash": "548e763a45e81ff7",
    "findings": [],
-   "at": "2026-12-14T15:13:04.554Z"
+   "at": "2026-12-16T11:21:04.175Z"
   },
   "/p/$partnerId/channels en-desktop-light": {
-   "hash": "af1e3208d4b867fa",
+   "hash": "6c86d87751f6aa6d",
    "findings": [],
-   "at": "2026-12-14T15:13:30.722Z"
+   "at": "2026-12-16T11:21:27.682Z"
   },
   "/p/$partnerId/channels en-phone-light": {
-   "hash": "70cd75964910a39d",
+   "hash": "772d17cfdd82bfb7",
    "findings": [],
-   "at": "2026-12-14T15:14:13.683Z"
+   "at": "2026-12-16T11:22:10.254Z"
   },
   "/p/$partnerId/channels/new de-phone-light": {
-   "hash": "7ebe472d73052de6",
+   "hash": "267419afe742bde6",
    "findings": [],
-   "at": "2026-12-14T15:14:09.646Z"
+   "at": "2026-12-16T11:22:06.301Z"
   },
   "/p/$partnerId/channels/new en-desktop-dark": {
-   "hash": "e84e65bdf05c51b8",
+   "hash": "1a2680c0cbacfddc",
    "findings": [],
-   "at": "2026-12-14T15:14:44.084Z"
+   "at": "2026-12-16T11:23:15.924Z"
   },
   "/p/$partnerId/channels/new en-phone-light": {
-   "hash": "728b8152dfbd99a8",
+   "hash": "7559e44dfc4fc2de",
    "findings": [],
-   "at": "2026-12-14T15:15:11.601Z"
+   "at": "2026-12-16T11:22:49.063Z"
   },
   "/p/$partnerId/channels/new en-desktop-light": {
-   "hash": "e57841c7e4cd5ffd",
+   "hash": "d22ebeb47ba88b25",
    "findings": [],
-   "at": "2026-12-14T15:14:36.223Z"
+   "at": "2026-12-16T11:22:48.047Z"
   },
   "/p/$partnerId/channels es-phone-light": {
-   "hash": "138de6f746fc36c0",
+   "hash": "b7871d00bfa3b858",
    "findings": [],
-   "at": "2026-12-14T15:15:09.010Z"
+   "at": "2026-12-16T11:22:15.453Z"
   },
   "/p/$partnerId/channels/new es-phone-light": {
-   "hash": "243bd59653db3325",
-   "findings": [],
-   "at": "2026-12-14T15:15:21.979Z"
+   "hash": "f894ca1eb994ebf8",
+   "findings": [
+    {
+     "severity": "low",
+     "problem": "The description text under the channel-type options is aligned inconsistently. The same line is left-aligned under Discord but centered under Slack; Microsoft Teams and Telegram descriptions are also centered (the short line sits in the middle of the card) while Correo electrónico and Webhook descriptions are left-aligned. The mixed alignment leaves uneven empty space and makes the list look broken.",
+     "where": "Tipo option list, channel description lines",
+     "quote": "webhook entrante.",
+     "variant": "es-phone-light",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-16T11:25:10.755Z"
   },
   "/p/$partnerId/channels/$destinationId de-phone-light": {
-   "hash": "da82721251dd9d82",
+   "hash": "c2142d4d9377725c",
    "findings": [
     {
      "severity": "medium",
-     "problem": "The label is squeezed into a column narrower than the word, so it breaks mid-word and the final letter sits alone on the next line beside the dropdown.",
-     "where": "Kunden, Alpine Logistics GmbH row, label left of the severity dropdown",
+     "problem": "The label is squeezed into a narrow column beside the dropdown and wraps mid-word, leaving only the final letter “d” alone on the next line while the space to its right stays empty. The Danube Health AG row uses the same narrow column.",
+     "where": "Kunden section, Alpine Logistics GmbH row, label beside the severity dropdown",
      "quote": "Mindestschweregrad",
      "variant": "de-phone-light",
      "source": "grok",
      "onPage": true
     }
    ],
-   "at": "2026-12-14T15:16:13.471Z"
+   "at": "2026-12-16T11:24:12.855Z"
   },
   "/p/$partnerId/channels/$destinationId en-desktop-dark": {
-   "hash": "b506b062895ed7dd",
+   "hash": "8ac6536ff2d23079",
    "findings": [],
-   "at": "2026-12-14T15:16:03.631Z"
+   "at": "2026-12-16T11:24:16.388Z"
   },
   "/p/$partnerId/channels/$destinationId en-desktop-light": {
-   "hash": "6802d0eaffb462ed",
+   "hash": "f35192c968246bf0",
    "findings": [],
-   "at": "2026-12-14T15:16:18.275Z"
+   "at": "2026-12-16T11:25:40.189Z"
   },
   "/p/$partnerId/channels/$destinationId en-phone-light": {
-   "hash": "2a671b0bd9b89521",
+   "hash": "5731a8de31d22877",
    "findings": [],
-   "at": "2026-12-14T15:17:01.266Z"
+   "at": "2026-12-16T11:25:34.421Z"
   },
   "/p/$partnerId/reports de-phone-light": {
-   "hash": "b8a0789860d3d7ba",
+   "hash": "dbff1f281315c66f",
    "findings": [],
-   "at": "2026-12-14T15:16:59.234Z"
+   "at": "2026-12-16T11:27:19.228Z"
   },
   "/p/$partnerId/reports en-desktop-dark": {
-   "hash": "af71d51c1a9bd366",
+   "hash": "d61fd9ba9beb8577",
    "findings": [],
-   "at": "2026-12-14T15:17:51.695Z"
+   "at": "2026-12-16T11:26:39.636Z"
   },
   "/p/$partnerId/channels/$destinationId es-phone-light": {
-   "hash": "546c013057a072b8",
+   "hash": "b1f08d9b5b6d3814",
    "findings": [],
-   "at": "2026-12-14T15:17:24.788Z"
+   "at": "2026-12-16T11:26:52.241Z"
   },
   "/p/$partnerId/reports en-phone-light": {
-   "hash": "55cb9801cb2ed177",
+   "hash": "f188a51eb534c3d1",
    "findings": [],
-   "at": "2026-12-14T15:17:56.628Z"
+   "at": "2026-12-16T11:27:38.687Z"
   },
   "/p/$partnerId/reports es-phone-light": {
-   "hash": "d49710f675804187",
+   "hash": "61db9e2964f24b01",
    "findings": [],
-   "at": "2026-12-14T15:18:17.871Z"
+   "at": "2026-12-16T11:27:55.406Z"
   },
   "/p/$partnerId/reports en-desktop-light": {
-   "hash": "c2e3ee604bb84c23",
-   "findings": [],
-   "at": "2026-12-14T15:17:35.698Z"
+   "hash": "1b6807a35a53e006",
+   "findings": [
+    {
+     "severity": "medium",
+     "problem": "The customer filter chip is clipped by the right edge of the viewport: its right border and padding are cut off, and the row shows no scroll shade or other affordance that more content is off-screen.",
+     "where": "Filter chips on the same row as the search field, at the far right of the page",
+     "quote": "Danube Health AG",
+     "variant": "en-desktop-light",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-17T09:24:24.964Z"
   },
   "/operator/api-keys de-phone-light": {
    "hash": "c2952e46337eb463",
@@ -2624,9 +2607,9 @@
    "at": "2026-12-02T08:58:36.606Z"
   },
   "/operator/api-keys en-desktop-dark": {
-   "hash": "28f61d2c318d2db4",
+   "hash": "26ded99fb3b3dd74",
    "findings": [],
-   "at": "2026-12-14T15:21:53.037Z"
+   "at": "2026-12-16T11:29:58.763Z"
   },
   "/operator/api-keys en-phone-light": {
    "hash": "7555b4f8853e560a",
@@ -2639,9 +2622,9 @@
    "at": "2026-12-14T15:22:50.331Z"
   },
   "/o/$orgId/credentials en-desktop-dark": {
-   "hash": "a7fed5a67f673720",
+   "hash": "53b0943dfeea29f4",
    "findings": [],
-   "at": "2026-12-16T10:18:32.283Z"
+   "at": "2026-12-17T08:59:14.787Z"
   },
   "/o/$orgId/credentials de-phone-light": {
    "hash": "b8e46dc130482278",
@@ -2734,152 +2717,269 @@
    "at": "2026-12-16T10:53:00.360Z"
   },
   "/o/$orgId/w/$workspaceId/network de-phone-light": {
-   "hash": "d786842a3aa2b93e",
+   "hash": "101e8bbaf0edd5fc",
    "findings": [],
-   "at": "2026-12-16T10:49:41.694Z"
+   "at": "2026-12-17T09:07:03.879Z"
   },
   "/o/$orgId/w/$workspaceId/network en-desktop-light": {
-   "hash": "78c8f7c9d1cb0a49",
+   "hash": "92b78b6abcf47952",
    "findings": [],
-   "at": "2026-12-16T10:50:15.678Z"
+   "at": "2026-12-17T09:08:10.304Z"
   },
   "/o/$orgId/w/$workspaceId/network en-phone-light": {
-   "hash": "38d9422760175238",
+   "hash": "053c523f32498dc4",
    "findings": [],
-   "at": "2026-12-16T10:50:17.100Z"
+   "at": "2026-12-17T09:08:15.787Z"
   },
   "/o/$orgId/w/$workspaceId/network en-desktop-dark": {
-   "hash": "0dc01ee35752f884",
-   "findings": [
-    {
-     "severity": "low",
-     "problem": "The Node dropdown shows the text \"Node chosen\" even though no node is selected in the graph and the panel is still in its empty state, so the control reads as if a node were already chosen.",
-     "where": "Details panel on the right, Node dropdown",
-     "quote": "Node chosen",
-     "variant": "en-desktop-dark",
-     "source": "grok",
-     "onPage": false
-    }
-   ],
-   "at": "2026-12-16T10:50:27.861Z"
+   "hash": "24c248f9b502d53c",
+   "findings": [],
+   "at": "2026-12-17T09:08:17.041Z"
   },
   "/o/$orgId/w/$workspaceId/network es-phone-light": {
-   "hash": "a68275d02961f578",
+   "hash": "20ac4be375970852",
    "findings": [],
-   "at": "2026-12-16T10:50:41.900Z"
+   "at": "2026-12-17T09:08:47.545Z"
   },
   "/o/$orgId/w/$workspaceId/onboarding de-phone-light": {
-   "hash": "caf4a3e69b11b4cf",
+   "hash": "d377921dda2fa3af",
    "findings": [],
-   "at": "2026-12-14T14:44:10.338Z"
+   "at": "2026-12-17T09:09:22.338Z"
   },
   "/o/$orgId/w/$workspaceId/onboarding en-desktop-light": {
-   "hash": "f3665d800c0da330",
+   "hash": "dc8bbc2baee3fae8",
    "findings": [],
-   "at": "2026-12-16T10:56:13.533Z"
+   "at": "2026-12-17T09:10:38.095Z"
   },
   "/o/$orgId/w/$workspaceId/onboarding en-desktop-dark": {
-   "hash": "464fffcb907397b7",
+   "hash": "7494f4bea895e278",
    "findings": [],
-   "at": "2026-12-16T10:55:17.067Z"
+   "at": "2026-12-17T09:09:35.413Z"
   },
   "/o/$orgId/w/$workspaceId/onboarding en-phone-light": {
-   "hash": "6530d3a4c0dd6142",
+   "hash": "d520399d7b93b76e",
    "findings": [],
-   "at": "2026-12-14T14:44:56.259Z"
+   "at": "2026-12-17T09:10:47.287Z"
   },
   "/o/$orgId/w/$workspaceId/onboarding es-phone-light": {
-   "hash": "423a46e7ee760db7",
+   "hash": "10c150ef53aea677",
    "findings": [],
-   "at": "2026-12-14T14:45:47.638Z"
+   "at": "2026-12-17T09:12:14.019Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/soc en-desktop-dark": {
+   "hash": "798f9c1d5decdf81",
+   "findings": [],
+   "at": "2026-12-17T09:17:37.512Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/soc de-phone-light": {
+   "hash": "4419b643a8803efd",
+   "findings": [
+    {
+     "severity": "high",
+     "problem": "Report cover text is clipped at the left screen edge, cutting the month, the year line and the small uppercase line off mid-word, while the right side of the dark cover stays empty.",
+     "where": "Dark report cover, upper half of the screen",
+     "quote": "ember 2026",
+     "variant": "de-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "high",
+     "problem": "Section heading and the summary cards are clipped at the left screen edge; only a sliver of each card shows, with its label cut off.",
+     "where": "Beige section below the cover, left side",
+     "quote": "8 Quellen",
+     "variant": "de-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "high",
+     "problem": "Chart card runs past the right screen edge with no scroll shade: the title, the second legend entry, the third bar and its value are cut off.",
+     "where": "Chart card, right side of the beige section",
+     "quote": "DATENSÄTZE PRO TAG NACH QUEL",
+     "variant": "de-phone-light",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-17T09:19:02.778Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/soc en-phone-light": {
+   "hash": "d86987acc86bcacc",
+   "findings": [
+    {
+     "severity": "high",
+     "problem": "Cover text is clipped at the left screen edge mid-word (workspace line, title, and gold date), while empty space remains to the right of the title.",
+     "where": "Dark report cover under the date filters",
+     "quote": "C analysis",
+     "variant": "en-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "high",
+     "problem": "Heading is cut off at the left edge while space beside it is empty, and the summary cards are mostly off the left edge of the screen.",
+     "where": "Cream section below the cover",
+     "quote": "m 18 sources",
+     "variant": "en-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "medium",
+     "problem": "Bar chart runs off the right screen edge with no scroll shade: the second legend label, the last bar value, and the last date are cut off.",
+     "where": "Records per day chart",
+     "quote": "Sentinel w",
+     "variant": "en-phone-light",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-17T09:21:38.264Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/soc en-desktop-light": {
+   "hash": "8365f9d3c8571d81",
+   "findings": [],
+   "at": "2026-12-17T09:19:16.072Z"
+  },
+  "/o/$orgId/w/$workspaceId/reports/soc es-phone-light": {
+   "hash": "4fd1fd49191d8e67",
+   "findings": [
+    {
+     "severity": "high",
+     "problem": "The large report title is clipped at the left edge of the screen, so the beginning of the word is missing and the title cannot be read in full.",
+     "where": "Dark navy report cover, center",
+     "quote": "sistido por IA",
+     "variant": "es-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "medium",
+     "problem": "The cover footer line is clipped at the left edge and begins mid-word off-screen.",
+     "where": "Bottom of the dark navy report cover",
+     "quote": "mbre de 2026 · Todas las horas en UTC · Confidencial",
+     "variant": "es-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "medium",
+     "problem": "Summary cards are clipped at the left screen edge with no left margin, so only fragments of their labels are visible.",
+     "where": "Left edge, below the '18 fuentes' heading",
+     "quote": "de operaciones",
+     "variant": "es-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "medium",
+     "problem": "The bar chart overflows on the right: the last bar's value and date are cut off, and the second legend entry is truncated at the card edge.",
+     "where": "Chart card below '18 fuentes'",
+     "quote": "REGISTROS POR DÍA Y FUENTE",
+     "variant": "es-phone-light",
+     "source": "grok",
+     "onPage": true
+    },
+    {
+     "severity": "medium",
+     "problem": "The paragraph is clipped at the left edge, starting mid-word with no left margin.",
+     "where": "Bottom of the page, below the chart",
+     "quote": "Los hallazgos que necesitan sus datos están",
+     "variant": "es-phone-light",
+     "source": "grok",
+     "onPage": true
+    }
+   ],
+   "at": "2026-12-17T09:21:15.625Z"
   }
  },
  "texts": {
   "features/assets": {
-   "hash": "b9e9a81b783f16da",
+   "hash": "aee8066cb3b4d431",
    "findings": [
+    {
+     "key": "emptyBody",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Sentence lacks parallel structure after 'oder'; the second clause has no verb matching the first.",
+     "suggestion": "Assets erscheinen, sobald der AI SOC in einem Workspace Aktivität aufzeichnet oder wenn das Microsoft-Inventar Geräte und Konten meldet.",
+     "source": "grok"
+    },
+    {
+     "key": "emptyBody",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Sentence lacks parallel structure after 'o'; the second clause has no verb matching the first.",
+     "suggestion": "Los activos aparecen en cuanto el AI SOC registra actividad en un espacio de trabajo o cuando el inventario de Microsoft notifica dispositivos y cuentas.",
+     "source": "grok"
+    },
     {
      "key": "title",
      "language": "de",
-     "severity": "high",
-     "problem": "English left untranslated",
-     "suggestion": "Assets",
+     "severity": "low",
+     "problem": "English word 'Assets' left untranslated.",
+     "suggestion": "Anlagen",
      "source": "grok"
     },
     {
      "key": "noMatches",
      "language": "de",
-     "severity": "medium",
-     "problem": "English left untranslated",
-     "suggestion": "Kein Asset passt",
+     "severity": "low",
+     "problem": "English word 'Asset' left untranslated.",
+     "suggestion": "Kein Anlage passt",
      "source": "grok"
     },
     {
      "key": "empty",
      "language": "de",
-     "severity": "medium",
-     "problem": "English left untranslated",
-     "suggestion": "Noch keine Assets",
-     "source": "grok"
-    },
-    {
-     "key": "emptyBody",
-     "language": "de",
-     "severity": "medium",
-     "problem": "English left untranslated",
-     "suggestion": "Assets erscheinen, sobald der AI SOC in einem Workspace Aktivität aufzeichnet oder das Microsoft-Inventar Geräte und Konten meldet.",
-     "source": "grok"
-    },
-    {
-     "key": "notFound",
-     "language": "de",
-     "severity": "medium",
-     "problem": "English left untranslated",
-     "suggestion": "Asset nicht gefunden",
-     "source": "grok"
-    },
-    {
-     "key": "notFoundBody",
-     "language": "de",
-     "severity": "medium",
-     "problem": "English left untranslated",
-     "suggestion": "Es wurde entfernt, mit einem anderen Asset zusammengeführt, oder Sie dürfen seinen Workspace nicht lesen.",
-     "source": "grok"
-    },
-    {
-     "key": "attributes.os_distribution",
-     "language": "de",
-     "severity": "medium",
-     "problem": "English left untranslated",
-     "suggestion": "Distribution",
-     "source": "grok"
-    },
-    {
-     "key": "bulk.tagHint",
-     "language": "de",
      "severity": "low",
-     "problem": "Unnatural German wording",
-     "suggestion": "Ein Tag, zu jedem ausgewählten Asset hinzugefügt oder davon entfernt",
+     "problem": "English word 'Assets' left untranslated.",
+     "suggestion": "Noch keine Anlagen",
      "source": "grok"
     },
     {
      "key": "context.lede",
      "language": "de",
-     "severity": "medium",
-     "problem": "Grammatical error and unnatural wording (subject-verb agreement and missing auxiliary verb).",
+     "severity": "high",
+     "problem": "Grammatically incorrect and unnatural German sentence structure and verb agreement.",
      "suggestion": "Was Ihre Organisation über dieses Asset weiß. Kritikalität und Tags werden auch vom AI SOC verwendet.",
      "source": "grok"
     },
     {
-     "key": "history.unavailableBody",
+     "key": "holders.lede",
      "language": "de",
-     "severity": "low",
-     "problem": "Glossary violation: 'Workspace' left in English plural form instead of the prescribed term.",
-     "suggestion": "Der Verlauf wird live aus dem AI SOC dieses Workspace gelesen, der gerade nicht antwortet. Die Angaben zum Asset oben sind weiterhin aktuell.",
+     "severity": "high",
+     "problem": "Wrong article for the product name; should be 'der AI SOC' per glossary. Also incorrect plural 'Workspaces' instead of the specified term 'Workspace'.",
+     "suggestion": "Geben Sie eine IPv4- oder IPv6-Adresse und einen Zeitpunkt ein. Der AI SOC jedes Workspace nennt den Host, dessen letzte Bindung an die Adresse zu oder vor diesem Zeitpunkt liegt, an diesem Tag oder am Vortag; er nennt niemanden, wenn zwei Hosts die Adresse an diesem Tag beanspruchten.",
+     "source": "grok"
+    },
+    {
+     "key": "holders.nothing",
+     "language": "de",
+     "severity": "high",
+     "problem": "Wrong article for the product name; should be 'der AI SOC' (masculine) per glossary, so 'Kein' instead of 'Keine'.",
+     "suggestion": "Kein AI SOC nennt einen Host für {{address}} an diesem Tag oder am Vortag.",
+     "source": "grok"
+    },
+    {
+     "key": "holders.unavailable",
+     "language": "de",
+     "severity": "high",
+     "problem": "Wrong article for the product name; should be 'der AI SOC' per glossary. Also incorrect plural 'Workspaces' instead of the specified term 'Workspace'.",
+     "suggestion": "Der AI SOC dieses Workspace kann gerade nicht gelesen werden. Die Hosts unten waren an diesem Tag oder am Vortag an die Adresse gebunden.",
+     "source": "grok"
+    },
+    {
+     "key": "holders.none",
+     "language": "de",
+     "severity": "high",
+     "problem": "Wrong article for the product name; should be 'der AI SOC' per glossary.",
+     "suggestion": "Der AI SOC nennt für {{address}} zu dieser Zeit keinen Host.",
      "source": "grok"
     }
    ],
-   "at": "2026-12-16T09:46:23.589Z"
+   "at": "2026-12-17T08:37:08.073Z"
   },
   "features/apikeys": {
    "hash": "9a5de9572ed4150b",
@@ -2974,149 +3074,101 @@
    "at": "2026-12-14T13:05:01.531Z"
   },
   "features/audit": {
-   "hash": "9372291230297935",
+   "hash": "7274d5722262f54d",
    "findings": [
     {
-     "key": "actions.collection.source_created",
-     "language": "es",
-     "severity": "medium",
-     "problem": "Inconsistent sentence structure (passive) compared to other collection and workspace actions that use active voice.",
-     "suggestion": "Añadió la fuente {{name}}",
-     "source": "grok"
-    },
-    {
-     "key": "actions.collection.source_updated",
-     "language": "es",
-     "severity": "medium",
-     "problem": "Inconsistent sentence structure (passive) compared to other collection and workspace actions that use active voice.",
-     "suggestion": "Cambió la fuente {{name}}",
-     "source": "grok"
-    },
-    {
-     "key": "actions.collection.source_deleted",
-     "language": "es",
-     "severity": "medium",
-     "problem": "Inconsistent sentence structure (passive) compared to other collection and workspace actions that use active voice.",
-     "suggestion": "Eliminó la fuente {{name}}",
-     "source": "grok"
-    },
-    {
-     "key": "actions.core.inventory_read",
+     "key": "actions.access.grant_revoked",
      "language": "de",
      "severity": "medium",
-     "problem": "Grammatically incorrect: missing genitive on Workspace, resulting in unnatural wording.",
-     "suggestion": "Antworten des AI SOC des Workspaces {{workspace}} für eine Bestandsaufnahme gelesen ({{identity}})",
+     "problem": "Grammatically unnatural and slightly unclear German wording.",
+     "suggestion": "{{what}} wurde {{subject}} in {{scope}} entzogen",
      "source": "grok"
     },
     {
-     "key": "actions.core.inventory_read_org",
+     "key": "actions.access.support_granted",
      "language": "de",
-     "severity": "medium",
-     "problem": "Grammatically incorrect: missing genitive on Workspace, resulting in unnatural wording.",
-     "suggestion": "Der Betreiber hat die Antworten des AI SOC des Workspaces {{workspace}} für eine Bestandsaufnahme gelesen",
+     "severity": "low",
+     "problem": "Compound noun 'Supporttechniker' is understandable but less common than the two-word form used elsewhere in the product.",
+     "suggestion": "Support-Techniker {{engineer}} erhielt Zugriff als {{what}} in {{scope}}",
      "source": "grok"
     },
     {
-     "key": "actions.core.inventory_ended",
+     "key": "actions.case.merged",
      "language": "de",
      "severity": "medium",
-     "problem": "Grammatically incorrect: missing genitive on Workspace, resulting in unnatural wording.",
-     "suggestion": "Bestandsaufnahme des AI SOC des Workspaces {{workspace}} beendet",
-     "source": "grok"
-    },
-    {
-     "key": "actions.core.inventory_completed",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Grammatically incorrect: missing genitive on Workspace, resulting in unnatural wording.",
-     "suggestion": "Bestandsaufnahme des AI SOC des Workspaces {{workspace}} abgeschlossen: {{answers}} Antworten",
-     "source": "grok"
-    },
-    {
-     "key": "actions.core.inventory_byteLimited",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Grammatically incorrect: missing genitive on Workspace, resulting in unnatural wording.",
-     "suggestion": "Bestandsaufnahme des AI SOC des Workspaces {{workspace}} an ihrer Bytegrenze angehalten: {{answers}} Antworten",
-     "source": "grok"
-    },
-    {
-     "key": "actions.core.inventory_failed",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Grammatically incorrect: missing genitive on Workspace, resulting in unnatural wording.",
-     "suggestion": "Bestandsaufnahme des AI SOC des Workspaces {{workspace}} nach {{answers}} Antworten fehlgeschlagen",
+     "problem": "Missing definite article before 'Fall' makes the sentence grammatically incorrect.",
+     "suggestion": "Einen anderen Fall in den Fall #{{number}} {{title}} zusammengeführt",
      "source": "grok"
     },
     {
      "key": "actions.apikeys.key_scoped",
      "language": "de",
+     "severity": "medium",
+     "problem": "Grammatically incomplete and unnatural phrasing; the structure \"API-Schlüssel ... eine ... Liste gegeben\" lacks proper verb agreement or dative marking required in German.",
+     "suggestion": "Hat dem API-Schlüssel {{name}} von {{owner}} eine ausdrückliche Berechtigungsliste gegeben",
+     "source": "grok"
+    },
+    {
+     "key": "actions.core.metrics_read",
+     "language": "de",
+     "severity": "high",
+     "problem": "Grammatically incomplete sentence (only participle, no auxiliary verb); all other audit entries use full perfect or passive constructions.",
+     "suggestion": "Die Metriken des AI SOC des Workspaces {{workspace}} der Organisation {{org}} wurden gelesen",
+     "source": "grok"
+    },
+    {
+     "key": "actions.workspace.restored",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Style mismatch and slightly unnatural: most entries use impersonal 'Se ...' but this uses bare preterite 'Restauró' as if a subject were present.",
+     "suggestion": "Se restauró el espacio de trabajo {{name}}",
+     "source": "grok"
+    },
+    {
+     "key": "actions.workspace.purged",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Same style mismatch as above; bare preterite instead of impersonal 'Se ...'.",
+     "suggestion": "Se purgó el espacio de trabajo {{name}} tras su período de restauración",
+     "source": "grok"
+    },
+    {
+     "key": "actions.session.org_entered",
+     "language": "es",
      "severity": "low",
-     "problem": "Unnatural/incomplete sentence structure compared to other action strings.",
-     "suggestion": "API-Schlüssel {{name}} von {{owner}} eine ausdrückliche Berechtigungsliste zugewiesen",
+     "problem": "Bare preterite 'Entró' instead of the impersonal style used elsewhere in the same namespace.",
+     "suggestion": "Se entró en la organización",
      "source": "grok"
     },
     {
-     "key": "actions.core.ai_soc_on",
+     "key": "actions.session.ended",
+     "language": "es",
+     "severity": "low",
+     "problem": "Bare preterite 'Salió' instead of the impersonal style used elsewhere.",
+     "suggestion": "Se salió de la organización: {{sessionEndLabel}}",
+     "source": "grok"
+    },
+    {
+     "key": "actions.collection.survey_stopped",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses incorrect article \"Das AI SOC\" instead of the required \"Der AI SOC\".",
-     "suggestion": "Der AI SOC wurde eingeschaltet; er beginnt leer",
+     "problem": "Translation omits 'der Dateien' that appears in the matching 'survey_started' string, creating inconsistent wording for the same concept.",
+     "suggestion": "Erhebung der Dateien einer Quelle angehalten",
      "source": "grok"
     },
     {
-     "key": "actions.core.ai_soc_off",
+     "key": "actions.collection.survey_resumed",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses incorrect article \"Das AI SOC\" instead of the required \"Der AI SOC\".",
-     "suggestion": "Der AI SOC wurde ausgeschaltet; sein Speicher wurde entfernt, die Quellen sammeln und archivieren weiter",
-     "source": "grok"
-    },
-    {
-     "key": "actions.case.judgement_expiring",
-     "language": "de",
-     "severity": "high",
-     "problem": "Wrong meaning: 'Begründung' does not convey 'judgement' (a case decision); also inconsistent with 'Beurteilungen' used elsewhere for the same term.",
-     "suggestion": "Ein Urteil von Fall #{{number}} {{title}} läuft innerhalb einer Woche ab: {{reasonLabel}}",
-     "source": "grok"
-    },
-    {
-     "key": "actions.case.judgement_expired",
-     "language": "de",
-     "severity": "high",
-     "problem": "Wrong meaning: 'Begründung' does not convey 'judgement' (a case decision); also inconsistent with 'Beurteilungen' used elsewhere for the same term.",
-     "suggestion": "Ein Urteil von Fall #{{number}} {{title}} ist abgelaufen: {{reasonLabel}}",
-     "source": "grok"
-    },
-    {
-     "key": "actions.core.reset_case_work_deleted",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Glossary violation: 'Workspace' is inflected as 'Workspaces' instead of remaining exactly 'Workspace'.",
-     "suggestion": "Fallarbeit des Workspace für das Zurücksetzen gelöscht: {{cases}} Fälle, {{findings}} Findings, {{judgements}} Beurteilungen, {{inboxItems}} Einträge im Posteingang",
-     "source": "grok"
-    },
-    {
-     "key": "actionNames.collection.not_needed_surge",
-     "language": "de",
-     "severity": "high",
-     "problem": "German phrasing is grammatically incomplete and unnatural; missing preposition and correct case ending.",
-     "suggestion": "Anstieg von als nicht benötigt aussortierten Zeilen",
-     "source": "grok"
-    },
-    {
-     "key": "actionNames.collection.not_needed_acknowledged",
-     "language": "de",
-     "severity": "high",
-     "problem": "German phrasing is grammatically incomplete and unnatural; missing preposition and correct case ending.",
-     "suggestion": "Anstieg von als nicht benötigt aussortierten Zeilen bestätigt",
+     "problem": "Translation omits 'der Dateien' that appears in the matching 'survey_started' string, creating inconsistent wording for the same concept.",
+     "suggestion": "Erhebung der Dateien einer Quelle fortgesetzt",
      "source": "grok"
     },
     {
      "key": "actionNames.core.certificate_issued",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses hyphenated AI-SOC instead of the required glossary form AI SOC.",
+     "problem": "Uses hyphenated 'AI-SOC-' instead of the specified product name form 'AI SOC'.",
      "suggestion": "AI SOC Zertifikat ausgestellt",
      "source": "grok"
     },
@@ -3124,7 +3176,7 @@
      "key": "actionNames.core.annotations_resent",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses hyphenated AI-SOC instead of the required glossary form AI SOC.",
+     "problem": "Uses hyphenated 'AI-SOC-' instead of the specified product name form 'AI SOC'.",
      "suggestion": "AI SOC Annotationen erneut gesendet",
      "source": "grok"
     },
@@ -3132,7 +3184,7 @@
      "key": "actionNames.core.run_log_on",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses hyphenated AI-SOC instead of the required glossary form AI SOC.",
+     "problem": "Uses hyphenated 'AI-SOC-' instead of the specified product name form 'AI SOC'.",
      "suggestion": "AI SOC Laufprotokoll eingeschaltet",
      "source": "grok"
     },
@@ -3140,7 +3192,7 @@
      "key": "actionNames.core.run_log_off",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses hyphenated AI-SOC instead of the required glossary form AI SOC.",
+     "problem": "Uses hyphenated 'AI-SOC-' instead of the specified product name form 'AI SOC'.",
      "suggestion": "AI SOC Laufprotokoll ausgeschaltet",
      "source": "grok"
     },
@@ -3148,7 +3200,7 @@
      "key": "actionNames.core.inventory_read",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses hyphenated AI-SOC instead of the required glossary form AI SOC.",
+     "problem": "Uses hyphenated 'AI-SOC-' instead of the specified product name form 'AI SOC'.",
      "suggestion": "AI SOC Antworten für eine Bestandsaufnahme gelesen",
      "source": "grok"
     },
@@ -3156,180 +3208,204 @@
      "key": "actionNames.core.inventory_ended",
      "language": "de",
      "severity": "medium",
-     "problem": "Uses hyphenated AI-SOC instead of the required glossary form AI SOC.",
+     "problem": "Uses hyphenated 'AI-SOC-' instead of the specified product name form 'AI SOC'.",
      "suggestion": "AI SOC Bestandsaufnahme beendet",
      "source": "grok"
     },
     {
-     "key": "actionNames.collection.import_unsigned",
+     "key": "actionNames.collection.source_failing",
      "language": "de",
-     "severity": "medium",
-     "problem": "Translation is incomplete and does not convey the full meaning of the English source.",
-     "suggestion": "Dateiimport unsigniert nach einem verifizierten",
+     "severity": "low",
+     "problem": "Action description uses present tense while nearly all others use past participle form.",
+     "suggestion": "Sammlung ist fehlgeschlagen",
      "source": "grok"
     },
     {
-     "key": "actionNames.collection.import_unsigned",
+     "key": "actionNames.integrations.export_failing",
+     "language": "de",
+     "severity": "low",
+     "problem": "Action description uses present tense while nearly all others use past participle form.",
+     "suggestion": "Export ist fehlgeschlagen",
+     "source": "grok"
+    },
+    {
+     "key": "actionNames.collection.source_failing",
      "language": "es",
      "severity": "low",
-     "problem": "Translation is slightly awkward and omits clarity from the English source.",
-     "suggestion": "Importación de archivo sin firma tras una verificada",
+     "problem": "Action description uses present tense while nearly all others use past participle form.",
+     "suggestion": "Fallo en la recogida",
+     "source": "grok"
+    },
+    {
+     "key": "actionNames.integrations.export_failing",
+     "language": "es",
+     "severity": "low",
+     "problem": "Action description uses present tense while nearly all others use past participle form.",
+     "suggestion": "Fallo en la exportación",
+     "source": "grok"
+    },
+    {
+     "key": "fields.subject",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Wrong meaning: 'Betroffen' means 'affected' rather than the audit subject/actor.",
+     "suggestion": "Subjekt",
+     "source": "grok"
+    },
+    {
+     "key": "fields.endReason",
+     "language": "de",
+     "severity": "low",
+     "problem": "Unnatural wording for native speaker.",
+     "suggestion": "Endgrund",
+     "source": "grok"
+    },
+    {
+     "key": "actionNames.intel.bundle_applied",
+     "language": "es",
+     "severity": "low",
+     "problem": "Redundant and slightly unnatural phrasing.",
+     "suggestion": "Paquete STIX aplicado",
      "source": "grok"
     },
     {
      "key": "actionNames.core.size_changed",
      "language": "de",
      "severity": "low",
-     "problem": "Inconsistent term: uses hyphenated AI-SOC instead of AI SOC per glossary.",
-     "suggestion": "AI SOC-Größe geändert",
+     "problem": "Inconsistent hyphenation of 'AI SOC' vs 'AI-SOC' across strings.",
+     "suggestion": "Größe des AI SOC geändert",
      "source": "grok"
     },
     {
      "key": "actionNames.core.metrics_read",
      "language": "de",
      "severity": "low",
-     "problem": "Inconsistent term: uses hyphenated AI-SOC instead of AI SOC per glossary.",
-     "suggestion": "AI SOC-Metriken gelesen",
-     "source": "grok"
-    },
-    {
-     "key": "fields.findingKind",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Uses German \"Fund\" instead of the glossary term \"Finding\"",
-     "suggestion": "Art des Findings",
-     "source": "grok"
-    },
-    {
-     "key": "fields.targetId",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Uses German \"Fund\" instead of the glossary term \"Finding\"",
-     "suggestion": "ID des Findings",
+     "problem": "Inconsistent hyphenation of 'AI SOC' vs 'AI-SOC' across strings.",
+     "suggestion": "Metriken des AI SOC gelesen",
      "source": "grok"
     },
     {
      "key": "fields.offsets",
      "language": "de",
-     "severity": "medium",
-     "problem": "Mojibake/encoding error: 'AbstÃ¤nde' instead of 'Abstände'.",
+     "severity": "high",
+     "problem": "Encoding error (mojibake) in German translation",
      "suggestion": "Abstände der Absender (Sekunden)",
      "source": "grok"
     },
     {
      "key": "fields.more",
      "language": "es",
-     "severity": "medium",
-     "problem": "Mojibake/encoding error: 'MÃ¡s' instead of 'Más'.",
+     "severity": "high",
+     "problem": "Encoding error (mojibake) in Spanish translation",
      "suggestion": "Más remitentes",
      "source": "grok"
     },
     {
+     "key": "filter.search",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Inconsistent terminology: uses 'Protokoll' while other strings use 'Audit-Log'",
+     "suggestion": "Audit-Log durchsuchen",
+     "source": "grok"
+    },
+    {
+     "key": "operations.getWorkspaceBasePass",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Inconsistent verb choice for 'View' operations; most similar keys use 'abrufen' but this uses 'ansehen'.",
+     "suggestion": "Letzten Basisdurchlauf des AI SOC des Workspaces abrufen",
+     "source": "grok"
+    },
+    {
+     "key": "operations.getWorkspaceCoreReset",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Inconsistent verb choice for 'View' operations; most similar keys use 'abrufen' but this uses 'ansehen'.",
+     "suggestion": "Letztes Zurücksetzen des AI SOC des Workspaces abrufen",
+     "source": "grok"
+    },
+    {
      "key": "operations.getFinding",
      "language": "de",
-     "severity": "low",
-     "problem": "Inconsistent verb choice for similar 'get/view' operations; most use 'abrufen' but this uses 'ansehen'.",
+     "severity": "medium",
+     "problem": "Inconsistent verb choice for 'View' operations; most similar keys use 'abrufen' but this uses 'ansehen'.",
      "suggestion": "Ein Finding abrufen",
      "source": "grok"
     },
     {
-     "key": "operations.getFinding",
+     "key": "operations.getSocReport",
+     "language": "de",
+     "severity": "low",
+     "problem": "Inconsistent verb for 'View'/'get' compared to similar keys (e.g. getWorkspaceOverview also uses 'ansehen', but most other get* keys use 'abrufen').",
+     "suggestion": "SOC-Bericht des Workspaces abrufen",
+     "source": "grok"
+    },
+    {
+     "key": "operations.getWorkspaceOverview",
+     "language": "de",
+     "severity": "low",
+     "problem": "Inconsistent verb for 'View'/'get' compared to most other get* keys (uses 'ansehen' instead of 'abrufen').",
+     "suggestion": "Workspace-Übersicht abrufen",
+     "source": "grok"
+    },
+    {
+     "key": "operations.getSocReport",
      "language": "es",
      "severity": "low",
-     "problem": "Inconsistent verb choice for similar 'get/view' operations; most use 'Consultar' but this uses 'Ver'.",
-     "suggestion": "Consultar un hallazgo",
+     "problem": "Inconsistent verb for 'View'/'get' compared to similar keys (uses 'Ver' while most other get* keys use 'Consultar').",
+     "suggestion": "Consultar el informe SOC del espacio de trabajo",
      "source": "grok"
     },
     {
-     "key": "operations.getEntitlements",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Inconsistent translation of 'View' (uses 'abrufen' while similar view operations use 'ansehen')",
-     "suggestion": "Lizenz ansehen",
-     "source": "grok"
-    },
-    {
-     "key": "operations.issueOperatorKey",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Inconsistent verb for 'Create' (uses 'anlegen' while issueApiKey uses 'erstellen')",
-     "suggestion": "API-Schlüssel erstellen",
+     "key": "operations.getWorkspaceOverview",
+     "language": "es",
+     "severity": "low",
+     "problem": "Inconsistent verb for 'View'/'get' compared to most other get* keys (uses 'Ver' while most use 'Consultar').",
+     "suggestion": "Consultar el resumen del espacio de trabajo",
      "source": "grok"
     },
     {
      "key": "operations.getCaseAccess",
      "language": "de",
      "severity": "low",
-     "problem": "Unnatural phrasing with comma and infinitive start",
+     "problem": "Wording is awkward and does not match the natural phrasing style of other operation descriptions.",
      "suggestion": "Ansehen, wer einen Fall öffnen darf",
-     "source": "grok"
-    },
-    {
-     "key": "operations.setCaseAccess",
-     "language": "de",
-     "severity": "low",
-     "problem": "Slightly awkward run-on phrasing",
-     "suggestion": "Fall einschränken oder ändern, wer ihn öffnen darf",
-     "source": "grok"
-    },
-    {
-     "key": "operations.listCaseJudgements",
-     "language": "de",
-     "severity": "high",
-     "problem": "Mistranslates 'judgements' as 'Begründungen' (reasons/justifications), which changes the meaning and is inconsistent with the glossary intent for technical terms.",
-     "suggestion": "Urteile eines Falls auflisten",
-     "source": "grok"
-    },
-    {
-     "key": "operations.createCaseJudgement",
-     "language": "de",
-     "severity": "high",
-     "problem": "Mistranslates the action as 'begründen' (justify), inconsistent with the English 'Judge' and with other judgement operations.",
-     "suggestion": "Finding als harmlos beurteilen",
-     "source": "grok"
-    },
-    {
-     "key": "operations.listFindingJudgements",
-     "language": "de",
-     "severity": "high",
-     "problem": "Mistranslates 'judgements' as 'Begründungen' and uses 'lesen' instead of a list verb, creating inconsistency and wrong meaning.",
-     "suggestion": "Urteile eines Findings ohne Fall auflisten",
-     "source": "grok"
-    },
-    {
-     "key": "operations.listJudgementReasons",
-     "language": "de",
-     "severity": "high",
-     "problem": "Mistranslates as 'Gründe für Begründungen', which is semantically incorrect due to the wrong base term for 'judgement'.",
-     "suggestion": "Gründe für Urteile auflisten",
-     "source": "grok"
-    },
-    {
-     "key": "operations.judgeOnboardingCases",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Uses 'begründen' instead of a term matching 'judge', inconsistent with the intended technical meaning.",
-     "suggestion": "Fälle der Onboarding-Prüfung beurteilen",
      "source": "grok"
     },
     {
      "key": "operations.getNewWorkspaceCoreSizes",
      "language": "de",
-     "severity": "low",
-     "problem": "Inconsistent hyphenation of 'AI-SOC' vs 'AI SOC' used elsewhere in the same namespace.",
-     "suggestion": "Größen des AI SOC für einen neuen Workspace abrufen",
+     "severity": "medium",
+     "problem": "Inconsistent spelling of the product name (AI-SOC with hyphen here, but AI SOC with space in most other keys).",
+     "suggestion": "AI-SOC-Größen für einen neuen Workspace abrufen",
      "source": "grok"
     },
     {
      "key": "operations.listCoreFigures",
      "language": "de",
+     "severity": "medium",
+     "problem": "Inconsistent spelling of the product name (AI-SOC with hyphen here, but AI SOC with space in most other keys).",
+     "suggestion": "Kennzahlen der laufenden AI SOC-Kerne auflisten",
+     "source": "grok"
+    },
+    {
+     "key": "operations.getCoreMetrics",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Inconsistent spelling of the product name (AI-SOC with hyphen here, but AI SOC with space in most other keys).",
+     "suggestion": "Metriken eines AI SOC-Kerns herunterladen",
+     "source": "grok"
+    },
+    {
+     "key": "operations.listFindingJudgements",
+     "language": "de",
      "severity": "low",
-     "problem": "Inconsistent hyphenation of 'AI-SOC' vs 'AI SOC' used elsewhere in the same namespace.",
-     "suggestion": "Kennzahlen der laufenden AI-SOC-Kerne auflisten",
+     "problem": "Inconsistent translation of the verb 'list' (uses 'lesen' while all other list operations use 'auflisten').",
+     "suggestion": "Begründungen eines Findings ohne Fall auflisten",
      "source": "grok"
     }
    ],
-   "at": "2026-12-16T09:49:35.909Z"
+   "at": "2026-12-17T08:40:11.805Z"
   },
   "features/inbox": {
    "hash": "2284baaf7a637e00",
@@ -4291,181 +4367,85 @@
    "at": "2026-11-25T10:45:43.450Z"
   },
   "features/soc/cases": {
-   "hash": "eb6657081b97c160",
+   "hash": "d164f6531a1f64d1",
    "findings": [
-    {
-     "key": "findings",
-     "language": "de",
-     "severity": "high",
-     "problem": "English word 'Findings' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding",
-     "source": "grok"
-    },
     {
      "key": "finding.title",
      "language": "de",
-     "severity": "high",
-     "problem": "English word 'Findings' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding",
+     "severity": "medium",
+     "problem": "English term left untranslated in UI label, violating expectation that only glossary-specified terms remain in English.",
+     "suggestion": "Findings",
      "source": "grok"
     },
     {
-     "key": "emptyBody",
-     "language": "de",
-     "severity": "high",
-     "problem": "English word 'Findings' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding",
-     "source": "grok"
-    },
-    {
-     "key": "emptyFilteredBody",
+     "key": "findings",
      "language": "de",
      "severity": "medium",
-     "problem": "English word 'Findings' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding",
-     "source": "grok"
-    },
-    {
-     "key": "lede",
-     "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding",
-     "source": "grok"
-    },
-    {
-     "key": "finding.lede",
-     "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Finding' used inconsistently in plural context",
-     "suggestion": "Finding",
-     "source": "grok"
-    },
-    {
-     "key": "activity.kinds.finding_added",
-     "language": "de",
-     "severity": "low",
-     "problem": "English word 'Finding' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding hinzugekommen",
-     "source": "grok"
-    },
-    {
-     "key": "activity.kinds.finding_extended",
-     "language": "de",
-     "severity": "low",
-     "problem": "English word 'Finding' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding gewachsen",
-     "source": "grok"
-    },
-    {
-     "key": "activity.kinds.finding_retracted",
-     "language": "de",
-     "severity": "low",
-     "problem": "English word 'Finding' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding vom AI SOC zurückgezogen",
-     "source": "grok"
-    },
-    {
-     "key": "activity.kinds.finding_moved",
-     "language": "de",
-     "severity": "low",
-     "problem": "English word 'Finding' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding verschoben",
-     "source": "grok"
-    },
-    {
-     "key": "activity.kinds.finding_removed",
-     "language": "de",
-     "severity": "low",
-     "problem": "English word 'Finding' left untranslated instead of using glossary term 'Finding'",
-     "suggestion": "Finding entfernt",
+     "problem": "English term left untranslated in UI label, violating expectation that only glossary-specified terms remain in English.",
+     "suggestion": "Findings",
      "source": "grok"
     },
     {
      "key": "evidence.sentences.connection_other",
      "language": "de",
-     "severity": "high",
-     "problem": "Wrong subject-verb agreement: treats singular {{device}} as plural.",
+     "severity": "medium",
+     "problem": "Subject-verb agreement error: verb pluralized as if multiple devices, but {{device}} remains the subject (one device, multiple connections).",
      "suggestion": "{{device}} hat eine Verbindung zu {{remote}} aufgebaut",
      "source": "grok"
     },
     {
      "key": "evidence.sentences.connectionFailed_other",
      "language": "de",
-     "severity": "high",
-     "problem": "Wrong subject-verb agreement: treats singular {{device}} as plural.",
+     "severity": "medium",
+     "problem": "Subject-verb agreement error: verb pluralized as if multiple devices.",
      "suggestion": "{{device}} hat {{remote}} nicht erreicht",
      "source": "grok"
     },
     {
      "key": "evidence.sentences.connection_other",
      "language": "es",
-     "severity": "high",
-     "problem": "Wrong subject-verb agreement: treats singular {{device}} as plural.",
+     "severity": "medium",
+     "problem": "Subject-verb agreement error: verb pluralized as if multiple devices, but {{device}} remains the subject.",
      "suggestion": "{{device}} se conectó a {{remote}}",
      "source": "grok"
     },
     {
      "key": "evidence.sentences.connectionFailed_other",
      "language": "es",
-     "severity": "high",
-     "problem": "Wrong subject-verb agreement: treats singular {{device}} as plural.",
-     "suggestion": "{{device}} no logró alcanzar {{remote}}",
-     "source": "grok"
-    },
-    {
-     "key": "activity.lapsed.judgement_ended",
-     "language": "de",
      "severity": "medium",
-     "problem": "Unclear and grammatically awkward pronoun reference ('sie').",
-     "suggestion": "die Begründung, die es bestätigt, gilt nicht mehr",
+     "problem": "Subject-verb agreement error: verb pluralized as if multiple devices.",
+     "suggestion": "{{device}} no logró alcanzar {{remote}}",
      "source": "grok"
     },
     {
      "key": "evidence.generic.recipient",
      "language": "de",
-     "severity": "high",
-     "problem": "German text is plural and does not match the singular English source or the dative singular structure used for the parallel sender term.",
+     "severity": "medium",
+     "problem": "Grammatical error and inconsistent with parallel term 'unbekanntem Absender': wrong case and number.",
      "suggestion": "unbekanntem Empfänger",
      "source": "grok"
     },
     {
-     "key": "evidence.detection.priority",
-     "language": "es",
+     "key": "kinds.admin_new_command",
+     "language": "de",
      "severity": "low",
-     "problem": "Label starts with lowercase letter while all other filter and evidence labels in Spanish start with uppercase.",
-     "suggestion": "Prioridad {{value}}",
-     "source": "grok"
-    },
-    {
-     "key": "evidence.detection.impact",
-     "language": "es",
-     "severity": "low",
-     "problem": "Label starts with lowercase letter while all other filter and evidence labels in Spanish start with uppercase.",
-     "suggestion": "Impacto {{value}}",
-     "source": "grok"
-    },
-    {
-     "key": "filters.dateField",
-     "language": "es",
-     "severity": "medium",
-     "problem": "Translation \"Fecha\" means \"Date\" and does not match the English source meaning \"Time\" (German correctly uses \"Zeit\").",
-     "suggestion": "Tiempo",
+     "problem": "Translation 'Neuer Firewall-Befehl eines Kontos' is slightly awkward and does not clearly convey 'new to the account'.",
+     "suggestion": "Neuer Firewall-Befehl für ein Konto",
      "source": "grok"
     },
     {
      "key": "tabs.findings_one",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated instead of using the glossary term 'Finding'.",
+     "severity": "high",
+     "problem": "English left untranslated; violates glossary (de: Finding)",
      "suggestion": "Finding ({{count}})",
      "source": "grok"
     },
     {
      "key": "tabs.findings_other",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated instead of using the glossary term 'Finding'.",
+     "severity": "high",
+     "problem": "English left untranslated; violates glossary (de: Finding)",
      "suggestion": "Finding ({{count}})",
      "source": "grok"
     },
@@ -4473,116 +4453,292 @@
      "key": "summary.withdrawn",
      "language": "de",
      "severity": "medium",
-     "problem": "English 'Findings' left untranslated and used in wrong plural form inside German sentence.",
+     "problem": "Uses English 'Findings' instead of glossary term 'Finding'",
      "suggestion": "Der AI SOC hat einen Teil dieses Finding inzwischen zurückgezogen.",
-     "source": "grok"
-    },
-    {
-     "key": "story.openRun_one",
-     "language": "de",
-     "severity": "low",
-     "problem": "Unnatural German wording with placeholder number; 'Den 1 Schritt' is not idiomatic.",
-     "suggestion": "Den Schritt anzeigen",
-     "source": "grok"
-    },
-    {
-     "key": "story.foldRun_one",
-     "language": "de",
-     "severity": "low",
-     "problem": "Unnatural German wording with placeholder number.",
-     "suggestion": "Den Schritt in einer Zeile zusammenfassen",
-     "source": "grok"
-    },
-    {
-     "key": "story.showAllLines_one",
-     "language": "de",
-     "severity": "low",
-     "problem": "Unnatural German wording; missing article and awkward with number.",
-     "suggestion": "Zeile anzeigen",
      "source": "grok"
     },
     {
      "key": "findingsView.title",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated",
+     "severity": "high",
+     "problem": "English left untranslated",
      "suggestion": "Findings",
      "source": "grok"
     },
     {
      "key": "findingsView.empty",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated",
+     "severity": "high",
+     "problem": "English left untranslated",
      "suggestion": "Noch keine Findings",
      "source": "grok"
     },
     {
-     "key": "findingsView.emptyBody",
+     "key": "findingsView.lede",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated",
-     "suggestion": "Findings erscheinen hier, sobald der AI SOC sie ableitet, und werden zu Fällen gruppiert.",
+     "severity": "high",
+     "problem": "English left untranslated",
+     "suggestion": "Alle Findings des Workspace, die neuesten zuerst; ein Spaltenkopf sortiert nach seiner Spalte. Grenzen Sie sie nach Art, Host, Adresse, Zeit oder Zustand ein oder durchsuchen Sie, was eine Zeile zeigt; der Link behält die Filter.",
      "source": "grok"
     },
     {
      "key": "findingsView.selection",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated",
+     "severity": "high",
+     "problem": "English left untranslated",
      "suggestion": "Aktionen für die ausgewählten Findings",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.back",
+     "language": "de",
+     "severity": "high",
+     "problem": "English left untranslated",
+     "suggestion": "Zurück zu den Findings",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.filters.label",
+     "language": "de",
+     "severity": "high",
+     "problem": "English left untranslated",
+     "suggestion": "Findings filtern",
      "source": "grok"
     },
     {
      "key": "findingsView.filters.search",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word 'Findings' left untranslated in hint text",
+     "severity": "high",
+     "problem": "English left untranslated",
      "suggestion": "Art, Host, Konto, Adresse oder Quelle suchen",
      "source": "grok"
     },
     {
-     "key": "findingsView.filters.noHosts",
+     "key": "findingsView.filters.byKind",
+     "language": "de",
+     "severity": "high",
+     "problem": "English left untranslated",
+     "suggestion": "Findings nach Art",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.notFound",
      "language": "de",
      "severity": "medium",
-     "problem": "English word 'Findings' left untranslated",
-     "suggestion": "Kein Host mit Findings passt",
+     "problem": "English left untranslated",
+     "suggestion": "Finding nicht gefunden",
      "source": "grok"
     },
     {
-     "key": "findingsView.selectAll_one",
-     "language": "es",
-     "severity": "low",
-     "problem": "Unnatural wording and incorrect article/adjective agreement for count=1",
-     "suggestion": "Seleccionar el cargado",
-     "source": "grok"
-    },
-    {
-     "key": "findingsView.selectAll_other",
-     "language": "es",
-     "severity": "low",
-     "problem": "Unnatural wording",
-     "suggestion": "Seleccionar los {{count}} cargados",
-     "source": "grok"
-    },
-    {
-     "key": "placement.heldHint",
+     "key": "findingsView.columns.finding",
      "language": "de",
      "severity": "medium",
-     "problem": "Role name uses paired gender forms (Analystin oder Analysten), violating the rule that roles must appear without gender forms.",
-     "suggestion": "Von einem Analysten platziert: Der AI SOC verschiebt es nicht.",
+     "problem": "Inconsistent term (should match glossary \"Finding\")",
+     "suggestion": "Finding",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.condition.services.directory",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Translation is too literal and inconsistent with other service names (which use descriptive phrasing like \"Sincronización horaria\"); \"Directorio\" does not clearly convey \"directory service\".",
+     "suggestion": "Servicio de directorio",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.security.title",
+     "language": "de",
+     "severity": "high",
+     "problem": "Uses 'das AI SOC' instead of the required 'der AI SOC'; also uses 'Befund' instead of the required term 'Finding'.",
+     "suggestion": "Was der AI SOC gefunden hat",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.security.novelty_since",
+     "language": "de",
+     "severity": "high",
+     "problem": "Uses 'das AI SOC' instead of 'der AI SOC' and has awkward repeated 'seit' phrasing that does not match the English meaning.",
+     "suggestion": "Ein erstes Mal: Kein Host dieses Netzes hat das seit {{since}} getan, seit der AI SOC es zu lernen begann.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.security.figures",
+     "language": "de",
+     "severity": "high",
+     "problem": "Uses 'Befund' instead of the required term 'Finding'.",
+     "suggestion": "Kennzahlen des Findings",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.condition.lede.lockout_one",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Uses feminine 'Bloqueada', which does not fit the neutral English source text.",
+     "suggestion": "Se bloqueó {{times}} vez en un día, tras un bloqueo el día anterior.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.condition.lede.lockout_other",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Uses feminine 'Bloqueada', which does not fit the neutral English source text.",
+     "suggestion": "Se bloqueó {{times}} veces en un día, tras un bloqueo el día anterior.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.security.novelty_since",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Uses feminine 'aprenderla' for the neutral action described in English.",
+     "suggestion": "Una primera vez: ningún host de esta red lo hizo desde el {{since}}, cuando el AI SOC empezó a aprenderlo.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.security.headline.cloud_denials",
+     "language": "de",
+     "severity": "high",
+     "problem": "Grammatically incorrect verb form: 'wurden' (plural) used with singular subject {{account}}.",
+     "suggestion": "{{account}} wurde innerhalb einer Stunde {{times}} Arten von Cloud-Aufrufen verweigert, die es nie versucht hatte.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.security.headline.cloud_denials_record",
+     "language": "de",
+     "severity": "high",
+     "problem": "Grammatically incorrect verb form: 'wurden' (plural) used with singular subject {{account}}.",
+     "suggestion": "{{account}} wurde innerhalb einer Stunde {{times}} Arten von Cloud-Aufrufen verweigert, die es nie versucht hatte; bisher waren es höchstens {{record}}.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.security.headline.admin_spray",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Unnatural German wording: 'als mindestens 3 verschiedene Konten gescheitert' is awkward.",
+     "suggestion": "{{source}} ist innerhalb einer Stunde bei der Anmeldung an {{host}} für mindestens 3 verschiedene Konten gescheitert.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.decided.meaning.refused",
+     "language": "de",
+     "severity": "high",
+     "problem": "Grammatically broken and unclear due to comma between placeholders; does not correctly convey \"allows source to reach destination\".",
+     "suggestion": "Keine Regel dieser Firewall erlaubt {{source}}, {{destination}} zu erreichen.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.decided.meaning.refused_port",
+     "language": "de",
+     "severity": "high",
+     "problem": "Grammatically broken and unclear due to comma between placeholders; does not correctly convey \"allows source to reach destination on port\".",
+     "suggestion": "Keine Regel dieser Firewall erlaubt {{source}}, {{destination}} auf {{port}} zu erreichen.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.decided.meaning.allowed",
+     "language": "de",
+     "severity": "high",
+     "problem": "Grammatically broken and unclear due to comma between placeholders; does not correctly convey \"allows source to reach destination\".",
+     "suggestion": "Eine Regel dieser Firewall erlaubt {{source}}, {{destination}} zu erreichen.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.decided.meaning.allowed_port",
+     "language": "de",
+     "severity": "high",
+     "problem": "Grammatically broken and unclear due to comma between placeholders; does not correctly convey \"allows source to reach destination on port\".",
+     "suggestion": "Eine Regel dieser Firewall erlaubt {{source}}, {{destination}} auf {{port}} zu erreichen.",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.who.relation.brute_force.account",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Wrong meaning: 'Cuenta atacada' (attacked account) does not match the English 'Account guessed'.",
+     "suggestion": "Cuenta adivinada",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.who.relation.admin_after_failures.host",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Translation does not convey the English meaning.",
+     "suggestion": "Gerät, bei dem sich angemeldet wurde",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.who.relation.admin_after_failures.host",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Translation does not convey the English meaning.",
+     "suggestion": "Dispositivo con el que se inició sesión",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.vendor.severities.1",
+     "language": "de",
+     "severity": "low",
+     "problem": "Unnatural wording for a severity level (noun instead of adjective).",
+     "suggestion": "Informativ",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.openCase.title",
+     "language": "de",
+     "severity": "medium",
+     "problem": "English word 'Findings' left untranslated instead of using the glossary term 'Finding'.",
+     "suggestion": "Einen Fall aus diesen Findings eröffnen",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.plusWithdrawn_one",
+     "language": "de",
+     "severity": "low",
+     "problem": "Unnatural German wording and adjective declension for the plural form without a noun.",
+     "suggestion": "dazu {{count}} zurückgezogenes",
+     "source": "grok"
+    },
+    {
+     "key": "findingsView.plusWithdrawn_other",
+     "language": "de",
+     "severity": "low",
+     "problem": "Unnatural German wording and adjective declension for the plural form without a noun.",
+     "suggestion": "dazu {{count}} zurückgezogene",
+     "source": "grok"
+    },
+    {
+     "key": "judgement.groups.ours",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Wording is unnatural for a category label; 'Algo nuestro' does not clearly convey 'Our own doing'.",
+     "suggestion": "Nuestro propio hacer",
+     "source": "grok"
+    },
+    {
+     "key": "citations.drop_then_accept.first",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Inconsistent translation of 'block' (elsewhere 'Sperre'); 'abgelehnt' means 'refused' and does not match the intended security term or other strings using 'block'.",
+     "suggestion": "Verbindung blockiert",
+     "source": "grok"
+    },
+    {
+     "key": "citations.drop_then_accept.then",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Inconsistent translation of 'blocks' (elsewhere 'Sperren'); 'Ablehnungen' means 'rejections' and does not match the intended security term.",
+     "suggestion": "Verbindung nach den Sperren angenommen",
      "source": "grok"
     },
     {
      "key": "stated.reasons.proposal_mismatch",
      "language": "de",
-     "severity": "medium",
-     "problem": "English word \"Proposals\" left untranslated in German text.",
+     "severity": "low",
+     "problem": "English word \"Proposals\" left untranslated while all other reasons are fully translated.",
      "suggestion": "Vorschläge passen nicht zusammen",
      "source": "grok"
     }
    ],
-   "at": "2026-12-16T09:54:13.414Z"
+   "at": "2026-12-17T08:43:42.784Z"
   },
   "features/workspaces": {
    "hash": "02fde95f84b7beca",
@@ -4719,38 +4875,62 @@
    "at": "2026-12-16T09:54:55.474Z"
   },
   "features/soc": {
-   "hash": "b46c935023eee46a",
+   "hash": "0c80565cdb4f69eb",
    "findings": [
     {
      "key": "actor.activity.label",
      "language": "de",
-     "severity": "high",
-     "problem": "Sentence is incomplete and unnatural; ends abruptly with \"in der stärksten.\"",
+     "severity": "medium",
+     "problem": "German sentence fragment ends abruptly and is incomplete compared to English; native speakers would find it unnatural.",
      "suggestion": "Sichtungen pro Woche in den letzten {{weeks}} Wochen: {{total}} insgesamt, {{latest}} in der letzten Woche, {{peak}} in der stärksten Woche.",
      "source": "grok"
     },
     {
-     "key": "mitre.partial_one",
+     "key": "cases.shared.notMerged",
      "language": "de",
-     "severity": "medium",
-     "problem": "Awkward and ungrammatical sentence structure; passive voice does not convey the intended meaning naturally.",
-     "suggestion": "Gezählt aus {{counted}} von {{count}} Finding des Falls. Der AI SOC konnte für das andere nicht gelesen werden, oder der Fall hat mehr als 50.",
+     "severity": "high",
+     "problem": "Translation has wrong meaning and uses non-standard wording; does not convey 'not merged on'.",
+     "suggestion": "nicht zusammengeführt bei: {{values}}",
      "source": "grok"
     },
     {
-     "key": "mitre.partial_other",
-     "language": "de",
+     "key": "cases.shared.notMerged",
+     "language": "es",
      "severity": "medium",
-     "problem": "Awkward and ungrammatical sentence structure; passive voice does not convey the intended meaning naturally.",
-     "suggestion": "Gezählt aus {{counted}} von {{count}} Findings des Falls. Der AI SOC konnte für die übrigen nicht gelesen werden, oder der Fall hat mehr als 50.",
+     "problem": "Translation is imprecise and does not clearly convey 'not merged on'.",
+     "suggestion": "no fusionado en: {{values}}",
+     "source": "grok"
+    },
+    {
+     "key": "case.moreFindings.body_one",
+     "language": "de",
+     "severity": "low",
+     "problem": "Uses English 'Finding' mixed into German sentence; inconsistent with other 'Finding' handling.",
+     "suggestion": "{{shown}} Finding dieses Falls wird angezeigt; der Fall enthält weitere.",
+     "source": "grok"
+    },
+    {
+     "key": "case.moreFindings.body_other",
+     "language": "de",
+     "severity": "low",
+     "problem": "Uses English 'Findings' mixed into German sentence.",
+     "suggestion": "{{shown}} Findings dieses Falls werden angezeigt; der Fall enthält weitere.",
+     "source": "grok"
+    },
+    {
+     "key": "case.severity.info",
+     "language": "de",
+     "severity": "low",
+     "problem": "Capitalization inconsistent with other severity labels in the same namespace.",
+     "suggestion": "info",
      "source": "grok"
     },
     {
      "key": "sightings.empty.body",
      "language": "de",
-     "severity": "low",
-     "problem": "Unnatural wording; \"halten ... vor\" is not idiomatic German in this context.",
-     "suggestion": "Die Kollektoren bewahren Sichtungen zwölf Wochen lang auf. Ein länger beobachteter Akteur kann keine mehr haben.",
+     "severity": "medium",
+     "problem": "Wording is unnatural; 'halten ... vor' does not convey 'keep' in this context.",
+     "suggestion": "Die Kollektoren bewahren Sichtungen zwölf Wochen lang auf.",
      "source": "grok"
     },
     {
@@ -4766,113 +4946,129 @@
      "language": "es",
      "severity": "high",
      "problem": "Wrong meaning: 'Condiciones' does not convey 'Standing terms'.",
-     "suggestion": "Términos vigentes",
+     "suggestion": "Términos permanentes",
+     "source": "grok"
+    },
+    {
+     "key": "story.sequence.help.out.label",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Unnatural wording for zoom action.",
+     "suggestion": "herauszoomen",
+     "source": "grok"
+    },
+    {
+     "key": "story.sequence.zoomOut",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Unnatural wording for zoom action.",
+     "suggestion": "Herauszoomen",
+     "source": "grok"
+    },
+    {
+     "key": "story.filter.wholeTactic_one",
+     "language": "de",
+     "severity": "low",
+     "problem": "Wording with count=1 is unnatural for a native speaker.",
+     "suggestion": "Die Technik der Taktik",
+     "source": "grok"
+    },
+    {
+     "key": "story.filter.wholeTactic_one",
+     "language": "es",
+     "severity": "low",
+     "problem": "Wording with count=1 is unnatural for a native speaker.",
+     "suggestion": "La técnica de la táctica",
+     "source": "grok"
+    },
+    {
+     "key": "derivation.graph.findings",
+     "language": "de",
+     "severity": "medium",
+     "problem": "English word left untranslated",
+     "suggestion": "Findings",
+     "source": "grok"
+    },
+    {
+     "key": "derivation.graph.findingsCaption",
+     "language": "de",
+     "severity": "low",
+     "problem": "English word left untranslated",
+     "suggestion": "Findings dieses Angriffsgraphen",
      "source": "grok"
     },
     {
      "key": "derivation.witnesses.more_one",
      "language": "de",
      "severity": "medium",
-     "problem": "Grammatically incorrect and incomplete wording for the singular form.",
+     "problem": "Unnatural German wording for singular 'and X more'",
      "suggestion": "und {{count}} weiteren",
      "source": "grok"
     },
     {
-     "key": "finding.unshown_other",
+     "key": "finding.roles",
+     "language": "de",
+     "severity": "high",
+     "problem": "Uses 'Befund' instead of glossary term 'Finding'.",
+     "suggestion": "Rollen im Finding",
+     "source": "grok"
+    },
+    {
+     "key": "summary.entities.findings",
      "language": "de",
      "severity": "medium",
-     "problem": "Incorrect article and plural form for the glossary term 'Finding'",
-     "suggestion": "Der AI SOC konnte {{count}} Zeilen dieses Finding nicht darstellen.",
-     "source": "grok"
-    },
-    {
-     "key": "finding.standing.noRecords",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Incorrect article and plural form for the glossary term 'Finding'",
-     "suggestion": "Die Bedingung nennt keinen Datensatz dieses Finding.",
-     "source": "grok"
-    },
-    {
-     "key": "finding.standing.title",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Term for 'standing' is inconsistent with other occurrences of the same concept (Bedingungen vs. Stand)",
-     "suggestion": "Stehende Bedingungen",
-     "source": "grok"
-    },
-    {
-     "key": "summary.entities.standing",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Term for 'standing' is inconsistent with other occurrences of the same concept (Stand vs. Bedingungen)",
-     "suggestion": "Stehend",
-     "source": "grok"
-    },
-    {
-     "key": "finding.standing.title",
-     "language": "es",
-     "severity": "medium",
-     "problem": "Term for 'standing' is inconsistent with other occurrences of the same concept (Condiciones vs. Estado)",
-     "suggestion": "Condiciones persistentes",
-     "source": "grok"
-    },
-    {
-     "key": "summary.entities.standing",
-     "language": "es",
-     "severity": "medium",
-     "problem": "Term for 'standing' is inconsistent with other occurrences of the same concept (Estado vs. Condiciones)",
-     "suggestion": "Persistente",
+     "problem": "Value is English 'Findings' while other places correctly keep 'Finding'; inconsistent with glossary intent for the term.",
+     "suggestion": "Findings",
      "source": "grok"
     },
     {
      "key": "summary.freshness.data",
      "language": "de",
+     "severity": "medium",
+     "problem": "Hyphenated 'AI-SOC-Daten' violates glossary form 'der AI SOC'.",
+     "suggestion": "AI-SOC-Daten des AI SOC mit Stand {{time}}",
+     "source": "grok"
+    },
+    {
+     "key": "finding.roles",
+     "language": "es",
+     "severity": "medium",
+     "problem": "Uses 'Funciones' while other keys use 'Roles' for the same concept.",
+     "suggestion": "Roles en el hallazgo",
+     "source": "grok"
+    },
+    {
+     "key": "summary.entities.roles",
+     "language": "es",
      "severity": "low",
-     "problem": "Inconsistent hyphenation of product name compared to all other strings (AI-SOC vs. AI SOC)",
-     "suggestion": "AI SOC-Daten mit Stand {{time}}",
+     "problem": "Uses 'Roles' while finding.roles uses 'Funciones'; inconsistent terminology.",
+     "suggestion": "Roles",
+     "source": "grok"
+    },
+    {
+     "key": "summary.entities.moreNamed",
+     "language": "es",
+     "severity": "low",
+     "problem": "Uses 'roles' while finding.roles uses 'Funciones'; inconsistent terminology.",
+     "suggestion": "Mostrar {{count}} roles más",
      "source": "grok"
     }
    ],
-   "at": "2026-12-16T09:52:53.476Z"
+   "at": "2026-12-17T08:39:06.436Z"
   },
   "shared/i18n": {
-   "hash": "ef682851bbefcf65",
+   "hash": "c8a9768802fdb779",
    "findings": [
     {
-     "key": "list.range.fromDate",
-     "language": "de",
-     "severity": "high",
-     "problem": "Wrong meaning: 'Erster Tag' means 'first day' instead of 'from date'.",
-     "suggestion": "Von-Datum",
-     "source": "grok"
-    },
-    {
-     "key": "list.range.toDate",
-     "language": "de",
-     "severity": "high",
-     "problem": "Wrong meaning: 'Letzter Tag' means 'last day' instead of 'through date'.",
-     "suggestion": "Bis-Datum",
-     "source": "grok"
-    },
-    {
-     "key": "list.range.fromDate",
+     "key": "list.all_other",
      "language": "es",
      "severity": "high",
-     "problem": "Wrong meaning: 'Primer día' means 'first day' instead of 'from date'.",
-     "suggestion": "Fecha inicial",
-     "source": "grok"
-    },
-    {
-     "key": "list.range.toDate",
-     "language": "es",
-     "severity": "high",
-     "problem": "Wrong meaning: 'Último día' means 'last day' instead of 'through date'.",
-     "suggestion": "Fecha final",
+     "problem": "Translation misses the word 'All' present in the English source, changing the meaning.",
+     "suggestion": "Todas las {{count}} entradas",
      "source": "grok"
     }
    ],
-   "at": "2026-12-14T13:11:53.092Z"
+   "at": "2026-12-17T08:40:06.581Z"
   },
   "shared/i18n/errors": {
    "hash": "0e5ae4b3c3d64b7c",
@@ -5009,64 +5205,80 @@
    "at": "2026-12-16T09:55:46.709Z"
   },
   "features/network": {
-   "hash": "6e7e07e59ada8fd8",
+   "hash": "7b16c9d5561e4e9b",
    "findings": [
     {
      "key": "marked.finding",
      "language": "de",
      "severity": "high",
      "problem": "Glossary violation: 'Finding' translated as 'Befund' instead of kept as 'Finding'.",
-     "suggestion": "Die Hosts des Finding und die Wege zwischen ihnen sind hervorgehoben.",
+     "suggestion": "Die Hosts des Findings und die Wege zwischen ihnen sind hervorgehoben.",
      "source": "grok"
     },
     {
      "key": "details.asset",
      "language": "de",
      "severity": "high",
-     "problem": "Glossary violation: 'Finding' translated as 'Befunde' instead of kept as 'Finding'.",
+     "problem": "Glossary violation: 'findings' translated as 'Befunde' instead of kept as 'Finding'.",
      "suggestion": "Asset und seine Findings",
-     "source": "grok"
-    },
-    {
-     "key": "unavailable.body",
-     "language": "de",
-     "severity": "medium",
-     "problem": "Glossary violation: 'Workspace' inflected as 'Workspaces' instead of kept exactly as 'Workspace'.",
-     "suggestion": "Das AI SOC des Workspace antwortet nicht oder hat noch keine Verbindungen mit den Schnittstellen ihrer Firewall gelesen.",
      "source": "grok"
     }
    ],
-   "at": "2026-12-16T09:48:47.821Z"
+   "at": "2026-12-17T08:36:21.038Z"
   },
   "features/soc/socreport": {
-   "hash": "bf3e2345551c2ea5",
+   "hash": "9ce0703cc50b1b49",
    "findings": [
     {
-     "key": "detail.group",
+     "key": "data.title_one",
      "language": "de",
      "severity": "medium",
-     "problem": "Wrong translation of 'Group' as 'Klasse' instead of the expected 'Gruppe'.",
-     "suggestion": "Gruppe",
+     "problem": "Unnatural German wording; missing words to convey 'day of data'.",
+     "suggestion": "{{count}} Tag mit Daten aus {{sources}} Quellen",
+     "source": "grok"
+    },
+    {
+     "key": "data.title_other",
+     "language": "de",
+     "severity": "medium",
+     "problem": "Unnatural German wording; missing words to convey 'days of data'.",
+     "suggestion": "{{count}} Tage mit Daten aus {{sources}} Quellen",
+     "source": "grok"
+    },
+    {
+     "key": "data.analysis.preparing",
+     "language": "de",
+     "severity": "low",
+     "problem": "Grammatical error (missing genitive -s on Workspace) and awkward phrasing.",
+     "suggestion": "Der AI SOC dieses Workspaces war noch im Start, als dieser Bericht erstellt wurde.",
+     "source": "grok"
+    },
+    {
+     "key": "detail.held",
+     "language": "de",
+     "severity": "low",
+     "problem": "Translation 'Belegt' does not match English 'Shown'.",
+     "suggestion": "Gezeigt",
      "source": "grok"
     },
     {
      "key": "detail.held",
      "language": "es",
      "severity": "low",
-     "problem": "Inaccurate translation of 'Shown' as 'Demostrado' (implies proven/demonstrated).",
+     "problem": "Translation 'Demostrado' does not match English 'Shown'.",
      "suggestion": "Mostrado",
      "source": "grok"
     },
     {
-     "key": "steps.none",
-     "language": "es",
-     "severity": "low",
-     "problem": "Spelling: missing accent on 'período'.",
-     "suggestion": "Nada de este período requiere acción.",
+     "key": "steps.fallback.confirm",
+     "language": "de",
+     "severity": "medium",
+     "problem": "German wording is imprecise and slightly unnatural compared to the English source meaning.",
+     "suggestion": "Bestätigen Sie, ob „{{item}}“ von Ihnen stammt",
      "source": "grok"
     }
    ],
-   "at": "2026-12-16T09:53:09.548Z"
+   "at": "2026-12-17T08:39:49.819Z"
   }
  }
 }
