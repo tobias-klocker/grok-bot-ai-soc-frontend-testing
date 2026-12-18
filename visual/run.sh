@@ -19,7 +19,7 @@ COMMIT="$(git -C "$CLONE" log -1 --format='%h %s')"
 # with a later one. Sets prev_args.
 previous_args() {
   local prev
-  prev="$(ls -d "$KIT"/runs/2*-visual 2>/dev/null | sort -r | while read -r d; do [[ "$d" < "$1" ]] && [ -f "$d/findings.json" ] && echo "$d" && break; done)"
+  prev="$(ls -d "$KIT"/runs/2*-visual 2>/dev/null | sort -r | while read -r d; do [[ "$d" < "$1" ]] && [ -f "$d/findings.json" ] && echo "$d" && break; done || true)"
   prev_args=()
   [ -z "$prev" ] || prev_args=(-v "$prev/findings.json:/previous.json:ro" -e "PREVIOUS_NAME=$(basename "$prev")")
 }
@@ -31,7 +31,7 @@ review_mounts=(-v "$KIT/visual:/visual:ro" -v "$KIT/project:/project:ro" -e REVI
 
 if [ "$MODE" = review ] || [ "$MODE" = report ]; then
   if [ -n "${RUN:-}" ]; then OUT="$KIT/runs/${RUN%/}"; else
-    OUT="$(ls -td "$KIT"/runs/*-visual 2>/dev/null | while read -r d; do [ -d "$d/sweep" ] && echo "$d" && break; done)"
+    OUT="$(ls -td "$KIT"/runs/*-visual 2>/dev/null | while read -r d; do [ -d "$d/sweep" ] && echo "$d" && break; done || true)"
   fi
   [ -n "$OUT" ] && [ -d "$OUT/sweep" ] || die "No sweep to review: run .grok-bot/run.sh visual first."
 fi
